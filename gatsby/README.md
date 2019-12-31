@@ -1,1 +1,0 @@
-Portfolio site of Daniel Péger
