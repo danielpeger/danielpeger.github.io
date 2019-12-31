@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html moznomarginboxes mozdisallowselectionprint>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Daniel</title>
+        <meta name="description" content="a designy-frontendy guy from Budapest, who loves to build useful things.">
+        <meta name="keywords" content="Daniel, Péger, UX, Design, Frontend, CV, Portfolio">
+        <meta name="author" content="Daniel Péger">
+        <link rel="manifest" href="cv/manifest.json">
+
+        <meta property="og:image" content="cv/mstile-150x150.png" />
+        <link rel="apple-touch-icon" sizes="120x120" href="cv/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="cv/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="cv/favicon-16x16.png">
+        <link rel="mask-icon" href="cv/safari-pinned-tab.svg" color="#EDEEFE">
+        <meta name="theme-color" content="#EDEEFE">
+
+        <link rel="stylesheet" href="cv/css/zoom.css">
+        <link rel="stylesheet" href="cv/css/style.css">
+    </head>
+    <body>
+        <header class="hide-in-print">
+            <h2>👋</h2>
+            <h1>Hey! I'm Daniel,</h1>
+            <p>
+                a designy-frontendy guy from Budapest,
+                <br>who loves to make useful & fun things.
+            </p>
+            <p><a href="mailto:pegerdaniel@gmail.com">Hit me up</a> if you have a good idea.</p>
+        </header>
+        <main>
+            <section class="cv-head">
+                <table class="timeline">
+                    <tr>
+                        <td class="profilepic">
+                            <figure>
+                                <img src="cv/img/head/1.jpg" alt="" >
+                                <img src="cv/img/head/2.jpg" alt="">
+                                <img src="cv/img/head/3.png" alt="">
+                                <img src="cv/img/head/4.JPG" alt="">
+                                <img src="cv/img/head/5.JPG" alt="" class="visible">
+                            </figure>
+                        </td>
+                        <script type="text/javascript">
+                            var profilePics = document.querySelectorAll(".profilepic img");
+                            document.querySelector(".profilepic").onclick = function(){
+                                var current = document.querySelector(".profilepic .visible");
+                                profilePics.forEach(function(pic) {
+                                    pic.classList.remove("visible");
+                                });
+                                if (current.nextElementSibling) {
+                                    current.nextElementSibling.classList.add("visible");
+                                } else {
+                                    profilePics[0].classList.add("visible");
+                                }
+                            };
+                        </script>
+                        <td class="name-and-contact">
+                            <h2>Daniel Péger</h2>
+                            <ul>
+                                <li>Budapest, district XIII</li>
+                                <li><a href="https://linkedin.com/in/danielpeger">linkedin.com/in/danielpeger</a></li>
+                                <li><a href="mailto:pegerdaniel@gmail.com">pegerdaniel@gmail.com</a></li>
+                            </ul>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <section class="work">
+                    <h3>Work</h3>
+                    <table class="timeline">
+                        <tr>
+                            <td>2018 -</td>
+                            <td>
+                                <div class="title">Product design @ <a href="https://gizmodo.com/">gizmodo</a></div>
+                                <p>
+                                    tinkering with kinja
+                                </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2016 - 2018</td>
+                            <td>
+                                <div class="title">Product design @ <a href="http://index.hu/">index</a></div>
+                                <p>
+                                    crafting ux & graphics for hungary’s most popular news site
+                                </p>
+                                <details class="hide-in-print">
+                                  <summary>See index projects</summary>
+                                  <ol>
+                                      <li>
+                                          <div class="project">
+                                              <p class="bold">Sports coverage</p>
+                                              <p>
+                                                  One of my first projects at Index was helping the sports column cover the <a href="https://index.hu/sport/2016/rio">2016 Rio Olympics</a>.
+                                                  Our goal was to create information rich interfaces with wiki pages, schedules, live scores, and stats.
+                                                  <br>From a one-off thing this has grown to be a template for all our future sport coverage, we iterated and reused the components for several other events.
+                                              </p>
+                                              <div class="imagegrid">
+                                                  <div class="col">
+                                                      <div class="img"><img src="cv/img/sport/1.jpg" data-action="zoom" alt=""></div>
+                                                  </div>
+                                                  <div class="col">
+                                                      <div class="img"><img src="cv/img/sport/2.jpg" data-action="zoom" alt=""></div>
+                                                      <div class="img"><img src="cv/img/sport/3.jpg" data-action="zoom" alt=""></div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </li>
+                                      <li>
+                                          <div class="project">
+                                              <p class="bold">Our internal sales tool redesigned</p>
+                                              <p>
+                                                  I really enjoy working on professional tools, I can learn a lot about people's work, and get a chance to improve their daily routine.
+                                                  <br>At Index I was part of a small team tasked with the redesign of a decade-old internal software called Salesdeck.
+                                                  I did upfront research, wireframing, put together a bootstrap-based design system, tested, and iterated our ideas with users.
+                                                  We created a powerful calendar UI for scheduling, and replaced mile-long dropdowns with auto-suggest fields.
+                                                  The new interface was very well received.
+                                              </p>
+                                              <div class="imagegrid">
+                                                  <div class="col">
+                                                      <div class="img">
+                                                          <img src="cv/img/salesdeck/1.png" data-action="zoom" alt="">
+                                                      </div>
+                                                      <div class="img"><img src="cv/img/salesdeck/3.png" data-action="zoom" alt=""></div>
+                                                  </div>
+                                                  <div class="col">
+                                                      <div class="img"><img src="cv/img/salesdeck/2.png" data-action="zoom" alt=""></div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </li>
+                                      <li>
+                                          <div class="project">
+                                              <p class="bold">Video identity</p>
+                                              <p>
+                                                  The Index video team approached us with a problem: they didn't have a dedicated designer, everyone designed and edited their own videos, and the graphics looked a bit messy.
+                                                  They needed a consistent visual identity, that could be quickly applied by anyone on the team.
+                                                  <br>As a solution, I created a set of self-sizing and self-positioning AE motion graphics templates.
+                                                  A videomaker can use these titles and graphical elements just by dragging them onto a timeline and overwriting a couple of text fields.
+                                                  The guys really liked it, <a href="https://index.hu/video/">they've been using it every day since</a>.
+                                              </p>
+                                              <div class="imagegrid">
+                                                  <div class="img">
+                                                      <img src="cv/img/indexvideo/1.gif" data-action="zoom" alt="">
+                                                  </div>
+                                                  <div class="img">
+                                                      <img src="cv/img/indexvideo/2.gif" data-action="zoom" alt="">
+                                                  </div>
+                                                  <div class="img">
+                                                      <img src="cv/img/indexvideo/3.gif" data-action="zoom" alt="">
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </li>
+                                  </ol>
+                                </details>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2015 - 2016</td>
+                            <td>
+                                <div class="title">Junior frontend dev @ <a href="https://battlejungle.com/">battlejungle</a></div>
+                                <p>
+                                    writing code for a fast growing SaaS startup.
+                                    <details class="hide-in-print">
+                                      <summary>See battlejungle projects</summary>
+                                      <ol>
+                                          <li>
+                                              <div class="project">
+                                                  <p class="bold">Learning by doing</p>
+                                                  <p>
+                                                      Going to an early stage startup after uni was a great way for me to get hands-on experience in tech.
+                                                      My responsibility was frontend code at battlejungle, but I participated in product design and marketing as well.
+                                                      I learned a ton about web app architecture, sitebuilding, business and growth hacking while building a product from the ground up.
+                                                  </p>
+                                                  <div class="imagegrid">
+                                                      <div class="col">
+                                                          <div class="img"><img src="cv/img/battlejungle/1.png" data-action="zoom" alt=""></div>
+                                                          <div class="img"><img src="cv/img/battlejungle/2.png" data-action="zoom" alt=""></div>
+                                                      </div>
+                                                      <div class="col">
+                                                          <div class="img"><img src="cv/img/battlejungle/3.png" data-action="zoom" alt=""></div>
+                                                          <div class="img"><img src="cv/img/battlejungle/4.png" data-action="zoom" alt=""></div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </li>
+                                          <li>
+                                              <div class="project">
+                                                  <p class="bold">An animated product tour</p>
+                                                  <p>
+                                                      I cowrote and animated an explainer video for the battlejungle product launch.
+                                                  </p>
+                                                  <div class="embed_wrapper">
+                                                      <iframe class="embed" type="text/html" src="https://www.youtube.com/embed/miBpf0Skboc?playsinline=1&rel=0&showinfo=0" frameborder="0" allowfullscreen></iframe>
+                                                  </div>
+                                              </div>
+                                          </li>
+                                      </ol>
+                                    </details>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2011 - 2015</td>
+                            <td>
+                                <div class="title">Freelance video</div>
+                                <p>
+                                    shooting and post-production for various clients
+                                    <details class="hide-in-print">
+                                      <summary>See video projects</summary>
+                                      <ol>
+                                          <li>
+                                              <div class="project">
+                                                  <p class="bold">Year in review</p>
+                                                  <p>Hays Hungary, 2015</p>
+                                                  <div class="embed_wrapper">
+                                                      <iframe class="embed" type="text/html" src="https://www.youtube.com/embed/YRF3qTNSqYA?playsinline=1&rel=0&showinfo=0" frameborder="0" allowfullscreen></iframe>
+                                                  </div>
+                                              </div>
+                                          </li>
+                                          <li>
+                                              <div class="project">
+                                                  <p class="bold">Hungarian-Italian Cultural Year</p>
+                                                  <p>Hungarian Ministry of Foreign Affairs, 2013</p>
+                                                  <div class="embed_wrapper">
+                                                      <iframe class="embed" type="text/html" src="https://www.youtube.com/embed/a995tMXuSbw?playsinline=1&rel=0&showinfo=0" frameborder="0" allowfullscreen></iframe>
+                                                  </div>
+                                              </div>
+                                          </li>
+                                          <!-- <li>
+                                              Having fun with my Gödöllő homies
+                                          </li> -->
+                                      </ol>
+                                    </details>
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+            </section>
+            <section class="school">
+                <h3>School</h3>
+                <table class="timeline">
+                    <tr>
+                        <td>2015</td>
+                        <td>
+                            <div class="title"><a href="http://intro.co.hu/">intro @ mito</a></div>
+                            <p>An 8-week course on copywriting and branding.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2014</td>
+                        <td>
+                            <div class="title">Semester abroad @ <a href="http://www.ucd.ie/quinn/">UCD Quinn, Dublin</a></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2012 - 2016</td>
+                        <td>
+                            <div class="title">BSc in Business Information Systems @ <a href="https://www.uni-corvinus.hu/">Corvinus, Budapest</a></div>
+                            <p>Courses include Software technology, Database systems and Web development. Thesis on UI learnability.</p>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <section class="thingies">
+                <h3>Stuff I know</h3>
+                <p class="section-body">
+                    HTML, SVG, CSS, Sass, Javascript, PHP, SQL, Git,
+                    <br>Design sprints, Wireframing, Responsive design, Hi-fi prototyping, Motion design, User testing, Sketch, Origami Studio
+                </p>
+            </section>
+            <section class="endsymbol">
+                ✣
+            </section>
+        </main>
+        <footer class="hide-in-print">
+            <a href="cv/danielpeger.pdf">save as pdf</a>
+            <a href="#" onclick="window.print();">print</a>
+        </footer>
+        <!-- <script src="https://unpkg.com/medium-zoom@0/dist/medium-zoom.min.js"></script>
+        <script type="text/javascript">
+            mediumZoom(document.querySelectorAll('.imagegrid img'),{
+              margin: 0,
+              background: '#F8F8F8',
+              scrollOffset: 56,
+              metaClick: false
+            });
+        </script> -->
+        <script type="text/javascript" src="cv/js/jquery-3.2.1.min.js"></script>
+        <script type="text/javascript" src="cv/js/details-element-polyfill.js"></script>
+        <script type="text/javascript" src="cv/js/zoom.js"></script>
+        <script type="text/javascript" src="cv/js/transition.js"></script>
+    </body>
+</html>

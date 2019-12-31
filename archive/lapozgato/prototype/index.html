@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="hu" class="no-js">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,600,600i,700,700i">
+    <!-- <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700,900"> -->
+    <link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400i,700,700i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:400,400i" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/reset.css">
+    	<link rel="stylesheet" href="css/diagram.css">
+	<link rel="stylesheet" href="css/style.css">
+	<script src="js/modernizr.js"></script>
+
+	<title>Index Lapozgató</title>
+</head>
+
+<body>
+
+    <article>
+        <section>
+            <div class="layout-cover">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151" height="38" viewBox="0 0 151 38" class="logo">
+                  <defs>
+                    <path id="b" d="M64.8574242,0.577925532 L64.8574242,7.37101064 L55.3406505,7.37101064 C51.833065,7.37101064 48.9397522,8.6787234 46.6696144,10.4691489 C44.4974041,12.1279255 43.4112989,14.3922872 43.4112989,16.6390957 C43.4112989,18.9034574 44.4885016,21.0888298 46.7052244,22.7476064 C48.9397522,24.5819149 51.833065,25.4859043 55.3584555,25.4859043 L74.8104204,25.4859043 L74.8104204,0.577925532 L64.8574242,0.577925532 L64.8574242,0.577925532 Z M64.8574242,21.7470745 L60.1658061,21.7470745 C58.1805483,21.7470745 56.5691956,21.2117021 55.331748,20.149734 C54.1655203,19.1930851 53.5779552,17.9380319 53.5779552,16.6390957 C53.5779552,15.3226064 54.1299103,14.0236702 55.331748,13.1196809 C56.6671231,12.1279255 58.1894508,11.899734 60.1836111,11.899734 L64.8574242,11.899734 L64.8574242,21.7470745 L64.8574242,21.7470745 Z"/>
+                    <filter id="a" width="160.5%" height="176.3%" x="-27.1%" y="-34.1%" filterUnits="objectBoundingBox">
+                      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+                      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="3"/>
+                      <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+                    </filter>
+                    <polygon id="d" points=".296 .578 9.715 .578 9.715 5.107 .296 5.107"/>
+                    <filter id="c" width="301.7%" height="316.5%" x="-90.2%" y="-96.8%" filterUnits="objectBoundingBox">
+                      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+                      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="3"/>
+                      <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+                    </filter>
+                    <polygon id="f" points=".296 7.371 9.644 7.371 9.644 25.495 .296 25.495"/>
+                    <filter id="e" width="303.3%" height="204.8%" x="-90.9%" y="-46.9%" filterUnits="objectBoundingBox">
+                      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+                      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="3"/>
+                      <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+                    </filter>
+                    <path id="h" d="M93.9418954,11.1449468 L104.678312,11.1449468 L104.678312,7.37101064 L89.1256423,7.37101064 C85.6091543,7.37101064 82.7069389,8.6787234 80.4368012,10.4691489 C78.2823959,12.1279255 77.1962907,14.3571809 77.1962907,16.6215426 C77.1962907,18.8859043 78.2734934,21.0712766 80.4189962,22.7300532 C82.7069389,24.5819149 85.6091543,25.4859043 89.1345448,25.4859043 L104.678312,25.4859043 L104.678312,21.7470745 L93.9418954,21.7470745 C88.8496647,21.7558511 88.0751471,19.2896277 87.7902671,18.6928191 L104.678312,18.6928191 L104.678312,14.1640957 L87.7902671,14.1640957 C88.2353921,13.4882979 89.4372298,11.1449468 93.9597004,11.1449468 L93.9418954,11.1449468"/>
+                    <filter id="g" width="169.1%" height="204.9%" x="-30.9%" y="-46.9%" filterUnits="objectBoundingBox">
+                      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+                      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="3"/>
+                      <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+                    </filter>
+                    <path id="j" d="M29.6569347,7.37101064 L12.7777926,7.37101064 L12.7777926,25.4859043 L22.9444488,25.4859043 L22.9444488,11.899734 L28.4996096,11.899734 C31.4196299,11.8119681 31.4018249,14.1640957 31.4018249,14.7696809 L31.4018249,25.4859043 L41.1144537,25.4859043 L41.1144537,13.4531915 C41.1144537,12.1981383 41.1144537,7.37101064 29.6302272,7.37101064 L29.6569347,7.37101064"/>
+                    <filter id="i" width="167.1%" height="204.9%" x="-30%" y="-46.9%" filterUnits="objectBoundingBox">
+                      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+                      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="3"/>
+                      <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+                    </filter>
+                    <polyline id="l" points="139.523 7.371 127.807 7.371 123.285 11.672 118.691 7.371 106.975 7.371 117.391 16.657 106.975 25.486 118.691 25.486 123.285 21.642 127.807 25.486 139.523 25.486 129.107 16.657 139.523 7.371"/>
+                    <filter id="k" width="158.4%" height="204.9%" x="-26.1%" y="-46.9%" filterUnits="objectBoundingBox">
+                      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+                      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="3"/>
+                      <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+                    </filter>
+                  </defs>
+                  <g fill="none" fill-rule="evenodd" transform="translate(5 5)">
+                    <use fill="black" filter="url(#a)" xlink:href="#b"/>
+                    <use fill="#FFFFFF" xlink:href="#b"/>
+                    <use fill="black" filter="url(#c)" xlink:href="#d"/>
+                    <use fill="#FF9900" xlink:href="#d"/>
+                    <use fill="black" filter="url(#e)" xlink:href="#f"/>
+                    <use fill="#FFFFFF" xlink:href="#f"/>
+                    <g>
+                      <use fill="black" filter="url(#g)" xlink:href="#h"/>
+                      <use fill="#FFFFFF" xlink:href="#h"/>
+                    </g>
+                    <g>
+                      <use fill="black" filter="url(#i)" xlink:href="#j"/>
+                      <use fill="#FFFFFF" xlink:href="#j"/>
+                    </g>
+                    <g>
+                      <use fill="black" filter="url(#k)" xlink:href="#l"/>
+                      <use fill="#FFFFFF" xlink:href="#l"/>
+                    </g>
+                  </g>
+                </svg>
+                <div class="article-body">
+                    <h1>A többségnek strici, a prostituáltnak hősszerelmes</h1>
+                    <div class="author">
+                        <div class="title">Szerző</div>
+                        <div class="card">
+                            <img src="img/author1.jpg" alt="">
+                            <div class="namefollow">
+                                <div class="name">Munk Veronika</div>
+                                <img src="img/kovetes.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="arrow-down">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="26" viewBox="0 0 16 26">
+                      <path fill="#323232" fill-rule="evenodd" d="M48.4090967,32.655705 L48.7890419,32.2757598 L36.6454817,20.1321996 L33.1453032,23.632378 L42.1686302,32.655705 L33.1453032,41.679032 L36.6454817,45.1792104 L48.7890419,33.0356502 L48.4090967,32.655705 Z" transform="translate(-33 -20)"/>
+                    </svg>
+                </div>
+                <div class="darken-cover"></div>
+                <video src="http://mf-cdn.index.hu/longform/k_longform_loop_00_fx.mp4" poster="http://kep.cdn.indexvas.hu/1/0/1435/14355/143550/14355020_7676a3e8eb4d65169ddd99a67dc1f2f5_wm.jpg" autoplay loop playsinline muted class="cover"></video>
+            </div>
+        </section>
+
+        <section>
+    		<div class="layout-textonly lead">
+                <div class="article-body">
+                    <p><span class="initial-letter">E</span>gyre több magyar nő megy prostituáltnak Németországba, a legtöbbjük napi 12 órában nyújt szexuális szolgáltatásokat, és többségük meglehetősen utálja. A rémes hazai gazdasági körülményeik, a család felől érkező nyomás, a gyorsan érkező pénz csábítása, a nyelvtudás hiánya, a valakihez tartozás vágya vagy a fizikai és pszichikai kényszerítés pedig végül oda vezet, hogy az észak-németországi városokban dolgozó magyar prostituált nők </p>
+                    <div class="emphasis">szinte kivétel nélkül odaadják egy férfinak az utált, de jövedelmező szexeléssel szerzett pénz egy jelentős részét.</div>
+                    <p>Pedig akár meg is tarthatnák maguknak az egészet.</p>
+                    <p>A modern stricik a Facebookon találnak rá azokra a fiatal nőkre, akiket aztán külföldön futtatnak, sőt, gyakran a személyes jelenlétük sem szükséges, mert a nők hazautalják nekik a pénzt</p>
+                </div>
+                <div class="ad halfpage"><img src="img/halfpage.jpg" alt=""></div>
+                <div class="ad mrect"><img src="img/mrect.png" alt=""></div>
+    		</div>
+    	</section>
+
+        <section>
+            <div class="layout-cover">
+                <video src="http://loopr-director.indavideo.hu/indaloop/002/364/289/utcai_hangulat_02.360.mp4" autoplay loop playsinline muted class="cover playWhenVisible"></video>
+            </div>
+        </section>
+
+        <section>
+            <div class="layout-textonly">
+                <div class="article-body">
+                    <h2>Hogy működik a bremerhaveni piros lámpás negyed?</h2>
+                    <p>Béla kócosan és álmosan bambul az ablakban, az utcáról csak annyi látszik belőle, hogy a csupasz felsőteste köldökig kilóg az ablakkeretből. Előző nap érkezett vissza Bremerhavenbe, pár napot otthon töltött Magyarországon a feleségével és a gyerekeivel. A világos és rendezett albérleti szoba hatalmas franciaágyán hosszú szőke hajú barátnője éppen csak ébredezik, pedig délután három van, de előző este jól ment az üzlet, reggel fél kilenckor kerültek ágyba.</p>
+                    <p>A férfi az órájára pillant, és bosszúsan megállapítja, hogy lemaradtak az ebédidőben érkezőkről. Ők azok a vendégek, akik a munkahelyen evésre engedélyezett fél órát nem egy szelet rántott húsra szánják, hanem egy gyors szexre a piros lámpás negyedben. De sebaj, enyhül meg, ma péntek van, aminek az estéje az egyik legjobb nap a héten.</p>
+                    <p>Az alacsony, kisfiús arcú Bélának nincs hagyományos értelemben vett munkája. Később, amikor beszélgetünk, mégis azt mondja, hogy dolgozni jött Bremerhavenbe. Ez a gyakorlatban azt jelenti, hogy a szexmunkás barátnőjével tartózkodik az észak-németországi kikötővárosban, a nő menedzserének tekinti magát, és az ő keresetéből él.</p>
+                    <img src="https://kep.index.hu/1/0/1424/14249/142496/14249656_eb2a84a9ddf8ccd13ac322f7d94cae8a_o.png" alt="">
+                    <p>Most a Lessingstrassét nézi az ablakból, ami az egyetlen utca, ahol legális a prostitúció a városban. A hosszú utca végén alig öt percet kell még sétálni, és máris a mindig hűvös Északi-tenger partján áll az ember, a sok kilométer hosszú kikötőben, a gigantikus méretű óceánjárók és kedvesen ringó vitorlás hajók előtt. A Lessingstrasse egészen központi helyen található a városban, egyáltalán nincs eldugva, konkrétan a világ legkiadósabb kéteurós kebabosát rejtő egyik főutca, a Hafenstrasse merőleges mellékutcájáról van szó, stratégiailag közeli elhelyezkedéssel a kikötő felé. A legtöbb kliens ugyanis a helyi férfiak mellett a matrózok és az óceánjárók nagy létszámú személyzete közül kerül ki. Ehhez korábban még az ide telepített hatalmas amerikai katonai bázis több tízezres legénysége is hozzászámolódott, amíg a kilencvenes évek elején fel nem számolták a bázist.</p>
+                    <p>Az utca mindkét oldalán álló épületek utcafrontján a földszinten ajtóként is funkcionáló ablakokkal felszerelt szobácskák, vagy ahogy az itteniek hívják, kabinok vannak, minden szexmunkásnak saját jut. Béla barátnője az utca szemközti oldalán lévő kabinban dolgozik, direkt úgy vették ki a lakást, hogy a férfi szemmel tarthassa a nőt. A földig érő ablak egyfajta kirakat, a portéka pedig a mosolyogva vagy éppen kifejezéstelen arccal vonagló prostituált. Amelyik ablakban a prostituált elérhető, ott nyitott a függöny. Azokban pedig, ahol épp folyik a biznisz, a függönyök be vannak húzva. A vendégek fel-alá sétálnak az ablakok előtt, vagy autóval cirkálnak körbe-körbe, és kiválasztják a nekik tetsző szexmunkást.</p>
+                    <figure>
+                        <video src="http://loopr-director.indavideo.hu/indaloop/002/350/067/kliensek.360.mp4" poster="http://pics.indavideo.hu/videos/002/350/067/5-1.jpg" autoplay loop playsinline muted></video>
+                        <figcaption>Esti utcakép a Lessingstrassén</figcaption>
+                        <figcaption class="source">Videó: Horváth Balázs</figcaption>
+                    </figure>
+                    <p>Bremerhavenben nagyjából százötven éve ugyanabban az utcában van a vigalmi negyed, ahol a helyi rendőrség adatai szerint most is körülbelül száznyolcvan prostituált dolgozik. Kétharmaduk magyar. Az utcában tizenöt nagy bérház van, mindegyiknek az aljában négy-hat kirakat, és a biznisz virágzik: fél év alatt három alkalommal jártam itt, de a legkülönbözőbb hónapokban és napszakokban sem tudtam olyan időpontban vagy időjárási viszontagság közepette érkezni, hogy minden ablak üresen tátongjon.</p>
+                    <blockquote>
+                        Igazán hétvégén este tíz-tizenegykor indul be az utca, és reggel hétig tart. Valaki jön szórakozás előtt, valaki utána. Reggel 6 és 8 óra között van a munka előtti forgalom. Ezek azok a vendégek, akik nem tudnak eljönni otthonról, ezért a munkára hivatkozva hamarabb elindulnak. Hétköznap ebédidőben is van a forgalomban egy fellángolás
+                    </blockquote>
+                    <p>– mondja Schmitz Erzsébet, az a magyar nő, aki az utcában kilenc épület kabinjait és lakásait kiadó cég munkatársa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="layout-cover darkbg">
+                <video autoplay loop playsinline muted class="contain playWhenVisible">
+                    <source src="img/vid1.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+    	<section>
+    		<div class="layout-2col textleft">
+                <div class="frame sticky">
+                    <img src="https://kep.index.hu/1/0/1425/14250/142501/14250102_2f5e01c783b3f8496996094015638e1b_o.jpg" class="cover">
+                </div>
+                <div class="article-body">
+                    <p>Az utcában a kirakatok mögötti 6-8 négyzetméteres (tiszta és rendes) kabinokban egy széles heverő, zuhanyzó, mosdó, egy bárszék, néhány jól fejlett plüssállat és giccses kép a berendezés. Béla és a barátnője, ahogy a többiek is az utcában, érvényes bérleti szerződéssel naponta 60 eurót fizetnek a kabinért, és további 20 eurót az itteni lakásukért, ez összesen naponta 24 ezer, tehát havi 720 ezer forintos kiadást jelent. Ebben a rezsi is benne van, és ez a bérleti összeg teljesen általánosnak tekinthető a németországi bordélyokban. A lakást és a kabint ugyanattól a cégtől bérlik, aminek Schmitz Erzsébet is az alkalmazottja.</p>
+                    <p>Az anyagiakról részeletesebben beszámoltunk korábbi videónkban:</p>
+                    <div class="linkpreview">
+                        <div class="image">
+                            <div class="csoki">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="18" viewBox="0 0 16 18">
+                                  <path fill="#fff" d="M15.854,9.306 L0.421,17.375 C0.205,17.543 0,17.455 0,17.181 L0,0.819 C0,0.544 0.203,0.457 0.42,0.625 L15.866,8.694 C16.084,8.862 16.072,9.138 15.854,9.306 Z"/>
+                                </svg>
+                                videó
+                            </div>
+                        </div>
+                        <div class="text">
+                            <div class="title">Végre nem zsák krumpliban, hanem euróban fizetnek</div>
+                            <div class="ajanlo">Szinte csak magyar lányok dolgoznak a német kikötőváros piros lámpás negyedében, és bár sokkal jobbak a körülmények, mint itthon, egyáltalán nem szeretnek idegenekkel szexelni.</div>
+                        </div>
+                    </div>
+                    <p>Egy klienssel töltött húsz perc 30 eurót (kb. 9200 forintot), fél óra 50 eurót (kb. 15 ezer forintot), egy óra 100 eurót (kb. 30 ezer forintot) hoz a konyhára a szexmunkásnak. A hétvégi csúcsidőszakban egymásnak adják a kilincset a kliensek. Egész sportcsapatot látunk érkezni az egyesület kisbuszával, kerekesszékben fekvő mozgássérültet gurítanak egy másik kabinba, sőt, találkozunk egy helyi politikussal is, aki tíz évvel ezelőtti válása óta két-három hetente jár az utcába szexelni.</p>
+                    <p>A 20 perces, 30 eurós alapszolgáltatásban az óvszeres orális szex és az óvszeres aktus szerepel, az ezen felüli extrákról egyénileg állapodik meg a szexmunkás és kliense. Extrának számíthat az anális szex, a fétisjátékok, a szado-mazo szex, a domina szerepjáték, a gumi nélküli szex, de akár a mell megérintése és a csók is. Az alapszolgáltatás általában egészen gyors üzlet, az utcában állva simán látni olyat, hogy mindössze öt-hat perc telik el onnantól kezdve, hogy a teljesen felöltözött férfi belép a kabinba, majd ugyanúgy kijön.</p>
+                    <blockquote>
+                        Jóformán ebben csak annyi van, hogy bejön, kettőt húzok a farkán, fölteszem a gumit, egy pár másodpercre bekapom, kutyapózba vágom magam, hogy ne is lássam a csávót, és ennyi a történet. Ha bármi többet akar ennél, akkor fizetnie kell
+                    </blockquote>
+                    <p>– mesélte Muci.</p>
+                </div>
+    		</div>
+    	</section>
+
+    	<section>
+    		<div class="layout-mosaik-2">
+                <figure>
+                    <img src="img/moz2.jpg" alt="">
+                    <figcaption>A bremerhaveni futtatók és Schmitz Erzsébet, a madám a hazai törvények szerint megvalósítják a kerítés, a kitartottság és a prostitúció elősegítése nevű bűncselekményeket.</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/moz1.jpg" alt="">
+                    <figcaption>Az érdekesség a történetben, hogy ezek a tevékenységek jelenleg teljesen legálisak Németországban.</figcaption>
+                </figure>
+    		</div>
+    	</section>
+
+        <section>
+            <div class="layout-textonly">
+                <div class="contain">
+                    <div class="ad roadblock"><img src="img/roadblock.jpg" alt=""></div>
+                    <div class="ad mrect"><img src="img/mrect2.png" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="layout-textonly">
+                <figure class="m-3763652-diagram">
+                    <h2>Mit gondolnak a magyarok a prostitúcióról?</h2>
+                    <div class="subheading">A Závecz Research 2016 augusztusban végzett országos reprezentatív közvélemény-kutatása szerint</div>
+                    <div class="m-3763652-diagram_container variant-donut">
+                        <ul class="m-3763652-diagram_list">
+                            <li class="m-3763652-diagram_list_item">
+                                <span class="m-3763652-diagram_caption">Minden felnőtt nőnek jogában áll eldönteni, hogy akar-e prostituáltként dolgozni, vagy sem.</span>
+                                <div class="m-3763652-diagram_list_item_container">
+                                    <div class="m-3763652-diagram_donut color-light">
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); left: 0;">65%</span>
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(35% - (45px / 2)); right: calc(20% - (45px / 2));">35%</span>
+                                        <div class="m-3763652-diagram_donut_slice slice-1"></div>
+                                        <div class="m-3763652-diagram_donut_slice slice-2"></div>
+                                    </div>
+                                    <dl class="m-3763652-diagram_legend h-visibility-off_medium-up variant-inline">
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                                        </div>
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </li>
+                            <li class="m-3763652-diagram_list_item">
+                                <span class="m-3763652-diagram_caption">Ha Magyarországon több munka lenne, nem lenne annyi prostituált.</span>
+                                <div class="m-3763652-diagram_list_item_container">
+                                    <div class="m-3763652-diagram_donut color-base">
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); left: 0;">45%</span>
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); right: 0;">55%</span>
+                                        <div class="m-3763652-diagram_donut_slice slice-3"></div>
+                                        <div class="m-3763652-diagram_donut_slice slice-4"></div>
+                                    </div>
+                                    <dl class="m-3763652-diagram_legend h-visibility-off_medium-up variant-inline">
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                                        </div>
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </li>
+                            <li class="m-3763652-diagram_list_item">
+                                <span class="m-3763652-diagram_caption">A prostituáltak megérdemlik, ha megveri őket a vendégük. Minek választottak ilyen munkát?!</span>
+                                <div class="m-3763652-diagram_list_item_container">
+                                    <div class="m-3763652-diagram_donut color-base">
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(20% - (45px / 2)); left: calc(35% - (45px / 2));">14%</span>
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); right: 0;">86%</span>
+                                        <div class="m-3763652-diagram_donut_slice slice-5"></div>
+                                        <div class="m-3763652-diagram_donut_slice slice-6"></div>
+                                    </div>
+                                    <dl class="m-3763652-diagram_legend h-visibility-off_medium-up variant-inline">
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                                        </div>
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </li>
+                            <li class="m-3763652-diagram_list_item">
+                                <span class="m-3763652-diagram_caption">Jó lenne, ha Magyarországon újra legálisan működhetnének bordélyházak.</span>
+                                <div class="m-3763652-diagram_list_item_container">
+                                    <div class="m-3763652-diagram_donut color-base">
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); left: 0;">50%</span>
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); right: 0;">50%</span>
+                                        <div class="m-3763652-diagram_donut_slice slice-7"></div>
+                                        <div class="m-3763652-diagram_donut_slice slice-8"></div>
+                                    </div>
+                                    <dl class="m-3763652-diagram_legend h-visibility-off_medium-up variant-inline">
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                                        </div>
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </li>
+                            <li class="m-3763652-diagram_list_item">
+                                <span class="m-3763652-diagram_caption">A prostitúció a nők elnyomásának egyik szélsőséges formája, valamilyen szinten minden prostituáltat kényszeríti valaki.</span>
+                                <div class="m-3763652-diagram_list_item_container">
+                                    <div class="m-3763652-diagram_donut color-base">
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); left: 0;">46%</span>
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); right: 0;">54%</span>
+                                        <div class="m-3763652-diagram_donut_slice slice-9"></div>
+                                        <div class="m-3763652-diagram_donut_slice slice-10"></div>
+                                    </div>
+                                    <dl class="m-3763652-diagram_legend h-visibility-off_medium-up variant-inline">
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                                        </div>
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </li>
+                            <li class="m-3763652-diagram_list_item">
+                                <span class="m-3763652-diagram_caption">A prostitúció munkának tekinthető pénzkereseti lehetőség.</span>
+                                <div class="m-3763652-diagram_list_item_container">
+                                    <div class="m-3763652-diagram_donut color-base">
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); left: 0;">48%</span>
+                                        <span class="m-3763652-diagram_donut_legend" style="top: calc(50% - (45px / 2)); right: 0;">52%</span>
+                                        <div class="m-3763652-diagram_donut_slice slice-11"></div>
+                                        <div class="m-3763652-diagram_donut_slice slice-12"></div>
+                                    </div>
+                                    <dl class="m-3763652-diagram_legend h-visibility-off_medium-up variant-inline">
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                                        </div>
+                                        <div class="m-3763652-diagram_legend_item">
+                                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                                        </div>
+                                    </dl>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <dl class="m-3763652-diagram_legend h-visibility-off_mid-small-down variant-block">
+                        <div class="m-3763652-diagram_legend_item">
+                            <dt class="m-3763652-diagram_legend_item_term color-1"></dt>
+                            <dd class="m-3763652-diagram_legend_item_definition">egyetért</dd>
+                        </div>
+                        <div class="m-3763652-diagram_legend_item">
+                            <dt class="m-3763652-diagram_legend_item_term color-4"></dt>
+                            <dd class="m-3763652-diagram_legend_item_definition">nem ért egyet</dd>
+                        </div>
+                    </dl>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <div class="layout-cover">
+                <div class="article-body">
+                    <h1 class="fadein">A legtöbb magyar válaszadó tehát megengedő a prostitúcióval szemben.</h1>
+                </div>
+                <div class="darken-cover"></div>
+                <img src="img/cover2.jpg" alt="" class="cover">
+            </div>
+        </section>
+
+        <section>
+            <div class="backcover">
+                <div class="col-1">
+                    <div class="col-1-container">
+                        <div class="credits">
+                            <h2>Stáb</h2>
+                            <div class="author">
+                                <div class="title">Szerző</div>
+                                <div class="card">
+                                    <img src="img/author1.jpg" alt="">
+                                    <div class="namefollow">
+                                        <div class="name">Munk Veronika</div>
+                                        <img src="img/kovetes.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="author">
+                                <div class="title">Koncepció</div>
+                                <div class="card">
+                                    <img src="img/author2.jpg" alt="">
+                                    <div class="namefollow">
+                                        <div class="name">Szabó Zoltán</div>
+                                        <img src="img/kovetes.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="author">
+                                <div class="title">Videók</div>
+                                <div class="card">
+                                    <img src="img/author3.jpg" alt="">
+                                    <div class="namefollow">
+                                        <div class="name">Jelinek Dóra</div>
+                                        <img src="img/kovetes.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="author">
+                                <div class="title">Diagram</div>
+                                <div class="card">
+                                    <img src="img/author4.jpg" alt="">
+                                    <div class="namefollow">
+                                        <div class="name">Hangyás Gergely</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="fb-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="10" height="20" viewBox="0 0 10 20">
+                              <path fill="#FFFFFF" d="M23.2475,31 L19.5,31 L19.5,21 L17,21 L17,17.5537109 L19.5,17.5525781 L19.4959375,15.5222656 C19.4959375,12.7107031 20.2583203,11 23.5701562,11 L26.3275,11 L26.3275,14.4469531 L24.6042578,14.4469531 C23.3145703,14.4469531 23.2525391,14.9285156 23.2525391,15.8275 L23.2474219,17.5525781 L26.346875,17.5525781 L25.9814844,20.9988672 L23.25,21 L23.2475,31 Z" transform="translate(-17 -11)"/>
+                            </svg>
+                            <span><span class="landscape-only">cikk </span>megosztás<span class="landscape-only">a</span> facebookon</span>
+                            <span class="count">1750</span>
+                        </a>
+                    </div>
+                </div>
+                <aside class="m-suggestions">
+                    <h2>Még!</h2>
+                    <ul class="m-suggestions_list_2col">
+                        <li class="m-suggestions_list_item">
+                            <a class="m-suggestions_list_item_link" href="http://index.hu/belfold/2016/06/09/es_akkor_felszalltam_a_prostitualtakkal_teli_buszra/">
+                                <img alt="" class="m-suggestions_list_item_link_image" src="http://kep.cdn.indexvas.hu/1/0/1193/11931/119311/11931135_442819_785e275ee4cdeb24064bbad7113ac2af_wm.jpg">
+                                <div class="m-suggestions_list_item_link_content">
+                                    <span class="m-suggestions_list_item_link_content_title">És akkor felszálltam a prostituáltakkal teli buszra</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="m-suggestions_list_item">
+                            <a class="m-suggestions_list_item_link" href="http://index.hu/kulfold/2016/06/02/nemetorszag_nem_adja_a_magyar_madamot_magyarorszagnak/">
+                                <img alt="" class="m-suggestions_list_item_link_image" src="http://kep.cdn.indexvas.hu/1/0/1190/11903/119039/11903990_440590_ae53d8e95f59065913394d95c436367d_wm.jpg">
+                                <div class="m-suggestions_list_item_link_content">
+                                    <span class="m-suggestions_list_item_link_content_title">Németország nem adja a magyar madámot Magyarországnak</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="m-suggestions_list_3col">
+                        <li class="m-suggestions_list_item">
+                            <a class="m-suggestions_list_item_link" href="http://index.hu/kulfold/2016/03/16/a_vendeget_ugy_kezelem_mint_egy_targyat/">
+                                <img alt="" class="m-suggestions_list_item_link_image" src="http://kep.cdn.indexvas.hu/1/0/1127/11272/112720/11272001_392997_013335e776a28a072c75c6ea7911eba0_wm.jpg">
+                                <div class="m-suggestions_list_item_link_content">
+                                    <span class="m-suggestions_list_item_link_content_title">A vendéget úgy kezelem, mint egy tárgyat</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="m-suggestions_list_item">
+                            <a class="m-suggestions_list_item_link" href="http://index.hu/video/2016/04/06/magyar_lanyok_nyugaton_2._parkapcsolatok_prostitucio_nemetorszag/">
+                                <img alt="" class="m-suggestions_list_item_link_image" src="http://kep.cdn.indexvas.hu/1/0/1145/11455/114552/11455219_405639_59e53f12eea498f93d6c5c6df6a2952c_wm.jpg">
+                                <div class="m-suggestions_list_item_link_content">
+                                    <span class="m-suggestions_list_item_link_content_title">A párom nehezen viseli, hogy ezt csinálom</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="m-suggestions_list_item">
+                            <a class="m-suggestions_list_item_link" href="http://index.hu/video/2016/04/04/magyar_lanyok_nyugaton_1._vegre_nem_zsak_krumpliban_hanem_euroban_fizetnek/">
+                                <img alt="" class="m-suggestions_list_item_link_image" src="http://kep.cdn.indexvas.hu/1/0/1144/11440/114406/11440603_404561_f5846f36403046ed99cc95da499c1e52_wm.jpg">
+                                <div class="m-suggestions_list_item_link_content">
+                                    <span class="m-suggestions_list_item_link_content_title">Végre nem zsák krumpliban, hanem euróban fizetnek</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="m-suggestions_list_1col">
+                        <li class="m-suggestions_list_item">
+                            <a class="m-suggestions_list_item_link" href="http://index.hu/video/2016/04/08/magyar_lanyok_nyugaton_3/">
+                                <img alt="" class="m-suggestions_list_item_link_image" src="http://kep.cdn.indexvas.hu/1/0/1147/11473/114735/11473545_406957_8e82159e01952bad146b3a387bad8909_wm.jpg">
+                                <div class="m-suggestions_list_item_link_content">
+                                    <span class="m-suggestions_list_item_link_content_title">Amikor a kislányom ovis lesz, abbahagyom</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+    </article>
+<script src="js/main.js"></script>
+</body>
+</html>
