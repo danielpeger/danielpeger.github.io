@@ -1,0 +1,197 @@
+/* --------------------------------
+Mixins and variables
+-------------------------------- */
+/* --------------------------------
+Primary style
+-------------------------------- */
+*, *::after, *::before {
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #F90;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    color: #323232;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-size: 1.05rem;
+}
+
+@media screen and (min-width: 30rem) {
+    body {
+        font-size: calc(0.5vw + 0.9rem);
+    }
+}
+
+@media screen and (min-width: 60rem) {
+    body {
+        font-size: 1.2rem;
+    }
+}
+
+.article-body {
+    width: 100vw;
+    max-width: 40rem;
+    padding: 0 1.3125rem;
+}
+
+.article-body {
+    line-height: 1.6rem;
+}
+
+@media screen and (min-width: 30rem) {
+    .article-body {
+        line-height: calc(0.5vw + 1.45rem);
+    }
+}
+
+@media screen and (min-width: 60rem) {
+    .article-body {
+        line-height: 1.75rem;
+    }
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: "Source Sans Pro", sans-serif;
+    margin: 3.5rem 0 0 0;
+    font-weight: 900;
+}
+
+h1 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 29.85174px;
+}
+
+@media screen and (min-width: 480px) {
+    h1 {
+        font-size: calc(4.25258vw + 9.43933px);
+    }
+}
+
+@media screen and (min-width: 960px) {
+    h1 {
+        font-size: 50.26414px;
+    }
+}
+
+h2 {
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 22.3944px;
+}
+
+@media screen and (min-width: 480px) {
+    h2 {
+        font-size: calc(1.8065vw + 13.7232px);
+    }
+}
+
+@media screen and (min-width: 960px) {
+    h2 {
+        font-size: 31.0656px;
+    }
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+h4 {
+    font-size: 1rem;
+}
+
+h5 {
+    font-size: 1rem;
+}
+
+p {
+    margin: 1.75rem 0 0 0;
+}
+
+a {
+    color: #995c00;
+}
+
+.cd-section > div {
+    background-color: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+    border-bottom: 1px solid lightgrey;
+}
+
+.cd-section:first-of-type > div::before {
+    display: none;
+}
+
+.cd-section > div {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* Force Hardware Acceleration */
+    -webkit-transform: translateZ(0);
+    -moz-transform: translateZ(0);
+    -ms-transform: translateZ(0);
+    -o-transform: translateZ(0);
+    transform: translateZ(0);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+
+.cd-vertical-nav {
+    /* lateral navigation */
+    position: fixed;
+    z-index: 1;
+    right: 3%;
+    top: 50%;
+    bottom: auto;
+    -webkit-transform: translateY(-50%);
+    -moz-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    transform: translateY(-50%);
+    display: none;
+    display: block;
+}
+
+.cd-vertical-nav a {
+    display: block;
+    height: 40px;
+    width: 40px;
+    /* image replace */
+    overflow: hidden;
+    text-indent: 100%;
+    white-space: nowrap;
+    background: url(../img/cd-icon-arrow.svg) no-repeat center center;
+}
+
+.cd-vertical-nav a.cd-prev {
+    -webkit-transform: rotate(180deg);
+    -moz-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    -o-transform: rotate(180deg);
+    transform: rotate(180deg);
+    margin-bottom: 10px;
+}
+
+.cd-vertical-nav a.inactive {
+    visibility: hidden;
+    opacity: 0;
+    -webkit-transition: opacity 0.2s 0s, visibility 0s 0.2s;
+    -moz-transition: opacity 0.2s 0s, visibility 0s 0.2s;
+    transition: opacity 0.2s 0s, visibility 0s 0.2s;
+}

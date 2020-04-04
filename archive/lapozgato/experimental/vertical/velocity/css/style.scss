@@ -1,0 +1,202 @@
+/* --------------------------------
+Mixins and variables
+-------------------------------- */
+
+@import 'bourbon/bourbon'; // http://bourbon.io/
+
+@import '../partials/mixins'; // custom mixins
+
+@import '../partials/layout'; // responsive grid and media queries
+
+//Fluid type by Mike Riethmuller
+@mixin fluid-type($properties, $min-screen, $max-screen, $min-value, $max-value) {
+  & {
+    @each $property in $properties {
+      #{$property}: $min-value;
+    }
+    @media screen and (min-width: $min-screen) {
+      @each $property in $properties {
+        #{$property}: calc-interpolation($min-screen, $min-value, $max-screen, $max-value);
+      }
+    }
+    @media screen and (min-width: $max-screen) {
+      @each $property in $properties {
+        #{$property}: $max-value;
+      }
+    }
+  }
+}
+
+// Requires the calc-interpolation function which can also be used independently
+@function calc-interpolation($min-screen, $min-value, $max-screen, $max-value) {
+  $a: ($max-value - $min-value) / ($max-screen - $min-screen);
+  $b: $min-value - $a * $min-screen;
+  $sign: "+";
+  @if ($b < 0) {
+    $sign: "-";
+    $b: abs($b);
+  }
+  @return calc(#{$a*100}vw #{$sign} #{$b});
+}
+
+//Fluid type settings
+$min-viewport-width: 30;
+$max-viewport-width: 60;
+
+$min-base-fontsize: 1.05;
+$max-base-fontsize: 1.2;
+
+$min-lineheight: 1.6;
+$base-lineheight: 1.75;
+
+$min-modularscale: 1.333;
+$max-modularscale: 1.618;
+
+//Fonts and colors
+$display-font: 'Source Sans Pro', sans-serif;
+$text-font: 'Open Sans', sans-serif;
+
+$background-color: #FFF;
+$text-color: #323232;
+$primary-brand-color: #F90;
+$link-color: darken( $primary-brand-color, 20% );
+
+/* --------------------------------
+Primary style
+-------------------------------- */
+
+*, *::after, *::before {
+	box-sizing: border-box;
+}
+
+html {
+    background-color: $primary-brand-color;
+}
+
+body {
+    @include fluid-type(font-size, $min-viewport-width*1rem, $max-viewport-width*1rem, $min-base-fontsize*1rem, $max-base-fontsize*1rem);
+	font-family: $text-font;
+	color: $text-color;
+	@include font-smoothing;
+}
+
+.article-body{
+    width: 100vw;
+    max-width: 40rem;
+    padding: 0 $base-lineheight*.75rem;
+    @include fluid-type(line-height, $min-viewport-width*1rem, $max-viewport-width*1rem, $min-lineheight*1rem, $base-lineheight*1rem);
+}
+
+h1, h2, h3, h4, h5{
+    font-family: $display-font;
+    margin: $base-lineheight*2rem 0 0 0;
+    font-weight: 900;
+}
+
+h1 {
+    $max-h1-fontsize:  $max-modularscale*$max-modularscale*$max-base-fontsize*16px;
+    $min-h1-fontsize:  $min-modularscale*$min-modularscale*$min-base-fontsize*16px;
+    @include fluid-type(font-size, $min-viewport-width*16px, $max-viewport-width*16px, $min-h1-fontsize, $max-h1-fontsize);
+    line-height: 1.2;
+}
+
+h2 {
+    $max-h2-fontsize:  $max-modularscale*$max-base-fontsize*16px;
+    $min-h2-fontsize:  $min-modularscale*$min-base-fontsize*16px;
+    @include fluid-type(font-size, $min-viewport-width*16px, $max-viewport-width*16px, $min-h2-fontsize, $max-h2-fontsize);
+    line-height: 1.3;
+}
+
+h3 { font-size: 1rem; }
+h4 { font-size: 1rem; }
+h5 { font-size: 1rem; }
+
+p {
+  margin: $base-lineheight*1rem 0 0 0;
+}
+
+a {
+	color: $link-color;
+}
+
+.cd-section {
+
+    > div{
+        background-color: $background-color;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        min-height: 100vh;
+        border-bottom: 1px solid lightgrey;
+    }
+
+	// &:first-of-type > div {
+	// 	background-color: $color-1;
+    //
+	// 	&::before {
+	// 		/* alert -> all scrolling effects are not visible on small devices */
+	// 		content: 'Effects not visible on mobile!';
+	// 		position: absolute;
+	// 		width: 100%;
+	// 		text-align: center;
+	// 		top: 20px;
+	// 		z-index: 2;
+	// 		font-weight: bold;
+	// 		font-size: 1.3rem;
+	// 		text-transform: uppercase;
+	// 		color: tint($color-1, 30%);
+	// 	}
+	// }
+}
+
+.cd-section:first-of-type > div::before {
+	display: none;
+}
+
+.cd-section > div {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+
+	/* Force Hardware Acceleration */
+	@include transform(translateZ(0));
+	@include backface-visibility(hidden);
+}
+
+.cd-vertical-nav {
+	/* lateral navigation */
+	position: fixed;
+	z-index: 1;
+	right: 3%;
+	@include center(y);
+	display: none;
+
+	a {
+		display: block;
+		height: 40px;
+		width: 40px;
+
+		/* image replace */
+		overflow: hidden;
+		text-indent: 100%;
+		white-space: nowrap;
+
+		background: url(../img/cd-icon-arrow.svg) no-repeat center center;
+
+		&.cd-prev {
+			@include transform(rotate(180deg));
+			margin-bottom: 10px;
+		}
+
+		&.inactive {
+			visibility: hidden;
+			opacity: 0;
+			@include transition(opacity 0.2s 0s, visibility 0s 0.2s);
+		}
+	}
+
+	display: block;
+
+}

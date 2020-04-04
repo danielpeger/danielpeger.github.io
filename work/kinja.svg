@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="180" aria-label="Group 5" viewBox="0 0 177 180">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="Group 5" viewBox="0 0 177 177">
 	<defs>
-		<path id="kinja-a" d="M5.33 1.84C19.82.6 37.06 0 57.06 0 78.79 0 116.8.72 171.1 2.17a5.82 5.82 0 0 1 5.66 6.05c-1.4 35.4-2.09 62.55-2.09 81.44 0 18.91.7 46.78 2.1 83.63a5.82 5.82 0 0 1-5.82 6.04H5.82A5.82 5.82 0 0 1 0 173.5V7.64a5.82 5.82 0 0 1 5.33-5.8z"/>
+		<path id="kinja-a" d="M5.34 1.81C19.82.61 37.06 0 57.06 0 78.79 0 116.8.71 171.1 2.14a5.82 5.82 0 0 1 5.66 6.05c-1.4 34.91-2.09 61.68-2.09 80.31 0 18.65.7 46.13 2.1 82.45a5.82 5.82 0 0 1-5.82 6.05H5.82A5.82 5.82 0 0 1 0 171.18V7.62a5.82 5.82 0 0 1 5.34-5.8z"/>
 		<path id="kinja-d" d="M74.32 0c1.14 0 2.06.92 2.06 2.06v14.46c0 1.14-.92 2.06-2.06 2.06H43.5l-4.42 4.13-4.42-4.13H2.05A2.06 2.06 0 0 1 0 16.52V2.06C0 .92.92 0 2.06 0h72.26z"/>
 		<filter id="kinja-c" width="105.2%" height="117.6%" x="-2.6%" y="-4.4%" filterUnits="objectBoundingBox">
 			<feOffset dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
