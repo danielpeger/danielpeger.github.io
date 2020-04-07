@@ -28,7 +28,7 @@ export default function Onion() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="onion"></Carousel>
+          <Carousel assetFolder="ccbp" loopVideos></Carousel>
           <p>
             Creative Code Budapest is a local community of artists, techies and
             tinkerers. We organize{" "}
