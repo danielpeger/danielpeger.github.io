@@ -63,9 +63,11 @@ export default function Onion() {
         <ProjectAside>
           <section>
             <h3>Client</h3>
-            <ul>
-              <li>Creative Code Budapest</li>
-            </ul>
+            <p>
+              <a href="https://www.creativecodebudapest.com/">
+                Creative Code Budapest
+              </a>
+            </p>
           </section>
           <section>
             <h3>Scope</h3>

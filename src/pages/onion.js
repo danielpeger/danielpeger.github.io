@@ -81,9 +81,9 @@ export default function Onion() {
         <ProjectAside>
           <section>
             <h3>Client</h3>
-            <ul>
-              <li>G/O Media</li>
-            </ul>
+            <p>
+              <a href="https://kinja.com/">G/O Media</a>
+            </p>
           </section>
           <section>
             <h3>Scope</h3>

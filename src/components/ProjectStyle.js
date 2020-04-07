@@ -18,7 +18,7 @@ export const ProjectMain = styled.main`
 
 export const ProjectAside = styled.aside`
   ${media.xSmallOnly`
-    padding: var(--xl) var(--m) var(--6xl) var(--m);
+    padding: var(--3xl) var(--m) var(--6xl) var(--m);
     margin-right: calc(-1 * var(--m));
     margin-left: calc(-1 * var(--m));
   `}
@@ -36,13 +36,27 @@ export const ProjectAside = styled.aside`
     background-position: top center;
   `}
 
-  section:not(:last-child) {
-    margin-bottom: var(--xxl);
+  section {
+    ${media.smallDown`
+      display: flex;
+      align-items: baseline;
+    `}
+    &:not(:last-child) {
+      margin-bottom: var(--xxl);
+    }
   }
 
   h3 {
-    margin-bottom: var(--6xs);
     font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
+
+    ${media.smallDown`
+      width: 45px;
+      margin-right: var(--m);
+      margin-bottom: 0;
+    `}
+    ${media.mediumUp`
+      margin-bottom: var(--6xs);
+    `}
   }
 
   li {

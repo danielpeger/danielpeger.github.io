@@ -89,21 +89,17 @@ export default function Kinja() {
         <ProjectAside>
           <section>
             <h3>Client</h3>
-            <ul>
-              <li>G/O Media</li>
-            </ul>
+            <p>
+              <a href="https://kinja.com/">G/O Media</a>
+            </p>
           </section>
           <section>
             <h3>Scope</h3>
-            <ul>
-              <li>Design system</li>
-            </ul>
+            <p>Design system</p>
           </section>
           <section>
             <h3>Role</h3>
-            <ul>
-              <li>Maintainer</li>
-            </ul>
+            <p>Maintainer</p>
           </section>
           <section>
             <h3>Tools</h3>

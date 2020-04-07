@@ -36,8 +36,8 @@ export default function Indexhu() {
           </p>
           <p>
             I was part of a 3-person team restructuring and visually refreshing
-            Index's iOS app in 2017. I was mainly responsible for project
-            management and information architecture design. The challenge was to
+            Index's iOS app in 2017. I was mainly responsible for research, in
+            formation architecture and project management. The challenge was to
             make discovering and navigating publications, their sub-sections,
             content types (articles, videos, podcasts) and app functions
             (notifications, bookmarks, top charts) simple and intuitive.
@@ -58,22 +58,20 @@ export default function Indexhu() {
         <ProjectAside>
           <section>
             <h3>Client</h3>
-            <ul>
-              <li>Index.hu</li>
-            </ul>
+            <p>
+              <a href="https://index.hu/">Index.hu</a>
+            </p>
           </section>
           <section>
             <h3>Scope</h3>
-            <ul>
-              <li>Native iOS app redesign</li>
-            </ul>
+            <p>Native iOS app redesign</p>
           </section>
           <section>
             <h3>Role</h3>
             <ul>
-              <li>Project management</li>
               <li>UX Research</li>
               <li>Information architecture</li>
+              <li>Project management</li>
             </ul>
           </section>
           <section>
