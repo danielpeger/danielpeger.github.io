@@ -1,0 +1,118 @@
+import React from "react"
+import SEO from "../components/SEO"
+import GlobalStyle, { Root } from "../components/GlobalStyle"
+import Header from "../components/Header"
+import Button from "../components/Button"
+import Carousel from "../components/Carousel"
+import {
+  ProjectSection,
+  ProjectTitle,
+  LinkArrowDesktop,
+  LinkArrowMobile,
+  ProjectMain,
+  ProjectAside,
+} from "../components/ProjectStyle"
+import Mark from "../components/Mark"
+
+export default function Onion() {
+  return (
+    <Root>
+      <SEO title={`Creative Code Budapest - Dani Péger`} pathname={"ccbp"} />
+      <GlobalStyle />
+      <Header />
+      <ProjectSection project>
+        <ProjectTitle>
+          <a href="https://www.creativecodebudapest.com/">
+            Creative Code Budapest <LinkArrowDesktop />
+            <LinkArrowMobile />
+          </a>
+        </ProjectTitle>
+        <ProjectMain>
+          <Carousel assetFolder="onion"></Carousel>
+          <p>
+            Creative Code Budapest is a local community of artists, techies and
+            tinkerers. We organize{" "}
+            <a href="https://www.meetup.com/Creative-Code-Budapest/">meetups</a>{" "}
+            and publish an{" "}
+            <a href="https://soundcloud.com/user-106163440/tracks">
+              interview podcast
+            </a>
+            . It's all done by a bunch of nice folks from Budapest, but the head
+            of the operation is the amazing{" "}
+            <a href="https://www.rita.cloud/">Rita Eperjesi</a>.
+          </p>
+          <p>
+            I usually help out with event logistics and take photos. I also
+            designed and built a gatsby site for the community: a simple backlog
+            of meetups, speakers and photos. Zoli Szalay is responsible for the
+            hero sketch, he does{" "}
+            <a href="https://www.instagram.com/INSgraphizm/">
+              cool art in processing
+            </a>
+            . Check out the site at{" "}
+            <a href="https://www.creativecodebudapest.com/">
+              creativecodebudapest.com
+            </a>{" "}
+            and see the source{" "}
+            <a href="https://github.com/danielpeger/creativecode-budapest">
+              on github
+            </a>
+            .
+          </p>
+        </ProjectMain>
+        <ProjectAside>
+          <section>
+            <h3>Client</h3>
+            <ul>
+              <li>Creative Code Budapest</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Scope</h3>
+            <ul>
+              <li>Meetups</li>
+              <li>Website</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Role</h3>
+            <ul>
+              <li>Organizing events</li>
+              <li>Photography</li>
+              <li>Web design and development</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Tools</h3>
+            <ul>
+              <li>Sketch</li>
+              <li>React</li>
+              <li>Gatsby</li>
+              <li>Netlify</li>
+              <li>Lightroom</li>
+            </ul>
+          </section>
+        </ProjectAside>
+      </ProjectSection>
+    </Root>
+  )
+}
+
+export const query = graphql`
+  query {
+    allFile(
+      filter: { relativeDirectory: { eq: "onion" } }
+      sort: { fields: childImageSharp___fluid___originalName }
+    ) {
+      edges {
+        node {
+          childImageSharp {
+            fluid(maxWidth: 2000) {
+              ...GatsbyImageSharpFluid
+            }
+          }
+        }
+      }
+    }
+  }
+`

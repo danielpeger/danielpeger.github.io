@@ -1,0 +1,45 @@
+{
+  "name": "daniel-peger",
+  "private": true,
+  "description": "Daniel is a UI designer and developer.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "scripts": {
+    "build": "gatsby build",
+    "develop": "gatsby develop -H 0.0.0.0",
+    "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
+    "start": "npm run develop",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean",
+    "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
+  },
+  "dependencies": {
+    "babel-plugin-styled-components": "^1.10.6",
+    "bowser": "^2.9.0",
+    "flickity": "^2.2.1",
+    "gatsby": "^2.20.2",
+    "gatsby-image": "^2.2.41",
+    "gatsby-plugin-manifest": "^2.3.1",
+    "gatsby-plugin-react-helmet": "^3.2.0",
+    "gatsby-plugin-react-svg": "^2.1.2",
+    "gatsby-plugin-sharp": "^2.5.1",
+    "gatsby-plugin-styled-components": "^3.1.14",
+    "gatsby-source-filesystem": "^2.1.48",
+    "gatsby-transformer-sharp": "^2.3.16",
+    "react": "^16.12.0",
+    "react-dom": "^16.12.0",
+    "react-flickity-component": "^3.5.0",
+    "react-helmet": "^5.2.1",
+    "styled-components": "^4.4.1"
+  },
+  "devDependencies": {
+    "prettier": "^1.19.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gatsbyjs/gatsby-starter-hello-world"
+  },
+  "bugs": {
+    "url": "https://github.com/gatsbyjs/gatsby/issues"
+  }
+}
