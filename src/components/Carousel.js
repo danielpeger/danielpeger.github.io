@@ -38,11 +38,7 @@ const FlickityElement = styled(Flickity)`
     top: 50%;
     cursor: pointer;
     user-select: none;
-    background: url('/highlight/squareButton.svg');
-    background-repeat: no-repeat;
-    background-size: 100%;
-    background-position: center;
-
+  
     &:hover {
       filter: brightness(103%);
     }

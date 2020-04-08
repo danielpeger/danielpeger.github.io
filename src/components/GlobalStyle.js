@@ -103,8 +103,14 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h1 {
-		font-size: var(--xl);
-		line-height: var(--3xl);
+		${media.xSmallOnly`
+			line-height: var(--3xl);
+			font-size: var(--xl);
+		`}
+		${media.smallUp`
+			font-size: var(--xxl);
+			line-height: var(--4xl);
+		`}
 	}
 
 	h2 {
