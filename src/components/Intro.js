@@ -6,15 +6,17 @@ import Mark from "../components/Mark"
 
 const IntroContainer = styled(Section)`
   min-height: calc(2 * var(--8xl));
-  height: 80vh;
+
   box-sizing: border-box;
   place-items: end;
 
   ${media.smallDown`
+    height: 68vh;
     padding: var(--5xl) 0;
   `}
 
   ${media.smallUp`
+    height: 80vh;
     padding: var(--10xl) 0;
   `}
 `
