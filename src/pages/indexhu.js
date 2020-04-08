@@ -1,5 +1,6 @@
 import React from "react"
 import styled from "styled-components"
+import media from "../utils/media"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Header from "../components/Header"
@@ -19,8 +20,16 @@ import ThreeplusStarts from "../../static/threeplusStarts.svg"
 
 const Rating = styled.strong`
   display: inline-block;
+
+  ${media.smallUp`
+    line-height: var(--xl);
+  `}
+  ${media.xSmallOnly`
+    line-height: var(--xxl);
+  `}
   svg {
     vertical-align: top;
+    fill: var(--highlight);
   }
 `
 

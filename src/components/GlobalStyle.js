@@ -16,8 +16,8 @@ const RootElement = styled.main`
 	--highlight: #F7DF63;
 
 	/* Typography */
-	--bold: 670;
-	--regular: ${props => (props.device === "mobile" ? 500 : 425)};
+	--bold: ${props => (props.device === "mobile" ? 800 : 670)};
+	--regular: ${props => (props.device === "mobile" ? 470 : 425)};
 	--wide: 61;
 	--narrow: 47;
 	font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
@@ -48,18 +48,6 @@ const RootElement = styled.main`
 	--8xl: calc(var(--m) * ${Math.pow(scale, 9)});
 	--9xl: calc(var(--m) * ${Math.pow(scale, 10)});
 	--10xl: calc(var(--m) * ${Math.pow(scale, 11)});
-
-	strong,
-	h1,
-	h2,
-	h3 {
-		font-weight: 400;
-		${props =>
-      (props.browser === "Safari" || props.os === "iOS") &&
-      css`
-        letter-spacing: -1px;
-      `};
-	}
 `
 
 export const Root = ({ className, children }) => {
@@ -92,12 +80,15 @@ const GlobalStyle = createGlobalStyle`
 		-webkit-font-feature-settings: "kern" 1;
 		-webkit-font-smoothing: subpixel-antialiased;
 	}
+
+	* {
+		font-weight: 400 !important;
+	}
 	
   body {
 		margin: 0;
 		padding: 0;
 		font-family: Konsole;
-		font-weight: 400;
 		background-color: #FFF;
 		color: #000;
 	}

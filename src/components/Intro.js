@@ -26,7 +26,6 @@ const IntroContainer = styled(Section)`
 `
 
 const H1 = styled.div`
-  font-weight: 400;
   width: 100%;
 
   ${media.smallDown`
