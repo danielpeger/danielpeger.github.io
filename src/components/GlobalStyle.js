@@ -16,7 +16,7 @@ const RootElement = styled.main`
 	--highlight: #F7DF63;
 
 	/* Typography */
-	--bold: 650;
+	--bold: 670;
 	--regular: ${props => (props.device === "mobile" ? 500 : 425)};
 	--wide: 61;
 	--narrow: 47;
@@ -53,6 +53,7 @@ const RootElement = styled.main`
 	h1,
 	h2,
 	h3 {
+		font-weight: 400;
 		${props =>
       (props.browser === "Safari" || props.os === "iOS") &&
       css`
@@ -103,7 +104,6 @@ const GlobalStyle = createGlobalStyle`
 
 	strong, h1, h2 {
 		font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
-		font-weight: 400;
 	}
 	
 	::selection {

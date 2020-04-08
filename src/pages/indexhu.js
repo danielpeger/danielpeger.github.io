@@ -17,7 +17,8 @@ import Mark from "../components/Mark"
 import FourplusStarts from "../../static/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/threeplusStarts.svg"
 
-const Flex = styled.span`
+const Rating = styled.strong`
+  display: inline-block;
   svg {
     vertical-align: top;
   }
@@ -64,13 +65,13 @@ export default function Indexhu() {
           <p>
             We received a lot of positive reviews as a result, and increased our
             App Store rating from{" "}
-            <strong>
-              3.7 <ThreeplusStarts css="vertical-align: top;" />
-            </strong>{" "}
+            <Rating>
+              3.7 <ThreeplusStarts />
+            </Rating>{" "}
             to{" "}
-            <strong>
-              4.6 <FourplusStarts css="vertical-align: top;" />
-            </strong>
+            <Rating>
+              4.6 <FourplusStarts />
+            </Rating>
             .
           </p>
         </ProjectMain>
