@@ -26,6 +26,7 @@ const Card = styled(Link)`
     margin-top: var(--4xs);
     margin-bottom: 0;
     text-transform: uppercase;
+    letter-spacing: 0.1px;
   }
 
   svg {

@@ -18,13 +18,13 @@ export const ProjectMain = styled.main`
 
 export const ProjectAside = styled.aside`
   ${media.xSmallOnly`
-    padding: var(--3xl) var(--m) var(--6xl) var(--m);
+    padding: var(--5xl) var(--m) var(--6xl) var(--m);
     margin-right: calc(-1 * var(--m));
     margin-left: calc(-1 * var(--m));
   `}
 
   ${media.smallOnly`
-    padding: var(--3xl) var(--xxl) var(--6xl) var(--xxl);;
+    padding: var(--5xl) var(--xxl) var(--6xl) var(--xxl);;
     margin-right: calc(-1 * var(--xxl));
     margin-left: calc(-1 * var(--xxl));
   `}
@@ -51,7 +51,7 @@ export const ProjectAside = styled.aside`
 
     ${media.smallDown`
       width: 45px;
-      margin-right: var(--m);
+      margin-right: var(--s);
       margin-bottom: 0;
     `}
     ${media.mediumUp`
@@ -60,19 +60,23 @@ export const ProjectAside = styled.aside`
   }
 
   li {
-    margin-bottom: var(--8xs);
     display: flex;
+    &:not(:last-child) {
+      margin-bottom: var(--8xs);
+    }
 
     &::before {
       content: '\u00b7';
       margin-right: var(--8xs);
+      ${media.smallDown`
+        display: none;
+      `}
     }
   }
 `
 
 export const LinkArrowDesktop = styled(ArrowLeftBold)`
   transform: rotate(-40deg);
-  margin-left: var(--8xs);
   ${media.xSmallOnly`
     display: none;
   `}
@@ -80,7 +84,6 @@ export const LinkArrowDesktop = styled(ArrowLeftBold)`
 
 export const LinkArrowMobile = styled(ArrowLeft)`
   transform: rotate(140deg);
-  margin-left: var(--8xs);
   ${media.smallUp`
     display: none;
   `}
@@ -95,7 +98,5 @@ export const ProjectTitle = styled.h1`
 
   a {
     text-decoration: none;
-    display: inline-flex;
-    align-items: center;
   }
 `

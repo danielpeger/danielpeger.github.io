@@ -1,12 +1,10 @@
-import React, { useEffect, useState } from "react"
-import styled, { createGlobalStyle, css } from "styled-components"
-import Bowser from "bowser"
+import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
 const scale = 1.16
 
-const RootElement = styled.main`
+export const Root = styled.main`
 	/* Colors */
 	--black: #000;
 	--darkgray: #484848;
@@ -16,8 +14,10 @@ const RootElement = styled.main`
 	--highlight: #F7DF63;
 
 	/* Typography */
-	--bold: ${props => (props.device === "mobile" ? 800 : 670)};
-	--regular: ${props => (props.device === "mobile" ? 470 : 425)};
+	${media.smallDown`--bold: 770;`}
+	${media.mediumUp`--bold: 670;`}
+	${media.smallDown`--regular: 470;`}
+	${media.mediumUp`--regular: 425;`}
 	--wide: 61;
 	--narrow: 47;
 	font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
@@ -49,23 +49,6 @@ const RootElement = styled.main`
 	--9xl: calc(var(--m) * ${Math.pow(scale, 10)});
 	--10xl: calc(var(--m) * ${Math.pow(scale, 11)});
 `
-
-export const Root = ({ className, children }) => {
-  const [browser, setBrowser] = useState("")
-  const [device, setDevice] = useState("")
-  const [os, setOs] = useState("")
-  useEffect(() => {
-    const bowser = Bowser.getParser(window.navigator.userAgent)
-    setBrowser(bowser.getBrowserName())
-    setDevice(bowser.getPlatformType())
-    setOs(bowser.getOSName())
-  }, [browser, setBrowser, device, setDevice, os, setOs])
-  return (
-    <RootElement browser={browser} device={device} os={os}>
-      {children}
-    </RootElement>
-  )
-}
 
 const GlobalStyle = createGlobalStyle`
 	@font-face {
@@ -147,12 +130,13 @@ const GlobalStyle = createGlobalStyle`
   	font-size: var(--s);
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
+		letter-spacing: 0.5px;
 	}
 
 	small {
 		line-height: var(--m);
 		font-size: var(--xs);
-		font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--narrow);
+		font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
 	}
 
 	ul, ol {

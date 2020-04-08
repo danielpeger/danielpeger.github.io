@@ -25,6 +25,7 @@ const H3 = styled.div`
   line-height: var(--l);
   font-size: var(--s);
   text-transform: uppercase;
+  letter-spacing: 0.5px;
 
   ${media.smallDown`
     line-height: var(--xl);

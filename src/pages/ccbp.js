@@ -72,14 +72,16 @@ export default function Onion() {
           <section>
             <h3>Scope</h3>
             <ul>
-              <li>Meetups</li>
+              <li>Meetup</li>
               <li>Website</li>
             </ul>
           </section>
           <section>
             <h3>Role</h3>
             <ul>
-              <li>Organizing events</li>
+              <li>
+                <span>Organizing events</span>
+              </li>
               <li>Photography</li>
               <li>Web design and development</li>
             </ul>

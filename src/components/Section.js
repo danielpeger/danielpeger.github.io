@@ -69,7 +69,12 @@ const Section = styled.section`
     `}
 
     > section:not(:last-child) {
-      margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
+      ${media.mediumUp`
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
+      `}
+      ${media.smallDown`
+      margin-bottom: ${props => (props.project ? "var(--l)" : "var(--5xl)")};
+      `}
     }
 
     ul {

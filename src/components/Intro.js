@@ -25,16 +25,14 @@ const IntroContainer = styled(Section)`
   `}
 `
 
-const H1 = styled.div`
+const Text = styled.div`
   width: 100%;
 
   ${media.smallDown`
-    font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
     line-height: var(--xxl);
     font-size: var(--l);
   `}
   ${media.mediumUp`
-    font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--wide);
     font-size: var(--xl);
     line-height: var(--3xl);
   `}
@@ -62,7 +60,7 @@ export default function Intro({ children }) {
         {children ? (
           children
         ) : (
-          <H1>
+          <Text>
             <strong>Hello friend!</strong> I'm Dani, a{" "}
             <Mark background={"/highlight/intro.svg"}>
               product designer and developer
@@ -71,7 +69,7 @@ export default function Intro({ children }) {
             <a href="https://kinja.com/">kinja</a>, previously{" "}
             <a href="https://index.hu/">index.hu</a> and{" "}
             <a href="https://battlejungle.com/">battlejungle</a>.
-          </H1>
+          </Text>
         )}
       </main>
     </IntroContainer>
