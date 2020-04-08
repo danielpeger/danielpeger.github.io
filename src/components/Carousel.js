@@ -174,36 +174,44 @@ export default function Carousel({ assetFolder, loopVideos }) {
       setSelectedIndex(flick.selectedIndex)
       setSlidesLength(flick.cells.length)
     }
-    flick.on("change", handlechange)
-    return () => flick.off("change", handlechange)
+    if (flick.on) {
+      flick.on("change", handlechange)
+      return () => flick.off("change", handlechange)
+    }
   }, [flick])
 
   return (
     <CarouselSection>
-      <FlickityElement
-        options={flickityOptions}
-        flickityRef={c => (flick = c)}
-        hidePreviousButton={selectedIndex === 0}
-        hideNextButton={
-          selectedIndex === slidesLength - 1 && selectedIndex !== 0
-        }
-        static
-      >
-        {correctResVideos.map((video, index) => {
-          return (
-            <ImageContainer key={`video-${index}`} bgIndex={index + 3}>
-              <Video src={video.node.publicURL} loop={loopVideos} />
-            </ImageContainer>
-          )
-        })}
-        {images.map((image, index) => {
-          return (
-            <ImageContainer key={`image-${index}`} bgIndex={index + 1}>
-              <Img fluid={image.node.childImageSharp.fluid} loading="eager" />
-            </ImageContainer>
-          )
-        })}
-      </FlickityElement>
+      {images.length === 1 ? (
+        <ImageContainer bgIndex={3}>
+          <Img fluid={images[0].node.childImageSharp.fluid} loading="eager" />
+        </ImageContainer>
+      ) : (
+        <FlickityElement
+          options={flickityOptions}
+          flickityRef={c => (flick = c)}
+          hidePreviousButton={selectedIndex === 0}
+          hideNextButton={
+            selectedIndex === slidesLength - 1 && selectedIndex !== 0
+          }
+          static
+        >
+          {correctResVideos.map((video, index) => {
+            return (
+              <ImageContainer key={`video-${index}`} bgIndex={index + 3}>
+                <Video src={video.node.publicURL} loop={loopVideos} />
+              </ImageContainer>
+            )
+          })}
+          {images.map((image, index) => {
+            return (
+              <ImageContainer key={`image-${index}`} bgIndex={index + 1}>
+                <Img fluid={image.node.childImageSharp.fluid} loading="eager" />
+              </ImageContainer>
+            )
+          })}
+        </FlickityElement>
+      )}
     </CarouselSection>
   )
 }
