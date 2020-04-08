@@ -9,7 +9,7 @@ const IntroContainer = styled(Section)`
   place-items: center;
 
   ${media.smallDown`
-    height: calc(83vh - (2 * (var(--l) + var(--m) + var(--xl))));
+    height: calc(85vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
     padding: var(--6xl) 0;
   `}
 

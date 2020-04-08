@@ -6,8 +6,8 @@ import Section from "../components/Section"
 
 const HeaderElement = styled(Section)`
   ${media.xSmallOnly`
-    margin-top: var(--l);
-    margin-bottom: var(--m);
+    margin-top: var(--xl);
+    margin-bottom: var(--xl);
   `}
 
   ${media.smallUp`

@@ -92,9 +92,6 @@ export const LinkArrowMobile = styled(ArrowLeft)`
 export const ProjectTitle = styled.h1`
   grid-column: 1 / -1;
   margin-bottom: var(--m) !important;
-  ${media.xSmallOnly`
-    margin-top: var(--xxs);
-  `}
 
   a {
     text-decoration: none;
