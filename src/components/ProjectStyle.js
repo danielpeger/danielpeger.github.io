@@ -18,13 +18,13 @@ export const ProjectMain = styled.main`
 
 export const ProjectAside = styled.aside`
   ${media.xSmallOnly`
-    padding: var(--5xl) var(--m) var(--6xl) var(--m);
+    padding: var(--6xl) var(--m) var(--6xl) var(--m);
     margin-right: calc(-1 * var(--m));
     margin-left: calc(-1 * var(--m));
   `}
 
   ${media.smallOnly`
-    padding: var(--5xl) var(--xxl) var(--6xl) var(--xxl);;
+    padding: var(--6xl) var(--xxl) var(--6xl) var(--xxl);;
     margin-right: calc(-1 * var(--xxl));
     margin-left: calc(-1 * var(--xxl));
   `}

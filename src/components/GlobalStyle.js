@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.16
+const scale = 1.15
 
 export const Root = styled.main`
 	/* Colors */
@@ -18,8 +18,8 @@ export const Root = styled.main`
 	${media.mediumUp`--bold: 670;`}
 	${media.smallDown`--regular: 470;`}
 	${media.mediumUp`--regular: 425;`}
-	--wide: 61;
-	--narrow: 47;
+	--wide: 60;
+	--narrow: 46;
 	font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
 
 	/* Sizes */
@@ -108,14 +108,8 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
-		${media.mediumUp`
-			line-height: var(--xxl);
-			font-size: var(--l);
-		`}
-		${media.smallDown`
-			line-height: var(--xl);
-			font-size: var(--m);
-		`}
+		line-height: var(--xxl);
+		font-size: var(--l);
 	}
 
 	p,

@@ -5,18 +5,16 @@ import Section from "../components/Section"
 import Mark from "../components/Mark"
 
 const IntroContainer = styled(Section)`
-  min-height: calc(2 * var(--8xl));
-
   box-sizing: border-box;
-  place-items: end;
+  place-items: center;
 
   ${media.smallDown`
-    height: 68vh;
-    padding: var(--5xl) 0;
+    height: calc(83vh - (2 * (var(--l) + var(--m) + var(--xl))));
+    padding: var(--6xl) 0;
   `}
 
   ${media.smallUp`
-    height: 80vh;
+    height: calc(100vh - (2 * (var(--3xl) + var(--3xl) + var(--l))));
     padding: var(--10xl) 0;
   `}
 `
@@ -25,12 +23,12 @@ const Text = styled.div`
   width: 100%;
 
   ${media.smallDown`
-    line-height: var(--xxl);
-    font-size: var(--l);
+    line-height: var(--3xl);
+    font-size: var(--xl);
   `}
   ${media.mediumUp`
-    font-size: var(--xl);
-    line-height: var(--3xl);
+    font-size: var(--xxl);
+    line-height: var(--4xl);
   `}
 `
 
