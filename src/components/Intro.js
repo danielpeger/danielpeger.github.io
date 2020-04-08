@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react"
+import React from "react"
 import styled from "styled-components"
 import media from "../utils/media"
 import Section from "../components/Section"
@@ -6,21 +6,15 @@ import Mark from "../components/Mark"
 
 const IntroContainer = styled(Section)`
   min-height: calc(2 * var(--8xl));
-  height: 85vh;
+  height: 80vh;
   box-sizing: border-box;
   place-items: end;
 
   ${media.smallDown`
-    height: calc(
-      ${props => props.windowHeight}px - 2 * ((2 * var(--xl)) + var(--m))
-    );
     padding: var(--5xl) 0;
   `}
 
   ${media.smallUp`
-    height: calc(
-      ${props => props.windowHeight}px - 2 * ((2 * var(--3xl)) + var(--m))
-    );
     padding: var(--10xl) 0;
   `}
 `
@@ -38,24 +32,9 @@ const Text = styled.div`
   `}
 `
 
-function useWindowHeight() {
-  const [windowHeight, setWindowHeight] = useState(0)
-
-  useEffect(() => {
-    setWindowHeight(window.innerHeight)
-    const handleOrientationchange = () => setWindowHeight(window.innerHeight)
-    window.addEventListener("orientationchange", handleOrientationchange)
-    return () => {
-      window.removeEventListener("orientationchange", handleOrientationchange)
-    }
-  }, [windowHeight, setWindowHeight])
-
-  return windowHeight
-}
-
 export default function Intro({ children }) {
   return (
-    <IntroContainer windowHeight={useWindowHeight()}>
+    <IntroContainer>
       <main>
         {children ? (
           children
