@@ -1,4 +1,5 @@
 import React from "react"
+import styled from "styled-components"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Header from "../components/Header"
@@ -13,6 +14,14 @@ import {
   ProjectAside,
 } from "../components/ProjectStyle"
 import Mark from "../components/Mark"
+import FourplusStarts from "../../static/fourplusStarts.svg"
+import ThreeplusStarts from "../../static/threeplusStarts.svg"
+
+const Flex = styled.span`
+  svg {
+    vertical-align: top;
+  }
+`
 
 export default function Indexhu() {
   return (
@@ -36,23 +45,33 @@ export default function Indexhu() {
           </p>
           <p>
             I was part of a 3-person team restructuring and visually refreshing
-            Index's iOS app in 2017. I was mainly responsible for research, in
-            formation architecture and project management. The challenge was to
-            make discovering and navigating publications, their sub-sections,
-            content types (articles, videos, podcasts) and app functions
-            (notifications, bookmarks, top charts) simple and intuitive.
+            Index for iOS in 2017. I was mainly responsible for research,
+            information architecture and project management. The challenge was
+            to make discovering and navigating a complex structure -
+            publications, their sub-sections, content types (articles, videos,
+            podcasts) and app functions (notifications, bookmarks, top charts) -
+            simple and intuitive.
           </p>
           <p>
-            We started by doing interviews to map out user journeys. Then based
-            on our learnings we moved key screens out from a hamburger menu to a
-            tab bar, moved sections to their own menu, and added icons to make
-            them easily findable. We also converted some list to horizontal
-            scroll views to separtate and compactize them; and visually
-            refreshed article elements to align them with the brand.
+            We started by doing user interviews to map out personas, scenarios
+            and journeys. Then based on our learnings we moved key screens out
+            from a hamburger menu to a tab bar, moved sections to their own
+            menu, and added icons to make them easily findable. We also
+            converted some list to horizontal scroll views to separtate and
+            compactize them; and visually refreshed article elements to align
+            them with the brand.
           </p>
           <p>
-            We recived tons of positive reviews as a result, and increased our
-            App Store rating from 3.7 to 4.6.
+            We received a lot of positive reviews as a result, and increased our
+            App Store rating from{" "}
+            <strong>
+              3.7 <ThreeplusStarts css="vertical-align: top;" />
+            </strong>{" "}
+            to{" "}
+            <strong>
+              4.6 <FourplusStarts css="vertical-align: top;" />
+            </strong>
+            .
           </p>
         </ProjectMain>
         <ProjectAside>

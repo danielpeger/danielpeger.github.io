@@ -103,6 +103,7 @@ const GlobalStyle = createGlobalStyle`
 
 	strong, h1, h2 {
 		font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
+		font-weight: 400;
 	}
 	
 	::selection {
