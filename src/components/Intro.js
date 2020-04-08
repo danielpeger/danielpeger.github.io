@@ -22,11 +22,11 @@ const IntroContainer = styled(Section)`
 const Text = styled.div`
   width: 100%;
 
-  ${media.smallDown`
+  ${media.xSmallOnly`
     line-height: var(--3xl);
     font-size: var(--xl);
   `}
-  ${media.mediumUp`
+  ${media.smallUp`
     font-size: var(--xxl);
     line-height: var(--4xl);
   `}
