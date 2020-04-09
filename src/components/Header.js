@@ -20,19 +20,18 @@ const H3 = styled.div`
   grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
-  line-height: var(--l);
-  font-size: var(--s);
+  line-height: var(--xl);
+  font-size: var(--m);
   text-transform: uppercase;
   letter-spacing: 0.2px;
 
   ${media.mediumUp`
     font-variation-settings: "wght" calc(var(--regular) + 50),
     "wdth" var(--narrow);
+
   `}
 
   ${media.smallDown`
-    line-height: var(--xl);
-    font-size: var(--m);
     font-variation-settings: "wght" calc(var(--regular) + 100),
     "wdth" var(--narrow);
   `}
