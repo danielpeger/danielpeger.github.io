@@ -41,7 +41,7 @@ export default function Indexhu() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">
-            Index for iOS <LinkArrow />
+            Index for iOS <LinkArrow css="margin-bottom: 4px;" />
           </a>
         </ProjectTitle>
         <ProjectMain>

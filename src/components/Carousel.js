@@ -85,7 +85,7 @@ const FlickityElement = styled(Flickity)`
       transform: translate(0,-50%);
     `}
     ${media.largeUp`
-      transform: translate(-110%, -50%);
+      transform: translate(-100%, -50%);
     `}
   }
 
@@ -99,7 +99,7 @@ const FlickityElement = styled(Flickity)`
       transform: scaleX(-1) translate(0,-50%);
     `}
     ${media.largeUp`
-      transform: scaleX(-1) translate(-110%, -50%);
+      transform: scaleX(-1) translate(-100%, -50%);
     `}
   }
 `

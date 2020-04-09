@@ -11,6 +11,7 @@ const VideoElement = styled.video`
 
 const ReplayIconWithMargin = styled(ReplayIcon)`
   margin-right: var(--8xs);
+  margin-bottom: -2px;
 `
 
 const fadeIn = keyframes`
