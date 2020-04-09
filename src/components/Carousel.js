@@ -1,8 +1,8 @@
 import React, { useRef, useState, useEffect } from "react"
 import { useStaticQuery, graphql } from "gatsby"
+import styled, { css } from "styled-components"
 import media from "../utils/media"
 import Img from "gatsby-image"
-import styled from "styled-components"
 import Section from "../components/Section"
 import Flickity from "react-flickity-component"
 import Video from "../components/video"
@@ -125,16 +125,25 @@ const CarouselSection = styled.section`
 
   ${media.xSmallOnly`
     width: 100vw;
-    margin-left: calc(-1 * var(--m));
     margin-bottom: var(--s);
   `}
   ${media.smallOnly`
     width: 100vw;
-    margin-left: calc(-1 * var(--xxl));
   `}
   ${media.smallUp`
     margin-bottom: var(--l);
   `}
+
+  ${props =>
+    props.multiImage &&
+    css`
+      ${media.xSmallOnly`
+        margin-left: calc(-1 * var(--m));
+      `}
+      ${media.smallOnly`
+        margin-left: calc(-1 * var(--xxl));
+      `}
+    `}
 `
 
 const flickityOptions = {
@@ -177,7 +186,7 @@ export default function Carousel({ assetFolder, loopVideos }) {
   }, [flick])
 
   return (
-    <CarouselSection>
+    <CarouselSection multiImage={images.length !== 1}>
       {images.length === 1 ? (
         <ImageContainer bgIndex={3}>
           <Img fluid={images[0].node.childImageSharp.fluid} loading="eager" />

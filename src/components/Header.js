@@ -20,21 +20,12 @@ const H3 = styled.div`
   grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
+  font-variation-settings: "wght" calc(var(--regular) + 50),
+    "wdth" var(--narrow);
   line-height: var(--xl);
   font-size: var(--m);
   text-transform: uppercase;
-  letter-spacing: 0.2px;
-
-  ${media.mediumUp`
-    font-variation-settings: "wght" calc(var(--regular) + 50),
-    "wdth" var(--narrow);
-
-  `}
-
-  ${media.smallDown`
-    font-variation-settings: "wght" calc(var(--regular) + 100),
-    "wdth" var(--narrow);
-  `}
+  letter-spacing: 0.1px;
 `
 
 const HeaderLink = styled(Link)`
@@ -45,7 +36,7 @@ export default function Header() {
   return (
     <HeaderElement>
       <H3>
-        <HeaderLink to="/">Dani Péger</HeaderLink>
+        <HeaderLink to="/">Daniel Péger</HeaderLink>
         <span>✣</span>
       </H3>
     </HeaderElement>

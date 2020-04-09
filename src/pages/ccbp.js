@@ -7,11 +7,10 @@ import Carousel from "../components/Carousel"
 import {
   ProjectSection,
   ProjectTitle,
-  LinkArrowDesktop,
-  LinkArrowMobile,
   ProjectMain,
   ProjectAside,
 } from "../components/ProjectStyle"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 import Mark from "../components/Mark"
 
 export default function Onion() {
@@ -23,8 +22,7 @@ export default function Onion() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.creativecodebudapest.com/">
-            Creative Code Budapest <LinkArrowDesktop />
-            <LinkArrowMobile />
+            Creative Code Budapest <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>

@@ -7,11 +7,10 @@ import Carousel from "../components/Carousel"
 import {
   ProjectSection,
   ProjectTitle,
-  LinkArrowDesktop,
-  LinkArrowMobile,
   ProjectMain,
   ProjectAside,
 } from "../components/ProjectStyle"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 import Mark from "../components/Mark"
 
 export default function Onion() {
@@ -23,8 +22,7 @@ export default function Onion() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.theonion.com/">
-            The Onion Frontpage <LinkArrowDesktop />
-            <LinkArrowMobile />
+            The Onion Frontpage <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>

@@ -7,11 +7,10 @@ import Carousel from "../components/Carousel"
 import {
   ProjectSection,
   ProjectTitle,
-  LinkArrowDesktop,
-  LinkArrowMobile,
   ProjectMain,
   ProjectAside,
 } from "../components/ProjectStyle"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 
 export default function Kinja() {
   return (
@@ -22,8 +21,7 @@ export default function Kinja() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://gawkermedia.github.io/kinja-components">
-            Kinja Design System <LinkArrowDesktop />
-            <LinkArrowMobile />
+            Kinja Design System <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>

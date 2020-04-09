@@ -9,11 +9,10 @@ import Carousel from "../components/Carousel"
 import {
   ProjectSection,
   ProjectTitle,
-  LinkArrowDesktop,
-  LinkArrowMobile,
   ProjectMain,
   ProjectAside,
 } from "../components/ProjectStyle"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 import Mark from "../components/Mark"
 import FourplusStarts from "../../static/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/threeplusStarts.svg"
@@ -42,8 +41,7 @@ export default function Indexhu() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">
-            Index for iOS <LinkArrowDesktop />
-            <LinkArrowMobile />
+            Index for iOS <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>

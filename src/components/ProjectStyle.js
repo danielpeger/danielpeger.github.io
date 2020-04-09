@@ -1,8 +1,6 @@
 import styled from "styled-components"
 import media from "../utils/media"
 import Section from "./Section"
-import ArrowLeftBold from "../../static/icon/arrowLeftBold.svg"
-import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`
@@ -75,25 +73,18 @@ export const ProjectAside = styled.aside`
   }
 `
 
-export const LinkArrowDesktop = styled(ArrowLeftBold)`
-  transform: rotate(-40deg);
-  ${media.xSmallOnly`
-    display: none;
-  `}
-`
-
-export const LinkArrowMobile = styled(ArrowLeft)`
-  transform: rotate(140deg);
-  ${media.smallUp`
-    display: none;
-  `}
-`
-
 export const ProjectTitle = styled.h1`
   grid-column: 1 / -1;
   margin-bottom: var(--m) !important;
 
   a {
     text-decoration: none;
+  }
+
+  svg {
+    vertical-align: middle;
+    ${media.smallDown`
+      width: var(--s);
+    `}
   }
 `
