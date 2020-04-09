@@ -4,121 +4,8 @@ import styled, { css } from "styled-components"
 import media from "../utils/media"
 import Img from "gatsby-image"
 import Section from "../components/Section"
-import Flickity from "react-flickity-component"
 import Video from "../components/video"
-
-const FlickityElement = styled(Flickity)`
-  grid-column: 1 / -1;
-  overflow: hidden;
-	tap-highlight-color: transparent;
-  user-select: none;
-
-  ${media.smallDown`
-    backface-visibility: hidden;
-    transform: translate3d(0, 0, 0);
-  `}
-  
-  .flickity-viewport {
-    cursor: move;
-    cursor: -webkit-grab;
-    cursor: grab;
-  }
-  .flickity-viewport.is-pointer-down {
-    cursor: -webkit-grabbing;
-    cursor: grabbing;
-  }
-
-  :focus {
-    outline: none;
-  }
-
-  button {
-    all: initial;
-    position: absolute;
-    top: 50%;
-    cursor: pointer;
-    user-select: none;
-  
-    &:hover {
-      filter: brightness(103%);
-    }
-
-    &:active {
-      filter: brightness(106%);
-    }
-
-    :focus {
-      outline-color: var(--black);
-      outline-style: dashed;
-      outline-width: 3px;
-    }
-
-    ${media.smallDown`
-      display: none;
-    `}
-    ${media.mediumOnly`
-      padding: var(--4xs);
-    `}
-    ${media.largeUp`
-      padding: var(--xxs);
-    `}
-  
-    svg {
-      width: 20px;
-      height: 20px;
-      fill: currentColor;
-      margin-top: 15%;
-
-      path {
-        transform: scale(5);
-      }
-    }
-  }
-
-  button.previous {
-    left: 0;
-    
-    ${media.mediumUp`
-      display: ${props => (props.hidePreviousButton ? "none" : "flex")};
-    `}
-    ${media.mediumOnly`
-      transform: translate(0,-50%);
-    `}
-    ${media.largeUp`
-      transform: translate(-100%, -50%);
-    `}
-  }
-
-  button.next {
-    right: 0;
-
-    ${media.mediumUp`
-      display: ${props => (props.hideNextButton ? "none" : "flex")};
-    `}
-    ${media.mediumOnly`
-      transform: scaleX(-1) translate(0,-50%);
-    `}
-    ${media.largeUp`
-      transform: scaleX(-1) translate(-100%, -50%);
-    `}
-  }
-`
-
-const ImageContainer = styled.div`
-  mask-image: url(${props => `/imageMask${props.bgIndex}.png`});
-  mask-size: 100% 100%;
-  margin-right: var(--8xs);
-
-  ${media.xSmallOnly`
-    width: calc(100% - (2 * var(--m)));
-  `}
-  ${media.smallOnly`
-    width: calc(100% - (2 * var(--xxl)));
-  `}
-  ${media.mediumUp`
-    width: 100%;
-  `}
-`
+import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 const CarouselSection = styled.section`
   position: relative;
@@ -146,16 +33,98 @@ const CarouselSection = styled.section`
     `}
 `
 
-const flickityOptions = {
-  pageDots: false,
-  arrowShape:
-    "M8.72 2.16L3.82 7h13.92c.35 0 .35 2.5 0 2.5H4.52c3.8 3.33 5.62 5.07 5.48 5.21-.26.25-1.93 1.5-2.18 1.26L.19 8.44a.62.62 0 0 1 0-.89L7.82.02c.25-.25 1.15 1.9.9 2.14z",
-}
+const CarouselElement = styled.div`
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  display: flex;
+  tap-highlight-color: transparent;
+  user-select: none;
+  cursor: ew-resize;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  :focus {
+    outline: none;
+  }
+`
+
+const ImageContainer = styled.div`
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  flex-grow: 0;
+  flex-shrink: 0;
+  mask-image: url(${props => `/imageMask${props.bgIndex}.png`});
+  mask-size: 100% 100%;
+  margin-right: var(--8xs);
+
+  ${media.xSmallOnly`
+    flex-basis: calc(100% - (2 * var(--m)));
+    &:first-child {
+      padding-left: var(--m);
+    }
+    &:last-child {
+      padding-right: var(--m);
+    }
+  `}
+  ${media.smallOnly`
+    flex-basis: calc(100% - (2 * var(--xxl)));
+    &:first-child {
+      padding-left: var(--xxl);
+    }
+    &:last-child {
+      padding-right: var(--m);
+    }
+  `}
+  ${media.mediumUp`
+    flex-basis: 100%;
+  `}
+`
+
+const ControlButton = styled.a`
+  position: absolute;
+  top: 50%;
+  cursor: pointer;
+
+  &:hover svg{
+    fill: var(--darkgray);
+  }
+
+  &:active svg{
+    fill: var(--gray);
+  }
+
+  ${media.smallDown`
+    display: none;
+  `}
+  ${media.mediumOnly`
+    padding: var(--4xs);
+  `}
+  ${media.largeUp`
+    padding: var(--xxs);
+  `}
+`
+
+const PreviousButton = styled(ControlButton)`
+  transform: translate(-100%, -50%);
+  left: 0;
+  display: ${props => (props.hide ? "none" : "block")};
+`
+
+const NextButton = styled(ControlButton)`
+  transform: translate(100%, -50%);
+  right: 0;
+  display: ${props => (props.hide ? "none" : "block")};
+
+  svg {
+    transform: rotate(180deg);
+  }
+`
 
 export default function Carousel({ assetFolder, loopVideos }) {
-  let flick = useRef(null)
-  const [selectedIndex, setSelectedIndex] = useState(0)
-  const [slidesLength, setSlidesLength] = useState(0)
   const assets = useStaticQuery(query)
   const images = assets.allFile.edges.filter(
     asset => asset.node.relativeDirectory === `project-images/${assetFolder}`
@@ -167,6 +136,9 @@ export default function Carousel({ assetFolder, loopVideos }) {
   const twoxVideos = videos.filter(video => video.node.name.includes("2x"))
   const threexVideos = videos.filter(video => video.node.name.includes("3x"))
   const [correctResVideos, setCorrectResVideos] = useState(onexVideos)
+  const slidesLength = images.length + onexVideos.length
+  const [currentSlide, setCurrentSlide] = useState(0)
+  const carousel = useRef(null)
 
   useEffect(() => {
     if (window.devicePixelRatio > 2) {
@@ -175,15 +147,52 @@ export default function Carousel({ assetFolder, loopVideos }) {
       setCorrectResVideos(twoxVideos)
     }
 
-    const handlechange = () => {
-      setSelectedIndex(flick.selectedIndex)
-      setSlidesLength(flick.cells.length)
+    function debounce(func, ms) {
+      let timeout
+      return () => {
+        clearTimeout(timeout)
+        timeout = setTimeout(() => {
+          timeout = null
+          func()
+        }, ms)
+      }
     }
-    if (flick.on) {
-      flick.on("change", handlechange)
-      return () => flick.off("change", handlechange)
+    if (carousel.current !== null && carousel.current.scrollLeft !== null) {
+      carousel.current.addEventListener(
+        "scroll",
+        debounce(() => {
+          setCurrentSlide(
+            Math.round(
+              carousel.current.scrollLeft /
+                (carousel.current.scrollWidth / slidesLength)
+            )
+          )
+        }, 100)
+      )
     }
-  }, [flick])
+  }, [])
+
+  function scrollToNextSlide() {
+    carousel.current.scrollTo({
+      left: Math.floor(
+        (currentSlide + 1) * (carousel.current.scrollWidth / slidesLength)
+      ),
+      behavior: "smooth",
+    })
+    currentSlide !== slidesLength - 1 && setCurrentSlide(currentSlide + 1)
+    console.log(currentSlide)
+  }
+
+  function scrollToPreviousSlide() {
+    carousel.current.scrollTo({
+      left: Math.floor(
+        (currentSlide - 1) * (carousel.current.scrollWidth / slidesLength)
+      ),
+      behavior: "smooth",
+    })
+    currentSlide !== 0 && setCurrentSlide(currentSlide - 1)
+    console.log(currentSlide)
+  }
 
   return (
     <CarouselSection multiImage={images.length !== 1}>
@@ -192,15 +201,7 @@ export default function Carousel({ assetFolder, loopVideos }) {
           <Img fluid={images[0].node.childImageSharp.fluid} loading="eager" />
         </ImageContainer>
       ) : (
-        <FlickityElement
-          options={flickityOptions}
-          flickityRef={c => (flick = c)}
-          hidePreviousButton={selectedIndex === 0}
-          hideNextButton={
-            selectedIndex === slidesLength - 1 && selectedIndex !== 0
-          }
-          static
-        >
+        <CarouselElement ref={carousel}>
           {correctResVideos.map((video, index) => {
             return (
               <ImageContainer key={`video-${index}`} bgIndex={index + 3}>
@@ -211,12 +212,26 @@ export default function Carousel({ assetFolder, loopVideos }) {
           {images.map((image, index) => {
             return (
               <ImageContainer key={`image-${index}`} bgIndex={index + 1}>
-                <Img fluid={image.node.childImageSharp.fluid} loading="eager" />
+                <Img fluid={image.node.childImageSharp.fluid} />
               </ImageContainer>
             )
           })}
-        </FlickityElement>
+        </CarouselElement>
       )}
+      <PreviousButton
+        href="javascript:;"
+        onClick={scrollToPreviousSlide}
+        hide={currentSlide === 0}
+      >
+        <ArrowLeft />
+      </PreviousButton>
+      <NextButton
+        href="javascript:;"
+        onClick={scrollToNextSlide}
+        hide={currentSlide === slidesLength - 1}
+      >
+        <ArrowLeft />
+      </NextButton>
     </CarouselSection>
   )
 }

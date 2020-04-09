@@ -4,6 +4,10 @@ import media from "../utils/media"
 import Button from "../components/Button"
 import ReplayIcon from "../../static/icon/replay.svg"
 
+const Container = styled.div`
+  position: relative;
+`
+
 const VideoElement = styled.video`
   display: block;
   width: 100%;
@@ -55,7 +59,7 @@ export default function Video({ src, loop = false, className }) {
   }
 
   return (
-    <>
+    <Container>
       <VideoElement
         ref={video}
         autoPlay="autoplay"
@@ -71,6 +75,6 @@ export default function Video({ src, loop = false, className }) {
         <ReplayIconWithMargin />
         Replay
       </ReplayButton>
-    </>
+    </Container>
   )
 }
