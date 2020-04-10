@@ -11,11 +11,7 @@ const CarouselSection = styled.section`
   position: relative;
 
   ${media.xSmallOnly`
-    width: 100vw;
     margin-bottom: var(--s);
-  `}
-  ${media.smallOnly`
-    width: 100vw;
   `}
   ${media.smallUp`
     margin-bottom: var(--l);
@@ -25,12 +21,24 @@ const CarouselSection = styled.section`
     props.multiImage &&
     css`
       ${media.xSmallOnly`
+        width: 100vw;
         margin-left: calc(-1 * var(--m));
       `}
       ${media.smallOnly`
+        width: 100vw;
         margin-left: calc(-1 * var(--xxl));
       `}
     `}
+`
+
+const ImageContainer = styled.div`
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  flex-grow: 0;
+  flex-shrink: 0;
+  mask-image: url(${props => `/imageMask${props.bgIndex}.png`});
+  mask-size: 100% 100%;
+  margin-right: var(--8xs);
 `
 
 const CarouselElement = styled.div`
@@ -50,38 +58,30 @@ const CarouselElement = styled.div`
   :focus {
     outline: none;
   }
-`
 
-const ImageContainer = styled.div`
-  scroll-snap-align: center;
-  scroll-snap-stop: always;
-  flex-grow: 0;
-  flex-shrink: 0;
-  mask-image: url(${props => `/imageMask${props.bgIndex}.png`});
-  mask-size: 100% 100%;
-  margin-right: var(--8xs);
-
-  ${media.xSmallOnly`
-    flex-basis: calc(100% - (2 * var(--m)));
-    &:first-child {
-      padding-left: var(--m);
-    }
-    &:last-child {
-      padding-right: var(--m);
-    }
-  `}
-  ${media.smallOnly`
-    flex-basis: calc(100% - (2 * var(--xxl)));
-    &:first-child {
-      padding-left: var(--xxl);
-    }
-    &:last-child {
-      padding-right: var(--m);
-    }
-  `}
-  ${media.mediumUp`
-    flex-basis: 100%;
-  `}
+  ${ImageContainer} {
+    ${media.xSmallOnly`
+      flex-basis: calc(100% - (2 * var(--m)));
+      &:first-child {
+        padding-left: var(--m);
+      }
+      &:last-child {
+        padding-right: var(--m);
+      }
+    `}
+    ${media.smallOnly`
+      flex-basis: calc(100% - (2 * var(--xxl)));
+      &:first-child {
+        padding-left: var(--xxl);
+      }
+      &:last-child {
+        padding-right: var(--m);
+      }
+    `}
+    ${media.mediumUp`
+      flex-basis: 100%;
+    `}
+  }
 `
 
 const ControlButton = styled.a`

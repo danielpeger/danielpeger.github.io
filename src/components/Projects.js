@@ -27,6 +27,7 @@ const Card = styled(Link)`
     margin-bottom: 0;
     font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
     text-transform: none;
+    letter-spacing: 0.2px;
   }
 
   svg {
