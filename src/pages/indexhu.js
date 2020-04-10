@@ -35,7 +35,7 @@ const Rating = styled.strong`
 export default function Indexhu() {
   return (
     <Root>
-      <SEO title={`Index for iOS - Dani Péger`} pathname={"indexhu"} />
+      <SEO title={`Index for iOS - Daniel Péger`} pathname={"indexhu"} />
       <GlobalStyle />
       <Header />
       <ProjectSection project>

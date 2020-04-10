@@ -16,7 +16,7 @@ import Mark from "../components/Mark"
 export default function Onion() {
   return (
     <Root>
-      <SEO title={`Creative Code Budapest - Dani Péger`} pathname={"ccbp"} />
+      <SEO title={`Creative Code Budapest - Daniel Péger`} pathname={"ccbp"} />
       <GlobalStyle />
       <Header />
       <ProjectSection project>

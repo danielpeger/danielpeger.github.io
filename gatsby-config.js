@@ -1,6 +1,6 @@
 module.exports = {
   siteMetadata: {
-    title: "Dani Péger",
+    title: "Daniel Péger",
     description:
       "Dani is a product designer and developer from Budapest, currently working on kinja, previously index.hu and battlejungle.",
     url: "https://danielpeger.github.io",
