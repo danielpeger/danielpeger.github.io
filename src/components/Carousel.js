@@ -212,7 +212,10 @@ export default function Carousel({ assetFolder, loopVideos }) {
           {images.map((image, index) => {
             return (
               <ImageContainer key={`image-${index}`} bgIndex={index + 1}>
-                <Img fluid={image.node.childImageSharp.fluid} />
+                <Img
+                  fluid={image.node.childImageSharp.fluid}
+                  loading={index === 0 ? "eager" : "lazy"}
+                />
               </ImageContainer>
             )
           })}
