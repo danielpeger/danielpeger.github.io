@@ -127,14 +127,14 @@ export default function about() {
         </p>
         <p>
           I studied business in Budapest & Dublin, and been working in the media
-          industry as a product designer / frontend developer since 2016.
+          industry as a product designer / frontend developer since 2015.
         </p>
         <p>
           When not at my desk you'll most likely find me out in nature, in a
           swimming pool or in a cinema.
         </p>
         <p>
-          <a href="/">Check out my CV</a>, and don't hesitate to{" "}
+          <a href="/DanielPeger.pdf">See my CV here</a>, and don't hesitate to{" "}
           <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if you have a
           cool idea!
         </p>

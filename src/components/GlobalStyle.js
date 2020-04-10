@@ -15,9 +15,9 @@ export const Root = styled.main`
 
 	/* Typography */
 	${media.smallDown`--bold: 770;`}
-	${media.mediumUp`--bold: 670;`}
+	${media.mediumUp`--bold: 680;`}
 	${media.smallDown`--regular: 470;`}
-	${media.mediumUp`--regular: 425;`}
+	${media.mediumUp`--regular: 450;`}
 	--wide: 60;
 	--narrow: 46;
 	font-variation-settings: "wght" var(--regular), "wdth" var(--wide);

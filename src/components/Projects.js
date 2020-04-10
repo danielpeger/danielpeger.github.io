@@ -21,12 +21,12 @@ const Card = styled(Link)`
 		}
 	`}
 
-  small {
+  h3 {
     display: block;
     margin-top: var(--4xs);
     margin-bottom: 0;
-    text-transform: uppercase;
-    letter-spacing: 0.1px;
+    font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
+    text-transform: none;
   }
 
   svg {
@@ -50,19 +50,19 @@ export default function Projects() {
       <Heading>Projects</Heading>
       <Card to="/onion">
         <Onion />
-        <small>The Onion Frontpage</small>
+        <h3>The Onion Frontpage</h3>
       </Card>
       <Card to="/kinja">
         <Kinja />
-        <small>Kinja design system</small>
+        <h3>Kinja Design System</h3>
       </Card>
       <Card to="/indexhu">
         <Index />
-        <small>Index for iOS</small>
+        <h3>Index for iOS</h3>
       </Card>
       <Card to="/ccbp">
         <CCBP />
-        <small>Creative Code Budapest</small>
+        <h3>Creative Code Budapest</h3>
       </Card>
     </SectionWithMarginBottom>
   )
