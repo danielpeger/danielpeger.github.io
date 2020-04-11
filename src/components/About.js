@@ -1,6 +1,8 @@
 import React from "react"
 import styled from "styled-components"
 import media, { breakpoints } from "../utils/media"
+import Img from "gatsby-image"
+import { useStaticQuery, graphql } from "gatsby"
 import { SectionWithMarginBottom } from "./Section"
 import Mark from "../components/Mark"
 import Mail from "../../static/icon/mail.svg"
@@ -47,20 +49,18 @@ const AboutAside = styled.aside`
   }
 `
 
-const MobileHeadshot = styled.img`
+const MobileHeadshotContainer = styled.div`
   ${media.xSmallOnly`
-    grid-column: 3 / 5;
-    width: 100%;
-    grid-row: span 10;
     padding-right: var(--s);
-    box-sizing: border-box;
+    grid-column: 3 / 5;
+    grid-row: span 10;
   `}
   ${media.smallUp`
     display: none;
   `}
 `
 
-const DesktopHeadshot = styled.img`
+const DesktopHeadshot = styled(Img)`
   ${media.xSmallOnly`
     display: none;
   `}
@@ -104,12 +104,19 @@ const AnchorWithIcon = styled.a`
   }
 `
 
-export default function about() {
+export default function About() {
+  const headshots = useStaticQuery(query)
+  const headshotMobile = headshots.allFile.edges.find(
+    headshot => headshot.node.name === "mobile"
+  )
+  const headshotDesktop = headshots.allFile.edges.find(
+    headshot => headshot.node.name === "desktop"
+  )
   return (
     <AboutSection>
       <AboutMain>
         <h2>About</h2>
-        <DesktopHeadshot src={"/headshot.png"} />
+        <DesktopHeadshot fluid={headshotDesktop.node.childImageSharp.fluid} />
         <p>
           I love building useful and fun things, explaining ideas, making sense
           of complexity. I'm a{" "}
@@ -140,7 +147,9 @@ export default function about() {
         </p>
       </AboutMain>
       <AboutAside>
-        <MobileHeadshot src={"/headshotMobile.png"} />
+        <MobileHeadshotContainer>
+          <Img fluid={headshotMobile.node.childImageSharp.fluid} />
+        </MobileHeadshotContainer>
         <section>
           <h3>Contact</h3>
           <ul>
@@ -179,3 +188,20 @@ export default function about() {
     </AboutSection>
   )
 }
+
+const query = graphql`
+  query {
+    allFile(filter: { relativePath: { regex: "/headshot/" } }) {
+      edges {
+        node {
+          name
+          childImageSharp {
+            fluid(maxWidth: 350) {
+              ...GatsbyImageSharpFluid
+            }
+          }
+        }
+      }
+    }
+  }
+`
