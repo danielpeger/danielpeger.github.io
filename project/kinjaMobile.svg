@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 5" viewBox="0 0 45 45">
+	<defs>
+		<linearGradient id="kinjamobile-b" x1="5.3%" x2="123.1%" y1="0%" y2="124.3%">
+			<stop offset="0%" stop-color="#E185DD"/>
+			<stop offset="100%" stop-color="#C769EB"/>
+		</linearGradient>
+		<path id="kinjamobile-a" d="M1.36.46C5.04.16 9.42 0 14.5 0c5.53 0 15.2.18 29 .54a1.48 1.48 0 0 1 1.44 1.54c-.35 8.88-.53 15.68-.53 20.42 0 4.74.18 11.73.53 20.96A1.48 1.48 0 0 1 43.46 45H1.48C.66 45 0 44.34 0 43.52V1.94C0 1.17.59.53 1.36.46z"/>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="kinjamobile-c" fill="#fff">
+			<use xlink:href="#kinjamobile-a"/>
+		</mask>
+		<use fill="url(#kinjamobile-b)" xlink:href="#kinjamobile-a"/>
+		<path fill="#000" fill-rule="nonzero" d="M9.8 21.59c1.49.48 2.84 1.95 3.46 2.99.62 1.03 4.5 7.56 5.81 9.83A4.8 4.8 0 0 0 23.7 37h8.25s-6.05-10.76-7.89-13.7c-1.24-1.98-2.9-2.21-4.74-2.21H8.2c-.01 0 1.8-1.96 5.8-2.09 4-.13 10.57.02 13.28 0 2.7 0 4.1-1.45 4.66-2.39.57-.93 4.06-7.6 4.06-7.6s-14.41-.02-18.02 0c-2.42 0-3.46 1.28-4.39 2.81l-5.58 9.2c-.02.03.01.14.03.2 0 0 .7.03 1.76.37z" mask="url(#kinjamobile-c)"/>
+	</g>
+</svg>
