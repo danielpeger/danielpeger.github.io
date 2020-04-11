@@ -10,24 +10,52 @@ import Onion from "../../static/project/onion.svg"
 
 const Heading = styled.h2`
   grid-column: 1 / -1;
+  ${media.xSmallOnly`
+    margin-bottom: var(--l) !important;
+  `}
 `
 
 const Card = styled(Link)`
-  grid-column: span 2;
   text-decoration: none;
+  ${media.smallUp`
+    grid-column: span 2;
+	`}
+
   ${media.xSmallOnly`
-		&:not(:last-child) {
-			margin-bottom: var(--s);
-		}
+    display: flex;
+    align-items: center;
+    grid-column: 1 / -1;
+    &:not(:last-child) {
+      padding-bottom: var(--xs);
+      border-bottom: 1px solid var(--lightgray);
+      margin-bottom: var(--xs);
+    }
+
+    svg {
+      width: 45px !important;
+      margin-right: var(--xs);
+    }
 	`}
 
   h3 {
     display: block;
-    margin-top: var(--4xs);
-    margin-bottom: 0;
-    font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
     text-transform: none;
-    letter-spacing: 0.2px;
+
+    ${media.smallUp`
+      font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
+      margin-top: var(--4xs);
+      margin-bottom: 0;
+      letter-spacing: 0.2px;
+    `}
+    ${media.xSmallOnly`
+      line-height: var(--xl);
+      font-size: var(--m);
+      font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
+      margin: 0;
+      display: flex;
+      align-items: center;
+      letter-spacing: 0;
+    `}
   }
 
   svg {

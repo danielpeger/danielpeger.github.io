@@ -19,7 +19,7 @@ const Section = styled.section`
     grid-column-gap: var(--m);
   `}
   ${media.mediumOnly`
-    grid-template-columns: repeat(8, 1fr);
+    grid-template-columns: repeat(10, 1fr);
     margin-right: var(--3xl);
     margin-left: var(--3xl);
   `}
@@ -49,8 +49,8 @@ const Section = styled.section`
       }
     `}
     ${media.mediumOnly`
-      grid-column: 1 / 7;
-      margin-right: var(--xxl);
+      grid-column: 1 / 9;
+      margin-right: var(--6xl);
     `}
     ${media.largeUp`
       grid-column: 1 / 9;
@@ -62,7 +62,7 @@ const Section = styled.section`
       grid-column: 10 / 13;
     `}
     ${media.mediumOnly`
-      grid-column: 7 / 9;
+      grid-column: 9 / 11;
     `}
     ${media.smallDown`
       grid-column: 1 / -1;
