@@ -6,14 +6,22 @@ import Mark from "../components/Mark"
 
 const IntroContainer = styled(Section)`
   box-sizing: border-box;
-  place-items: center;
+
+  ${media.xSmallOnly`
+    place-items: end;
+    height: 66vh;
+  `}
+
+  ${media.smallOnly`
+    height: calc(85vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
+  `}
 
   ${media.smallDown`
-    height: calc(85vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
-    padding: var(--6xl) 0;
+    padding: var(--7xl) 0;
   `}
 
   ${media.smallUp`
+    place-items: center;
     height: calc(100vh - (2 * (var(--3xl) + var(--3xl) + var(--l))));
     padding: var(--10xl) 0;
   `}

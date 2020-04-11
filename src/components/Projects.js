@@ -11,7 +11,7 @@ import Onion from "../../static/project/onion.svg"
 const Heading = styled.h2`
   grid-column: 1 / -1;
   ${media.xSmallOnly`
-    margin-bottom: var(--l) !important;
+    margin-bottom: var(--xl) !important;
   `}
 `
 
@@ -26,13 +26,13 @@ const Card = styled(Link)`
     align-items: center;
     grid-column: 1 / -1;
     &:not(:last-child) {
-      padding-bottom: var(--xs);
+      padding-bottom: var(--s);
       border-bottom: 1px solid var(--lightgray);
-      margin-bottom: var(--xs);
+      margin-bottom: var(--s);
     }
 
     svg {
-      width: 45px !important;
+      width: var(--5xl) !important;
       margin-right: var(--xs);
     }
 	`}
@@ -42,7 +42,7 @@ const Card = styled(Link)`
     text-transform: none;
 
     ${media.smallUp`
-      font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
+      font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--narrow);
       margin-top: var(--4xs);
       margin-bottom: 0;
       letter-spacing: 0.2px;
@@ -50,7 +50,7 @@ const Card = styled(Link)`
     ${media.xSmallOnly`
       line-height: var(--xl);
       font-size: var(--m);
-      font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
+      font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--wide);
       margin: 0;
       display: flex;
       align-items: center;

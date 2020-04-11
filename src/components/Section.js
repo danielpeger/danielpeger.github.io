@@ -39,7 +39,7 @@ const Section = styled.section`
     ${media.xSmallOnly`
 		  grid-column: 1 / -1;
       &:not(:last-child) {
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--6xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--7xl)")};
       }
     `}
     ${media.smallOnly`
@@ -70,10 +70,10 @@ const Section = styled.section`
 
     > section:not(:last-child) {
       ${media.mediumUp`
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--6xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--7xl)")};
       `}
       ${media.smallDown`
-        margin-bottom: ${props => (props.project ? "var(--l)" : "var(--6xl)")};
+        margin-bottom: ${props => (props.project ? "var(--l)" : "var(--7xl)")};
       `}
     }
 
@@ -87,7 +87,7 @@ const Section = styled.section`
 
 export const SectionWithMarginBottom = styled(Section)`
   ${media.xSmallOnly`
-    margin-bottom: var(--6xl);
+    margin-bottom: var(--7xl);
   `}
   ${media.smallUp`
     margin-bottom: var(--10xl);
