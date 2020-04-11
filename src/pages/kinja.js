@@ -25,7 +25,7 @@ export default function Kinja() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="kinja" loopVideos></Carousel>
+          <Carousel assetFolder="kinja" loopVideos color="#d6a2e9"></Carousel>
           <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
             powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}

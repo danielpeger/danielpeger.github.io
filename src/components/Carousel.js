@@ -124,7 +124,7 @@ const NextButton = styled(ControlButton)`
   }
 `
 
-export default function Carousel({ assetFolder, loopVideos }) {
+export default function Carousel({ assetFolder, loopVideos, color }) {
   const assets = useStaticQuery(query)
   const images = assets.allFile.edges.filter(
     asset => asset.node.relativeDirectory === `project-images/${assetFolder}`
@@ -215,7 +215,11 @@ export default function Carousel({ assetFolder, loopVideos }) {
           {correctResVideos.map((video, index) => {
             return (
               <ImageContainer key={`video-${index}`} bgIndex={index + 3}>
-                <Video src={video.node.publicURL} loop={loopVideos} />
+                <Video
+                  src={video.node.publicURL}
+                  loop={loopVideos}
+                  bgColor={color}
+                />
               </ImageContainer>
             )
           })}

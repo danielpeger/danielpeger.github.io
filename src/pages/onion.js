@@ -26,7 +26,7 @@ export default function Onion() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="onion"></Carousel>
+          <Carousel assetFolder="onion" color="#029254"></Carousel>
           <p>
             <a href="https://www.theonion.com/">The Onion</a> runs on{" "}
             <a href="https://kinja.com/">Kinja</a>, the CMS also home to{" "}

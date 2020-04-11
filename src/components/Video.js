@@ -6,11 +6,11 @@ import ReplayIcon from "../../static/icon/replay.svg"
 
 const Container = styled.div`
   position: relative;
+  background: ${props => props.bgColor};
 
   ${props =>
     props.loading &&
     css`
-      background: var(--lightgray);
       &::after {
         content: "Loading...";
         position: absolute;
@@ -66,7 +66,7 @@ const ReplayButton = styled(Button)`
   `}
 `
 
-export default function Video({ src, loop = false, className }) {
+export default function Video({ src, loop = false, bgColor, className }) {
   const video = useRef(null)
   const [shopwReplay, setShowReplay] = useState(false)
   const [loading, setLoading] = useState(false)
@@ -92,7 +92,7 @@ export default function Video({ src, loop = false, className }) {
   }
 
   return (
-    <Container loading={loading}>
+    <Container loading={loading} bgColor={bgColor}>
       <VideoElement
         ref={video}
         autoPlay="autoplay"

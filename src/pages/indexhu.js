@@ -45,7 +45,7 @@ export default function Indexhu() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="indexhu"></Carousel>
+          <Carousel assetFolder="indexhu" color="#FC6900"></Carousel>
           <p>
             <a href="https://index.hu/">Index.hu</a> is the largest Hungarian
             online news publisher and one of the few mainstream sources still
