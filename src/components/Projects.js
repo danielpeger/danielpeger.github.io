@@ -7,6 +7,10 @@ import Index from "../../static/project/index.svg"
 import Kinja from "../../static/project/kinja.svg"
 import CCBP from "../../static/project/ccbp.svg"
 import Onion from "../../static/project/onion.svg"
+import IndexMobile from "../../static/project/indexMobile.svg"
+import KinjaMobile from "../../static/project/kinjaMobile.svg"
+import CCBPMobile from "../../static/project/ccbpMobile.svg"
+import OnionMobile from "../../static/project/onionMobile.svg"
 
 const Heading = styled.h2`
   grid-column: 1 / -1;
@@ -26,14 +30,14 @@ const Card = styled(Link)`
     align-items: center;
     grid-column: 1 / -1;
     &:not(:last-child) {
-      padding-bottom: var(--s);
+      padding-bottom: var(--xs);
       border-bottom: 1px solid var(--lightgray);
-      margin-bottom: var(--s);
+      margin-bottom: var(--xs);
     }
 
     svg {
-      width: var(--5xl) !important;
-      margin-right: var(--xs);
+      width: var(--4xl) !important;
+      margin-right: var(--xxs);
     }
 	`}
 
@@ -61,7 +65,23 @@ const Card = styled(Link)`
   svg {
     width: 100%;
     height: auto;
-    display: block;
+
+    &.mobile {
+      ${media.smallUp`
+        display: none;
+      `}
+      ${media.xSmallOnly`
+        display: block;
+      `}
+    }
+    &:not(.mobile) {
+      ${media.smallUp`
+        display: block;
+      `}
+      ${media.xSmallOnly`
+        display: none;
+      `}
+    }
   }
 
   &:hover svg {
@@ -79,18 +99,22 @@ export default function Projects() {
       <Heading>Projects</Heading>
       <Card to="/onion">
         <Onion />
+        <OnionMobile className="mobile" />
         <h3>The Onion Frontpage</h3>
       </Card>
       <Card to="/kinja">
         <Kinja />
+        <KinjaMobile className="mobile" />
         <h3>Kinja Design System</h3>
       </Card>
       <Card to="/indexhu">
         <Index />
+        <IndexMobile className="mobile" />
         <h3>Index for iOS</h3>
       </Card>
       <Card to="/ccbp">
         <CCBP />
+        <CCBPMobile className="mobile" />
         <h3>Creative Code Budapest</h3>
       </Card>
     </SectionWithMarginBottom>
