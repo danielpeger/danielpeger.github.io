@@ -25,6 +25,9 @@ const Container = styled.div`
         background: var(--black);
         padding: 2px 8px;
         border-radius: 2px;
+        animation: ${fadeIn} 0.4s ease-out;
+        animation-delay: 1s;
+        animation-fill-mode: both;
       }
     `}
 `
