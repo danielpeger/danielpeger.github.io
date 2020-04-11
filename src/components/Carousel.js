@@ -262,7 +262,7 @@ const query = graphql`
           publicURL
           childImageSharp {
             fluid(maxWidth: 900) {
-              ...GatsbyImageSharpFluid
+              ...GatsbyImageSharpFluid_withWebp
             }
           }
           relativeDirectory

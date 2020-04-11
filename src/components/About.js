@@ -197,7 +197,7 @@ const query = graphql`
           name
           childImageSharp {
             fluid(maxWidth: 350) {
-              ...GatsbyImageSharpFluid
+              ...GatsbyImageSharpFluid_withWebp
             }
           }
         }
