@@ -71,7 +71,7 @@ const GlobalStyle = createGlobalStyle`
   body {
 		margin: 0;
 		padding: 0;
-		font-family: Konsole;
+		font-family: Konsole, Helvetica, sans-serif;
 		background-color: #FFF;
 		color: #000;
 	}
