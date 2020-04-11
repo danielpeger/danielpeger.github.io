@@ -1,11 +1,32 @@
 import React, { useState, useRef } from "react"
-import styled, { keyframes } from "styled-components"
+import styled, { keyframes, css } from "styled-components"
 import media from "../utils/media"
 import Button from "../components/Button"
 import ReplayIcon from "../../static/icon/replay.svg"
 
 const Container = styled.div`
   position: relative;
+
+  ${props =>
+    props.loading &&
+    css`
+      background: var(--lightgray);
+      &::after {
+        content: "Loading...";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        line-height: var(--xl);
+        font-size: var(--m);
+        font-weight: 400;
+        font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
+        color: var(--white);
+        background: var(--black);
+        padding: 2px 8px;
+        border-radius: 2px;
+      }
+    `}
 `
 
 const VideoElement = styled.video`
@@ -45,11 +66,20 @@ const ReplayButton = styled(Button)`
 export default function Video({ src, loop = false, className }) {
   const video = useRef(null)
   const [shopwReplay, setShowReplay] = useState(false)
+  const [loading, setLoading] = useState(false)
 
   function handleEnd() {
     if (!loop) {
       setShowReplay(true)
     }
+  }
+
+  function setLoadingTrue() {
+    setLoading(true)
+  }
+
+  function setLoadingFalse() {
+    setLoading(false)
   }
 
   function replay() {
@@ -59,7 +89,7 @@ export default function Video({ src, loop = false, className }) {
   }
 
   return (
-    <Container>
+    <Container loading={loading}>
       <VideoElement
         ref={video}
         autoPlay="autoplay"
@@ -68,6 +98,8 @@ export default function Video({ src, loop = false, className }) {
         className={className}
         onEnded={handleEnd}
         loop={loop}
+        onLoadStart={setLoadingTrue}
+        onCanPlayThrough={setLoadingFalse}
       >
         <source src={src} type="video/mp4" />
       </VideoElement>
