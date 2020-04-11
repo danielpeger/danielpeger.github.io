@@ -169,12 +169,22 @@ export default function Carousel({ assetFolder, loopVideos }) {
           )
         }, 100)
       )
+      window.addEventListener(
+        "resize",
+        debounce(() => {
+          carousel.current.scrollTo({
+            left: Math.round(
+              currentSlide * (carousel.current.scrollWidth / slidesLength)
+            ),
+          })
+        }, 100)
+      )
     }
-  }, [])
+  }, [currentSlide, setCurrentSlide])
 
   function scrollToNextSlide() {
     carousel.current.scrollTo({
-      left: Math.floor(
+      left: Math.round(
         (currentSlide + 1) * (carousel.current.scrollWidth / slidesLength)
       ),
       behavior: "smooth",
@@ -185,7 +195,7 @@ export default function Carousel({ assetFolder, loopVideos }) {
 
   function scrollToPreviousSlide() {
     carousel.current.scrollTo({
-      left: Math.floor(
+      left: Math.round(
         (currentSlide - 1) * (carousel.current.scrollWidth / slidesLength)
       ),
       behavior: "smooth",
