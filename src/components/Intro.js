@@ -9,7 +9,6 @@ const IntroContainer = styled(Section)`
 
   ${media.xSmallOnly`
     place-items: end;
-    height: 66vh;
   `}
 
   ${media.smallOnly`
@@ -17,7 +16,7 @@ const IntroContainer = styled(Section)`
   `}
 
   ${media.smallDown`
-    padding: var(--7xl) 0;
+    padding: calc(var(--7xl) * 3) 0;
   `}
 
   ${media.smallUp`
