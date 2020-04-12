@@ -1,16 +1,18 @@
 import React from "react"
 import styled from "styled-components"
 import media from "../utils/media"
-import { Link } from "gatsby"
+import Img from "gatsby-image"
+import { Link, useStaticQuery, graphql } from "gatsby"
 import { SectionWithMarginBottom } from "./Section"
-import Index from "../../static/project/index.svg"
-import Kinja from "../../static/project/kinja.svg"
-import CCBP from "../../static/project/ccbp.svg"
-import Onion from "../../static/project/onion.svg"
-import IndexMobile from "../../static/project/indexMobile.svg"
-import KinjaMobile from "../../static/project/kinjaMobile.svg"
-import CCBPMobile from "../../static/project/ccbpMobile.svg"
-import OnionMobile from "../../static/project/onionMobile.svg"
+import Kinja from "../assets/project-icons/kinja.svg"
+import CCBP from "../assets/project-icons/ccbp.svg"
+import Onion from "../assets/project-icons/onion.svg"
+import IndexMobile from "../assets/project-icons/indexMobile.svg"
+import KinjaMobile from "../assets/project-icons/kinjaMobile.svg"
+import CCBPMobile from "../assets/project-icons/ccbpMobile.svg"
+import OnionMobile from "../assets/project-icons/onionMobile.svg"
+
+const IndexImg = styled(Img)``
 
 const List = styled.div`
   ${media.smallDown`
@@ -36,6 +38,7 @@ const Card = styled(Link)`
   text-decoration: none;
 
   ${media.mediumOnly`
+    flex: 100%;
     &:not(:last-child) {
       margin-right: var(--s);
     }
@@ -66,7 +69,7 @@ const Card = styled(Link)`
     text-transform: none;
 
     ${media.smallUp`
-      font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--narrow);
+      font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
       margin-top: var(--4xs);
       margin-bottom: 0;
       letter-spacing: 0.2px;
@@ -82,7 +85,8 @@ const Card = styled(Link)`
     `}
   }
 
-  svg {
+  svg,
+  ${IndexImg} {
     width: 100%;
     height: auto;
 
@@ -104,16 +108,26 @@ const Card = styled(Link)`
     }
   }
 
-  &:hover svg {
-    filter: brightness(103%);
+  &:hover {
+    svg,
+    ${IndexImg} {
+      filter: brightness(103%);
+    }
   }
 
-  &:active svg {
-    filter: brightness(106%);
+  &:active {
+    svg,
+    ${IndexImg} {
+      filter: brightness(106%);
+    }
   }
 `
 
 export default function Projects() {
+  const projectIcons = useStaticQuery(query)
+  const indexIcon = projectIcons.allFile.edges.find(
+    projectIcon => projectIcon.node.name === "index"
+  )
   return (
     <SectionWithMarginBottom>
       <Heading>Projects</Heading>
@@ -129,7 +143,7 @@ export default function Projects() {
           <h3>Kinja Design System</h3>
         </Card>
         <Card to="/indexhu">
-          <Index />
+          <IndexImg fluid={indexIcon.node.childImageSharp.fluid} />
           <IndexMobile className="mobile" />
           <h3>Index for iOS</h3>
         </Card>
@@ -142,3 +156,20 @@ export default function Projects() {
     </SectionWithMarginBottom>
   )
 }
+
+const query = graphql`
+  query {
+    allFile(filter: { relativePath: { regex: "/project-icons/" } }) {
+      edges {
+        node {
+          name
+          childImageSharp {
+            fluid(maxWidth: 210) {
+              ...GatsbyImageSharpFluid_withWebp
+            }
+          }
+        }
+      }
+    }
+  }
+`
