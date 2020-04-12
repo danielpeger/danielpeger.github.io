@@ -8,21 +8,17 @@ const IntroContainer = styled(Section)`
   box-sizing: border-box;
 
   ${media.xSmallOnly`
-    place-items: end;
+    height: 51.5vh;
+    place-items: center;
   `}
 
   ${media.smallOnly`
     height: calc(85vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
   `}
 
-  ${media.smallDown`
-    padding: calc(var(--7xl) * 3) 0;
-  `}
-
   ${media.smallUp`
     place-items: center;
     height: calc(100vh - (2 * (var(--3xl) + var(--3xl) + var(--l))));
-    padding: var(--10xl) 0;
   `}
 `
 
