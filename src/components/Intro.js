@@ -8,7 +8,7 @@ const IntroContainer = styled(Section)`
   box-sizing: border-box;
 
   ${media.xSmallOnly`
-    height: 51.5vh;
+    height: 61vh;
     place-items: center;
   `}
 
