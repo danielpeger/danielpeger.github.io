@@ -22,7 +22,7 @@ const IntroContainer = styled(Section)`
   `}
 
   ${media.largeUp`
-    height: calc(100vh - (2 * (var(--3xl) + var(--3xl) + var(--l))));
+    height: calc(100vh - (2 * (var(--4xl) + var(--xl) + var(--l))));
   `}
 `
 

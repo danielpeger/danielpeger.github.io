@@ -10,19 +10,9 @@ const HeaderElement = styled(Section)`
     margin-bottom: var(--xl);
   `}
 
-  ${media.smallOnly`
+  ${media.smallUp`
     margin-top: var(--4xl);
     margin-bottom: var(--xxl);
-  `}
-
-  ${media.mediumOnly`
-    margin-top: var(--4xl);
-    margin-bottom: var(--xxl);
-  `}
-
-  ${media.largeUp`
-    margin-top: var(--3xl);
-    margin-bottom: var(--3xl);
   `}
 `
 
