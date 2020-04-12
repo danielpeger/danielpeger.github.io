@@ -11,11 +11,12 @@ const Section = styled.section`
     grid-column-gap: var(--xxs);
   `}
   ${media.smallOnly`
-    grid-template-columns: repeat(6, 1fr);
-    margin-right: var(--xxl);
-    margin-left: var(--xxl);
+    grid-template-columns: repeat(8, 1fr);
+    margin-right: var(--4xl);
+    margin-left: var(--4xl);
+    grid-column-gap: var(--xs);
   `}
-  ${media.smallUp`
+  ${media.mediumUp`
     grid-column-gap: var(--m);
   `}
   ${media.mediumOnly`
@@ -43,7 +44,7 @@ const Section = styled.section`
       }
     `}
     ${media.smallOnly`
-      grid-column: 1 / 7;
+      grid-column: 1 / 9;
       &:not(:last-child) {
         margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--9xl)")};
       }

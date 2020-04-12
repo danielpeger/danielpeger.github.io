@@ -6,18 +6,18 @@ import Mark from "../components/Mark"
 
 const IntroContainer = styled(Section)`
   box-sizing: border-box;
+  min-height: calc(var(--4xl) * 5);
+  place-items: center;
 
   ${media.xSmallOnly`
-    height: 61vh;
-    place-items: center;
+    height: 61.5vh;
   `}
 
   ${media.smallOnly`
-    height: calc(85vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
+    height: calc(90vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
   `}
 
-  ${media.smallUp`
-    place-items: center;
+  ${media.mediumUp`
     height: calc(100vh - (2 * (var(--3xl) + var(--3xl) + var(--l))));
   `}
 `
@@ -25,11 +25,11 @@ const IntroContainer = styled(Section)`
 const Text = styled.div`
   width: 100%;
 
-  ${media.xSmallOnly`
+  ${media.smallDown`
     line-height: var(--3xl);
     font-size: var(--xl);
   `}
-  ${media.smallUp`
+  ${media.mediumUp`
     font-size: var(--xxl);
     line-height: var(--4xl);
   `}

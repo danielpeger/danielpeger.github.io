@@ -67,7 +67,7 @@ const DesktopHeadshot = styled(Img)`
   ${media.smallOnly`
     /* 2 grid columns */
     width: calc(
-      ((100vw - (2 * var(--xxl)) - (5 * var(--m))) / 3) + var(--m)
+      ((100vw - (2 * var(--4xl)) - (5 * var(--m))) / 3) + var(--m)
     );
   `}
   ${media.smallUp`

@@ -26,7 +26,7 @@ const CarouselSection = styled.section`
       `}
       ${media.smallOnly`
         width: 100vw;
-        margin-left: calc(-1 * var(--xxl));
+        margin-left: calc(-1 * var(--4xl));
       `}
     `}
 `
@@ -43,6 +43,7 @@ const ImageContainer = styled.div`
 
 const CarouselElement = styled.div`
   overflow-x: scroll;
+  -webkit-overflow-scrolling: touch;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -70,12 +71,12 @@ const CarouselElement = styled.div`
       }
     `}
     ${media.smallOnly`
-      flex-basis: calc(100% - (2 * var(--xxl)));
+      flex-basis: calc(100% - (2 * var(--4xl)));
       &:first-child {
-        padding-left: var(--xxl);
+        padding-left: var(--4xl);
       }
       &:last-child {
-        padding-right: var(--m);
+        padding-right: var(--4xl);
       }
     `}
     ${media.mediumUp`

@@ -30,14 +30,14 @@ const Card = styled(Link)`
     align-items: center;
     grid-column: 1 / -1;
     &:not(:last-child) {
-      padding-bottom: var(--xs);
+      padding-bottom: var(--xxs);
       border-bottom: 1px solid var(--lightgray);
-      margin-bottom: var(--xs);
+      margin-bottom: var(--xxs);
     }
 
     svg {
       width: var(--4xl) !important;
-      margin-right: var(--xxs);
+      margin-right: var(--3xs);
     }
 	`}
 

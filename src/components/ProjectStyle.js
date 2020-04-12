@@ -22,9 +22,9 @@ export const ProjectAside = styled.aside`
   `}
 
   ${media.smallOnly`
-    padding: var(--4xl) var(--xxl) var(--7xl) var(--xxl);;
-    margin-right: calc(-1 * var(--xxl));
-    margin-left: calc(-1 * var(--xxl));
+    padding: var(--5xl) var(--4xl) var(--7xl) var(--4xl);;
+    margin-right: calc(-1 * var(--4xl));
+    margin-left: calc(-1 * var(--4xl));
   `}
 
   ${media.smallDown`
