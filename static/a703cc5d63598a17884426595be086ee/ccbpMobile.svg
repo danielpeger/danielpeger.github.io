@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 6" viewBox="0 0 45 45">
+	<defs>
+		<linearGradient id="ccbpmobile-b" x1="12%" x2="93%" y1="2.2%" y2="98.9%">
+			<stop offset="0%" stop-color="#437AF0"/>
+			<stop offset="100%" stop-color="#004D89"/>
+		</linearGradient>
+		<path id="ccbpmobile-a" d="M1.82.02L21.06.3l22.1-.28c.7-.01 1.27.54 1.29 1.24L45 28.72l-.53 15.01c-.03.7-.61 1.25-1.31 1.23l-7.97-.26-33.33.3a1.27 1.27 0 0 1-1.28-1.3l.03-11.2L0 16.88.53 1.24C.56.55 1.13 0 1.83.02z"/>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="ccbpmobile-c" fill="#fff">
+			<use xlink:href="#ccbpmobile-a"/>
+		</mask>
+		<use fill="url(#ccbpmobile-b)" xlink:href="#ccbpmobile-a"/>
+		<path fill="#3972D7" fill-rule="nonzero" d="M26.45 46l-.2 14L-32 46h58.45zm59.8 4.93v1.65H27.12v-1.65h59.13zm0-3.29v1.65H27.12v-1.65h59.13zm0-13.14v2.31H88v.37h-1.75v2.25H27.12v1.64h59.13v1.65H27.12v1.64h59.13V46h-59.8l.17-11.5h59.63zM26.79 23l-.07 4.97h-.42v.37h.41l-.09 6.16H-32V23h58.79zm59.46 8.21v1.65H27.12V31.2h59.13zm-1.65-3.24v.37H26.71v-.37h57.9zm1.65-3.33v1.65H27.12v-1.65h59.13zm0-13.14v1.64H27.12v1.64h59.13v1.65H27.12v1.64h59.13v1.75H88v.36h-1.75V23H26.79l.16-11.5h59.3zM26.3 0v.37h.82l-.17 11.13H-32V0h58.3zm59.95 8.21v1.65H27.12V8.2h59.13zm0-3.29v1.65H27.12V4.92h59.13zM84.6 0v.37H27.12V0H84.6z" mask="url(#ccbpmobile-c)"/>
+	</g>
+</svg>
