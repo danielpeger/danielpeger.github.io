@@ -12,6 +12,19 @@ import KinjaMobile from "../../static/project/kinjaMobile.svg"
 import CCBPMobile from "../../static/project/ccbpMobile.svg"
 import OnionMobile from "../../static/project/onionMobile.svg"
 
+const List = styled.div`
+  ${media.smallDown`
+    display: contents;
+  `}
+  ${media.mediumOnly`
+    display: flex;
+    grid-column: span 7;
+  `}
+  ${media.largeUp`
+    display: contents;
+  `}
+`
+
 const Heading = styled.h2`
   grid-column: 1 / -1;
   ${media.xSmallOnly`
@@ -21,6 +34,13 @@ const Heading = styled.h2`
 
 const Card = styled(Link)`
   text-decoration: none;
+
+  ${media.mediumOnly`
+    &:not(:last-child) {
+      margin-right: var(--s);
+    }
+	`}
+
   ${media.smallUp`
     grid-column: span 2;
 	`}
@@ -97,26 +117,28 @@ export default function Projects() {
   return (
     <SectionWithMarginBottom>
       <Heading>Projects</Heading>
-      <Card to="/onion">
-        <Onion />
-        <OnionMobile className="mobile" />
-        <h3>The Onion Frontpage</h3>
-      </Card>
-      <Card to="/kinja">
-        <Kinja />
-        <KinjaMobile className="mobile" />
-        <h3>Kinja Design System</h3>
-      </Card>
-      <Card to="/indexhu">
-        <Index />
-        <IndexMobile className="mobile" />
-        <h3>Index for iOS</h3>
-      </Card>
-      <Card to="/ccbp">
-        <CCBP />
-        <CCBPMobile className="mobile" />
-        <h3>Creative Code Budapest</h3>
-      </Card>
+      <List>
+        <Card to="/onion">
+          <Onion />
+          <OnionMobile className="mobile" />
+          <h3>The Onion Frontpage</h3>
+        </Card>
+        <Card to="/kinja">
+          <Kinja />
+          <KinjaMobile className="mobile" />
+          <h3>Kinja Design System</h3>
+        </Card>
+        <Card to="/indexhu">
+          <Index />
+          <IndexMobile className="mobile" />
+          <h3>Index for iOS</h3>
+        </Card>
+        <Card to="/ccbp">
+          <CCBP />
+          <CCBPMobile className="mobile" />
+          <h3>Creative Code Budapest</h3>
+        </Card>
+      </List>
     </SectionWithMarginBottom>
   )
 }

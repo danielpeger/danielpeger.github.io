@@ -14,10 +14,14 @@ const IntroContainer = styled(Section)`
   `}
 
   ${media.smallOnly`
-    height: calc(90vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
+    height: calc(92vh - (2 * (var(--4xl) + var(--xxl) + var(--l))));
   `}
 
-  ${media.mediumUp`
+  ${media.mediumOnly`
+    height: calc(92vh - (2 * (var(--4xl) + var(--xxl) + var(--l))));
+  `}
+
+  ${media.largeUp`
     height: calc(100vh - (2 * (var(--3xl) + var(--3xl) + var(--l))));
   `}
 `
@@ -25,11 +29,11 @@ const IntroContainer = styled(Section)`
 const Text = styled.div`
   width: 100%;
 
-  ${media.smallDown`
+  ${media.xSmallOnly`
     line-height: var(--3xl);
     font-size: var(--xl);
   `}
-  ${media.mediumUp`
+  ${media.smallUp`
     font-size: var(--xxl);
     line-height: var(--4xl);
   `}
