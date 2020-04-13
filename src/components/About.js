@@ -141,9 +141,9 @@ export default function About() {
           cinema or in a swimming pool.
         </p>
         <p>
-          <a href="/DanielPeger.pdf">See my CV here</a>, and don't hesitate to{" "}
-          <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if you have a
-          cool idea!
+          <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
+          to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if you have
+          a cool idea!
         </p>
       </AboutMain>
       <AboutAside>
