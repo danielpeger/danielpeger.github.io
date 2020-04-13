@@ -138,7 +138,7 @@ export default function About() {
         </p>
         <p>
           When not at my desk you'll most likely find me out in nature, in a
-          swimming pool or in a cinema.
+          cinema or in a swimming pool.
         </p>
         <p>
           <a href="/DanielPeger.pdf">See my CV here</a>, and don't hesitate to{" "}
