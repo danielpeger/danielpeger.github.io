@@ -93,9 +93,10 @@ export default function Video({ src, loop = false, bgColor, className }) {
   }
 
   return (
-    <Container loading={loading} bgColor={bgColor}>
+    <Container loading={loading ? 1 : 0} bgColor={bgColor}>
       <VideoElement
         ref={video}
+        preload="auto"
         autoPlay="autoplay"
         muted
         playsInline={true}

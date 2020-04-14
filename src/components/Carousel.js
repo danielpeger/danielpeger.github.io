@@ -3,7 +3,6 @@ import { useStaticQuery, graphql } from "gatsby"
 import styled, { css } from "styled-components"
 import media from "../utils/media"
 import Img from "gatsby-image"
-import Section from "../components/Section"
 import Video from "../components/video"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
@@ -181,7 +180,7 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
         }, 100)
       )
     }
-  }, [currentSlide, setCurrentSlide])
+  }, [setCurrentSlide])
 
   function scrollToNextSlide() {
     carousel.current.scrollTo({
@@ -237,14 +236,14 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
         </CarouselElement>
       )}
       <PreviousButton
-        href="javascript:;"
+        tabIndex="0"
         onClick={scrollToPreviousSlide}
         hide={currentSlide === 0}
       >
         <ArrowLeft />
       </PreviousButton>
       <NextButton
-        href="javascript:;"
+        tabIndex="0"
         onClick={scrollToNextSlide}
         hide={currentSlide === slidesLength - 1}
       >

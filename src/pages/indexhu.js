@@ -4,7 +4,6 @@ import media from "../utils/media"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Header from "../components/Header"
-import Button from "../components/Button"
 import Carousel from "../components/Carousel"
 import {
   ProjectSection,
@@ -13,7 +12,6 @@ import {
   ProjectAside,
 } from "../components/ProjectStyle"
 import LinkArrow from "../../static/icon/linkArrow.svg"
-import Mark from "../components/Mark"
 import FourplusStarts from "../../static/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/threeplusStarts.svg"
 
