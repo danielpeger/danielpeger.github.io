@@ -132,7 +132,7 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   const video = assets.allFile.edges.find(
     asset => asset.node.relativeDirectory === `project-videos/${assetFolder}`
   )
-  const slidesLength = images.length + video.length
+  const slidesLength = video ? images.length + 1 : images.length
   const [currentSlide, setCurrentSlide] = useState(0)
   const carousel = useRef(null)
 
