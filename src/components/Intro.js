@@ -22,7 +22,7 @@ const IntroContainer = styled(Section)`
   `}
 
   ${media.largeUp`
-    height: 82vh;
+    height: 80vh;
   `}
 `
 
