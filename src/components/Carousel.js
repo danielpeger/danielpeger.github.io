@@ -147,46 +147,41 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
       setCorrectResVideos(twoxVideos)
     }
 
-    function debounce(func, ms) {
-      let timeout
-      return () => {
-        clearTimeout(timeout)
-        timeout = setTimeout(() => {
-          timeout = null
-          func()
-        }, ms)
-      }
-    }
-    if (carousel.current !== null && carousel.current.scrollLeft !== null) {
-      function handleScroll() {
-        debounce(() => {
-          setCurrentSlide(
-            Math.round(
-              carousel.current.scrollLeft /
-                (carousel.current.scrollWidth / slidesLength)
-            )
+    let currentCarousel = carousel.current
+    let timeout
+
+    function handleScroll() {
+      clearTimeout(timeout)
+      timeout = setTimeout(() => {
+        timeout = null
+        setCurrentSlide(
+          Math.round(
+            currentCarousel.scrollLeft /
+              (currentCarousel.scrollWidth / slidesLength)
           )
-        }, 100)
-      }
-      function handleWindowResize() {
-        debounce(() => {
-          carousel.current.scrollTo({
-            left: Math.round(
-              currentSlide * (carousel.current.scrollWidth / slidesLength)
-            ),
-          })
-        }, 100)
-      }
-
-      carousel.current.addEventListener("scroll", handleScroll)
-      window.addEventListener("resize", handleWindowResize)
-
-      return function cleanup() {
-        carousel.current.removeEventListener("scroll", handleScroll)
-        window.removeEventListener("resize", handleWindowResize)
-      }
+        )
+      }, 100)
     }
-  }, [setCurrentSlide])
+    function handleWindowResize() {
+      clearTimeout(timeout)
+      timeout = setTimeout(() => {
+        timeout = null
+        currentCarousel.scrollTo({
+          left: Math.round(
+            currentSlide * (currentCarousel.scrollWidth / slidesLength)
+          ),
+        })
+      }, 100)
+    }
+
+    currentCarousel.addEventListener("scroll", handleScroll)
+    window.addEventListener("resize", handleWindowResize)
+
+    return function cleanup() {
+      currentCarousel.removeEventListener("scroll", handleScroll)
+      window.removeEventListener("resize", handleWindowResize)
+    }
+  }, [currentSlide, setCurrentSlide, slidesLength])
 
   function scrollToNextSlide() {
     carousel.current.scrollTo({
