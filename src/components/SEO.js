@@ -19,7 +19,7 @@ const SEO = ({ title, description, image, pathname }) => (
       const seo = {
         title: title || defaultTitle,
         description: description || defaultDescription,
-        image: image || `${siteUrl}${defaultImage}`,
+        image: image ? `${siteUrl}${image}` : `${siteUrl}${defaultImage}`,
         url: `${siteUrl}${`/${pathname}` || "/"}`,
       }
 

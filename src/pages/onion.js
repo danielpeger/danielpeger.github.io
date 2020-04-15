@@ -15,7 +15,11 @@ import Mark from "../components/Mark"
 export default function Onion() {
   return (
     <Root>
-      <SEO title={`The Onion Frontpage - Daniel Péger`} pathname={"onion"} />
+      <SEO
+        title={`The Onion Frontpage - Daniel Péger`}
+        pathname={"onion"}
+        image={"/onionMetaImage.jpg"}
+      />
       <GlobalStyle />
       <Header />
       <ProjectSection project>

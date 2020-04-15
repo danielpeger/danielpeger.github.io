@@ -4,7 +4,7 @@ module.exports = {
     description:
       "Dani is a product designer and developer from Budapest, currently working on kinja, previously index.hu and battlejungle.",
     url: "https://danielpeger.github.io",
-    image: "/favicon.svg",
+    image: "/indexMetaImage.jpg",
   },
   plugins: [
     {

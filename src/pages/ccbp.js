@@ -14,7 +14,11 @@ import LinkArrow from "../../static/icon/linkArrow.svg"
 export default function Onion() {
   return (
     <Root>
-      <SEO title={`Creative Code Budapest - Daniel Péger`} pathname={"ccbp"} />
+      <SEO
+        title={`Creative Code Budapest - Daniel Péger`}
+        pathname={"ccbp"}
+        image={"/ccbpMetaImage.jpg"}
+      />
       <GlobalStyle />
       <Header />
       <ProjectSection project>

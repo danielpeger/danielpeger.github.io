@@ -14,7 +14,11 @@ import LinkArrow from "../../static/icon/linkArrow.svg"
 export default function Kinja() {
   return (
     <Root>
-      <SEO title={`Kinja Design System - Daniel Péger`} pathname={"kinja"} />
+      <SEO
+        title={`Kinja Design System - Daniel Péger`}
+        pathname={"kinja"}
+        image={"/kinjaMetaImage.jpg"}
+      />
       <GlobalStyle />
       <Header />
       <ProjectSection project>
