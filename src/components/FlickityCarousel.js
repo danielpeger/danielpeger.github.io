@@ -152,7 +152,7 @@ const flickityOptions = {
     "M8.72 2.16L3.82 7h13.92c.35 0 .35 2.5 0 2.5H4.52c3.8 3.33 5.62 5.07 5.48 5.21-.26.25-1.93 1.5-2.18 1.26L.19 8.44a.62.62 0 0 1 0-.89L7.82.02c.25-.25 1.15 1.9.9 2.14z",
 }
 
-export default function Carousel({ assetFolder, loopVideos }) {
+export default function Carousel({ assetFolder, loopVideo }) {
   let flick = useRef(null)
   const [selectedIndex, setSelectedIndex] = useState(0)
   const [slidesLength, setSlidesLength] = useState(0)
@@ -204,7 +204,7 @@ export default function Carousel({ assetFolder, loopVideos }) {
           {correctResVideos.map((video, index) => {
             return (
               <ImageContainer key={`video-${index}`} bgIndex={index + 3}>
-                <Video src={video.node.publicURL} loop={loopVideos} />
+                <Video src={video.node.publicURL} loop={loopVideo} />
               </ImageContainer>
             )
           })}

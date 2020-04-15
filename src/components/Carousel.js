@@ -124,29 +124,19 @@ const NextButton = styled(ControlButton)`
   }
 `
 
-export default function Carousel({ assetFolder, loopVideos, color }) {
+export default function Carousel({ assetFolder, loopVideo, color }) {
   const assets = useStaticQuery(query)
   const images = assets.allFile.edges.filter(
     asset => asset.node.relativeDirectory === `project-images/${assetFolder}`
   )
-  const videos = assets.allFile.edges.filter(
+  const video = assets.allFile.edges.find(
     asset => asset.node.relativeDirectory === `project-videos/${assetFolder}`
   )
-  const onexVideos = videos.filter(video => video.node.name.includes("1x"))
-  const twoxVideos = videos.filter(video => video.node.name.includes("2x"))
-  const threexVideos = videos.filter(video => video.node.name.includes("3x"))
-  const [correctResVideos, setCorrectResVideos] = useState(onexVideos)
-  const slidesLength = images.length + onexVideos.length
+  const slidesLength = images.length + video.length
   const [currentSlide, setCurrentSlide] = useState(0)
   const carousel = useRef(null)
 
   useEffect(() => {
-    if (window.devicePixelRatio > 2) {
-      setCorrectResVideos(threexVideos)
-    } else if (window.devicePixelRatio > 1) {
-      setCorrectResVideos(twoxVideos)
-    }
-
     let currentCarousel = carousel.current
     let timeout
 
@@ -211,17 +201,15 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
         </ImageContainer>
       ) : (
         <CarouselElement ref={carousel}>
-          {correctResVideos.map((video, index) => {
-            return (
-              <ImageContainer key={`video-${index}`} bgIndex={index + 3}>
-                <Video
-                  src={video.node.publicURL}
-                  loop={loopVideos}
-                  bgColor={color}
-                />
-              </ImageContainer>
-            )
-          })}
+          {video && (
+            <ImageContainer bgIndex={3}>
+              <Video
+                src={video.node.publicURL}
+                loop={loopVideo}
+                bgColor={color}
+              />
+            </ImageContainer>
+          )}
           {images.map((image, index) => {
             return (
               <ImageContainer key={`image-${index}`} bgIndex={index + 1}>
