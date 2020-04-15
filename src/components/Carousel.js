@@ -63,7 +63,7 @@ const CarouselElement = styled.div`
     ${media.xSmallOnly`
       flex-basis: calc(100% - (2 * var(--m)));
       &:first-child {
-        padding-left: var(--m);
+        margin-left: var(--m);
       }
       &:last-child {
         padding-right: var(--m);
@@ -72,7 +72,7 @@ const CarouselElement = styled.div`
     ${media.smallOnly`
       flex-basis: calc(100% - (2 * var(--4xl)));
       &:first-child {
-        padding-left: var(--4xl);
+        margin-left: var(--4xl);
       }
       &:last-child {
         padding-right: var(--4xl);
