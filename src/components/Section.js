@@ -30,7 +30,7 @@ const Section = styled.section`
     grid-column-gap: var(--m);
   `}
   ${media.largeOnly`
-    max-width: calc(${breakpoints.largeMin}px - (2 * var(--xxl)));
+    max-width: calc(${breakpoints.largeMin}px - (2 * var(--6xl)));
   `}
   ${media.xLargeOnly`
     max-width: calc(${breakpoints.largeMin + 100}px - (2 * var(--l)));

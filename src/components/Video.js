@@ -23,7 +23,7 @@ const Container = styled.div`
         font-weight: 400;
         font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
         color: var(--white);
-        background: var(--darkgray);
+        background: var(--black);
         padding: 2px 8px;
         border-radius: 2px;
         animation: ${fadeIn} 0.4s ease-out;

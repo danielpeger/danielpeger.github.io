@@ -11,7 +11,7 @@ export default function FrontPage() {
     <Root>
       <SEO />
       <GlobalStyle />
-      <Header />
+      <Header noMarginBottom />
       <Intro />
       <Projects />
       <About />

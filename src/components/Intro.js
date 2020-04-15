@@ -10,19 +10,19 @@ const IntroContainer = styled(Section)`
   place-items: center;
 
   ${media.xSmallOnly`
-    height: calc(82vh - (2 * (var(--xl) + var(--xl) + var(--xl))));
+    height: 66vh;
   `}
 
   ${media.smallOnly`
-    height: calc(100vh - (2 * (var(--4xl) + var(--xxl) + var(--xl))));
+    height: 82vh;
   `}
 
   ${media.mediumOnly`
-    height: calc(100vh - (2 * (var(--4xl) + var(--xxl) + var(--xl))));
+    height: 82vh;
   `}
 
   ${media.largeUp`
-    height: calc(100vh - (2 * (var(--4xl) + var(--xl) + var(--l))));
+    height: 82vh;
   `}
 `
 

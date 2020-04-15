@@ -206,7 +206,7 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
       ) : (
         <CarouselElement ref={carousel}>
           {video && (
-            <ImageContainer bgIndex={3}>
+            <ImageContainer bgIndex={5}>
               <Video
                 src={video.node.publicURL}
                 loop={loopVideo}

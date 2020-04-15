@@ -90,7 +90,7 @@ const DesktopHeadshot = styled(Img)`
   ${media.largeOnly`
     /* 3 grid columns */
     width: calc(
-      ((${breakpoints.largeMin}px - (2 * var(--xxl)) - (11 * var(--m))) / 4) + var(--m) + var(--m)
+      ((${breakpoints.largeMin}px - (2 * var(--6xl)) - (11 * var(--m))) / 4) + var(--m) + var(--m)
     );
   `}
   ${media.xLargeOnly`
