@@ -85,13 +85,4 @@ const Section = styled.section`
   }
 `
 
-export const SectionWithMarginBottom = styled(Section)`
-  ${media.xSmallOnly`
-    margin-bottom: var(--7xl);
-  `}
-  ${media.smallUp`
-    margin-bottom: var(--10xl);
-  `}
-`
-
 export default Section

@@ -3,15 +3,21 @@ import styled from "styled-components"
 import media, { breakpoints } from "../utils/media"
 import Img from "gatsby-image"
 import { useStaticQuery, graphql } from "gatsby"
-import { SectionWithMarginBottom } from "./Section"
+import Section from "./Section"
 import Mark from "../components/Mark"
 import Mail from "../../static/icon/mail.svg"
 import Github from "../../static/icon/github.svg"
 import Codepen from "../../static/icon/codepen.svg"
 import Linkedin from "../../static/icon/linkedin.svg"
 
-const AboutSection = styled(SectionWithMarginBottom)`
+const AboutSection = styled(Section)`
   grid-auto-flow: dense;
+  ${media.xSmallOnly`
+    margin-bottom: calc(2 * var(--6xl));
+  `}
+  ${media.smallUp`
+    margin-bottom: calc(2 * var(--6xl));
+  `}
 `
 
 const AboutMain = styled.main`
@@ -115,15 +121,13 @@ export default function About() {
   return (
     <AboutSection>
       <AboutMain>
-        <h2>About</h2>
+        <h2>About Me</h2>
         <DesktopHeadshot fluid={headshotDesktop.node.childImageSharp.fluid} />
         <p>
           I love building useful and fun things, explaining ideas, making sense
           of complexity. I'm a{" "}
           <Mark background={"/highlight/about.svg"}>generalist</Mark>, driven by
-          the vision of tech enhancing humanity.
-        </p>
-        <p>
+          the vision of tech enhancing humanity.{" "}
           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>

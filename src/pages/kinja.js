@@ -33,7 +33,7 @@ export default function Kinja() {
             <a href="https://kotaku.com/">Kotaku</a>,{" "}
             <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
             sites. Together Kinja brands reach around{" "}
-            <em>100M unique readers a month.</em>
+            <em>100 million unique readers a month.</em>
           </p>
           <p>
             I've been in the Kinja team since 2018. In my first year I was

@@ -3,7 +3,7 @@ import styled from "styled-components"
 import media from "../utils/media"
 import Img from "gatsby-image"
 import { Link, useStaticQuery, graphql } from "gatsby"
-import { SectionWithMarginBottom } from "./Section"
+import Section from "./Section"
 import Kinja from "../assets/project-icons/kinja.svg"
 import CCBP from "../assets/project-icons/ccbp.svg"
 import Onion from "../assets/project-icons/onion.svg"
@@ -11,6 +11,15 @@ import IndexMobile from "../assets/project-icons/indexMobile.svg"
 import KinjaMobile from "../assets/project-icons/kinjaMobile.svg"
 import CCBPMobile from "../assets/project-icons/ccbpMobile.svg"
 import OnionMobile from "../assets/project-icons/onionMobile.svg"
+
+const ProjectsSection = styled(Section)`
+  ${media.xSmallOnly`
+    margin-bottom: var(--7xl);
+  `}
+  ${media.smallUp`
+    margin-bottom: var(--10xl);
+  `}
+`
 
 const IndexImg = styled(Img)``
 
@@ -30,7 +39,7 @@ const List = styled.div`
 const Heading = styled.h2`
   grid-column: 1 / -1;
   ${media.xSmallOnly`
-    margin-bottom: var(--xl) !important;
+    margin-bottom: var(--l) !important;
   `}
 `
 
@@ -59,7 +68,7 @@ const Card = styled(Link)`
     }
 
     svg {
-      width: var(--4xl) !important;
+      width: var(--3xl) !important;
       margin-right: var(--3xs);
     }
 	`}
@@ -129,8 +138,8 @@ export default function Projects() {
     projectIcon => projectIcon.node.name === "index"
   )
   return (
-    <SectionWithMarginBottom>
-      <Heading>Projects</Heading>
+    <ProjectsSection>
+      <Heading>Projects I'm Proud Of</Heading>
       <List>
         <Card to="/onion">
           <Onion />
@@ -153,7 +162,7 @@ export default function Projects() {
           <h3>Creative Code Budapest</h3>
         </Card>
       </List>
-    </SectionWithMarginBottom>
+    </ProjectsSection>
   )
 }
 

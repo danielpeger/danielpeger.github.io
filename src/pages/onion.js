@@ -33,35 +33,36 @@ export default function Onion() {
             <a href="https://jezebel.com/">Jezebel</a>,{" "}
             <a href="https://kotaku.com/">Kotaku</a>,{" "}
             <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
-            sites. Together these brands reach around{" "}
-            <em>100M unique readers a month.</em> Kinja started out in 2004 as a
-            blogging engine with reverse-chronological feeds. Today most
-            publications on the platform have evolved from blogs to high-volume
-            news publishers.
+            outlets. Together these brands reach around{" "}
+            <em>100 million unique readers a month.</em> Kinja started out in
+            2004 as a blogging engine with reverse-chronological feeds. Today
+            most publications on the platform have evolved from blogs to
+            high-volume news publishers.
           </p>
           <p>
-            As the sites grew their teams found the feed format more and more
-            limiting, saying that their most important stories sank too quickly.
-            To solve this we ended up shipping{" "}
+            As the sites grew they found the feed format limiting, saying their
+            most important stories sank too quickly. Our challenge was to find a
+            solution that allows them to highlight their best stories while
+            keeping their workflows efficient. We ended up shipping{" "}
             <Mark background={"/highlight/onion.svg"}>
-              a modular, fully editable frontpage template
+              a modular frontpage that supports a blend of manual and
+              algorithmic curation,
             </Mark>{" "}
-            - that allows a blend of manual and algorithmic curation - alongside
-            with a powerful editor interface. We launched the new page on The
-            Onion in January 2020, and we're continuing to add it to other Kinja
-            sites in the coming months.
+            alongside with a powerful editor interface. We launched the new page
+            on The Onion in January 2020, and we're continuing to add it to
+            other Kinja sites in the coming months.
           </p>
           <p>
-            We wanted to make a platform-wide, systematic solution. We started
-            our process by interviewing all 10 editorial teams to prioritize
+            We wanted to make a platform-wide, reusable system. We started our
+            process by interviewing all 10 editorial teams to prioritize
             solutions to common problems. Then we started working more closely
-            with the Onion: we did 2 loops of wireframing-feedback, and 1 final
-            round with visual designs. Our process was lean, it allowed us to go
-            from idea to first functional prototype in a single month, and to
+            with the Onion: we did 2 rounds of wireframes, and 1 final round
+            with polished visual designs. Our process was lean, it allowed us to
+            go from idea to first functional prototype in a single month, and to
             public release in 2 months.
           </p>
           <p>
-            <strong>Pages/session</strong> and{" "}
+            <strong>Pageviews/session</strong> and{" "}
             <strong>time spent on page</strong> increased somewhat after
             release. Also, despite the new page packing more functionality than
             the previous one, <strong>page performance </strong>

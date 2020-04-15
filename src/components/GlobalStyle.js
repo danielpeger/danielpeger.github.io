@@ -23,7 +23,7 @@ export const Root = styled.main`
 	font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
 
 	/* Sizes */
-	${media.xSmallOnly`--m: 17px;`}
+	${media.xSmallOnly`--m: 16px;`}
 	${media.smallOnly`--m: 18px;`}
 	${media.mediumOnly`--m: 19px;`}
 	${media.largeOnly`--m: 20px;`}

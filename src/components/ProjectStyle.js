@@ -4,7 +4,7 @@ import Section from "./Section"
 
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`
-    margin-bottom: var(--10xl);
+    margin-bottom: calc(2 * var(--6xl));
   `}
 `
 
@@ -16,13 +16,13 @@ export const ProjectMain = styled.main`
 
 export const ProjectAside = styled.aside`
   ${media.xSmallOnly`
-    padding: var(--4xl) var(--m) var(--7xl) var(--m);
+    padding: var(--4xl) var(--m) calc(2 * var(--6xl)) var(--m);
     margin-right: calc(-1 * var(--m));
     margin-left: calc(-1 * var(--m));
   `}
 
   ${media.smallOnly`
-    padding: var(--5xl) var(--4xl) var(--7xl) var(--4xl);;
+    padding: var(--5xl) var(--4xl) calc(2 * var(--6xl)) var(--4xl);;
     margin-right: calc(-1 * var(--4xl));
     margin-left: calc(-1 * var(--4xl));
   `}
