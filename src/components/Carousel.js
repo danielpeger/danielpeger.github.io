@@ -158,8 +158,7 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
       }
     }
     if (carousel.current !== null && carousel.current.scrollLeft !== null) {
-      carousel.current.addEventListener(
-        "scroll",
+      function handleScroll() {
         debounce(() => {
           setCurrentSlide(
             Math.round(
@@ -168,9 +167,8 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
             )
           )
         }, 100)
-      )
-      window.addEventListener(
-        "resize",
+      }
+      function handleWindowResize() {
         debounce(() => {
           carousel.current.scrollTo({
             left: Math.round(
@@ -178,7 +176,15 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
             ),
           })
         }, 100)
-      )
+      }
+
+      carousel.current.addEventListener("scroll", handleScroll)
+      window.addEventListener("resize", handleWindowResize)
+
+      return function cleanup() {
+        carousel.current.removeEventListener("scroll", handleScroll)
+        window.removeEventListener("resize", handleWindowResize)
+      }
     }
   }, [setCurrentSlide])
 
@@ -190,7 +196,6 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
       behavior: "smooth",
     })
     currentSlide !== slidesLength - 1 && setCurrentSlide(currentSlide + 1)
-    console.log(currentSlide)
   }
 
   function scrollToPreviousSlide() {
@@ -201,7 +206,6 @@ export default function Carousel({ assetFolder, loopVideos, color }) {
       behavior: "smooth",
     })
     currentSlide !== 0 && setCurrentSlide(currentSlide - 1)
-    console.log(currentSlide)
   }
 
   return (
