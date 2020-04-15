@@ -38,6 +38,9 @@ const List = styled.div`
 
 const Heading = styled.h2`
   grid-column: 1 / -1;
+  ${media.smallUp`
+    margin-bottom: var(--s) !important;
+  `}
   ${media.xSmallOnly`
     margin-bottom: var(--l) !important;
   `}
