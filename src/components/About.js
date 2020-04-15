@@ -16,7 +16,7 @@ const AboutSection = styled(Section)`
     margin-bottom: calc(2 * var(--6xl));
   `}
   ${media.smallUp`
-    margin-bottom: calc(2 * var(--6xl));
+    margin-bottom: calc(2 * var(--8xl));
   `}
 `
 

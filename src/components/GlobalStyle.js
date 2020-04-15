@@ -47,7 +47,7 @@ export const Root = styled.main`
 	--7xl: calc(var(--m) * ${Math.pow(scale, 8)});
 	--8xl: calc(var(--m) * ${Math.pow(scale, 9)});
 	--9xl: calc(var(--m) * ${Math.pow(scale, 10)});
-	--10xl: calc(var(--m) * ${Math.pow(scale, 11)});
+	--10xl: calc(var(--m) * ${Math.pow(scale, 12)});
 `
 
 const GlobalStyle = createGlobalStyle`
