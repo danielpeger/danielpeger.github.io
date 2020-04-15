@@ -60,10 +60,10 @@ export default function Onion() {
             We wanted to make a platform-wide, reusable system. We started our
             process by interviewing all 10 editorial teams to prioritize
             solutions to common problems. Then we started working more closely
-            with the Onion: we did 2 rounds of wireframes, and 1 final round
-            with polished visual designs. Our process was lean, it allowed us to
-            go from idea to first functional prototype in a single month, and to
-            public release in 2 months.
+            with the Onion: we created 2 iterations of wireframes, and 1 final
+            visual design. Our process was lean, we went from idea to first
+            functional prototype in a single month, and to public release in 2
+            months.
           </p>
           <p>
             <strong>Pageviews/session</strong> and{" "}
