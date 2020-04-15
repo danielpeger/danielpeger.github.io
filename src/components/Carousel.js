@@ -164,12 +164,16 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
       }, 100)
     }
 
-    currentCarousel.addEventListener("scroll", handleScroll)
-    window.addEventListener("resize", handleWindowResize)
+    if (currentCarousel) {
+      currentCarousel.addEventListener("scroll", handleScroll)
+      window.addEventListener("resize", handleWindowResize)
+    }
 
     return function cleanup() {
-      currentCarousel.removeEventListener("scroll", handleScroll)
-      window.removeEventListener("resize", handleWindowResize)
+      if (currentCarousel) {
+        currentCarousel.removeEventListener("scroll", handleScroll)
+        window.removeEventListener("resize", handleWindowResize)
+      }
     }
   }, [currentSlide, setCurrentSlide, slidesLength])
 
