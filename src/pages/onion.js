@@ -71,8 +71,8 @@ export default function Onion() {
             release. Also, despite the new page packing more functionality than
             the previous one, <strong>page performance </strong>
             metrics improved 30-50%, sparing readers hundreds of hours of load
-            time every day. Qualitative feedback was overwhelmingly positive
-            from editorial and readership. We received comments like:{" "}
+            time every day. Qualitative feedback was mostly positive from
+            editorial and readership. We received comments like:{" "}
             <em>
               "The aesthetic more closely mirrors what we're parodying", "It
               gives us much more control", "It feels more browsable", "I get
