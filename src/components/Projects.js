@@ -142,7 +142,7 @@ export default function Projects() {
   )
   return (
     <ProjectsSection>
-      <Heading>Projects I'm Most Proud Of</Heading>
+      <Heading>Projects</Heading>
       <List>
         <Card to="/onion">
           <Onion />
