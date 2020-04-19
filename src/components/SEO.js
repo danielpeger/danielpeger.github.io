@@ -42,6 +42,7 @@ const SEO = ({ title, description, image, pathname }) => (
               <meta name="twitter:description" content={seo.description} />
             )}
             {seo.image && <meta name="twitter:image" content={seo.image} />}
+            <body ontouchstart="" />
           </Helmet>
         </>
       )

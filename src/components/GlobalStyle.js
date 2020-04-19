@@ -74,6 +74,7 @@ const GlobalStyle = createGlobalStyle`
 		font-family: Konsole, Helvetica, sans-serif;
 		background-color: #FFF;
 		color: #000;
+		-webkit-tap-highlight-color: transparent;
 	}
 
 	strong, h1, h2 {
