@@ -50,7 +50,6 @@ const CarouselElement = styled.div`
   display: flex;
   tap-highlight-color: transparent;
   user-select: none;
-  cursor: ew-resize;
 
   &::-webkit-scrollbar {
     display: none;

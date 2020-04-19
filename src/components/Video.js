@@ -40,9 +40,11 @@ const VideoElement = styled.video`
 
 const ReplayIconWithMargin = styled(ReplayIcon)`
   margin-right: var(--4xs);
-  margin-bottom: -2px;
+  ${media.largeDown`
+    margin-bottom: -2px;
+  `}
   ${media.xSmallOnly`
-      height: var(--s);
+    height: var(--s);
   `}
 `
 
