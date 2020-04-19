@@ -5,7 +5,7 @@ import media from "../utils/media"
 import Img from "gatsby-image"
 import Video from "../components/video"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
-import smoothscroll from "smoothscroll-polyfill"
+import { smoothScroll } from "../utils/smoothScroll"
 
 const CarouselSection = styled.section`
   position: relative;
@@ -135,14 +135,26 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   )
   const slidesLength = video ? images.length + 1 : images.length
   const [currentSlide, setCurrentSlide] = useState(0)
+  const [supportsSmoothScroll, setSupportsSmoothScroll] = useState(false)
   const carousel = useRef(null)
   const previousButtonRef = useRef(null)
   const nextButtonRef = useRef(null)
-  smoothscroll.polyfill()
 
   useEffect(() => {
     let currentCarousel = carousel.current
     let timeout
+
+    // test smooth scroll support
+    try {
+      let div = document.createElement("div")
+      div.scrollTo({
+        top: 0,
+        get behavior() {
+          setSupportsSmoothScroll(true)
+          return "smooth"
+        },
+      })
+    } catch (err) {}
 
     function handleScroll() {
       clearTimeout(timeout)
@@ -179,16 +191,20 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
         window.removeEventListener("resize", handleWindowResize)
       }
     }
-  }, [currentSlide, setCurrentSlide, slidesLength])
+  }, [currentSlide, setCurrentSlide, slidesLength, setSupportsSmoothScroll])
 
   function scrollToNextSlide(event) {
     const targetLeft = Math.round(
       (currentSlide + 1) * (carousel.current.scrollWidth / slidesLength)
     )
-    carousel.current.scrollTo({
-      left: targetLeft,
-      behavior: "smooth",
-    })
+    if (supportsSmoothScroll) {
+      carousel.current.scrollTo({
+        left: targetLeft,
+        behavior: "smooth",
+      })
+    } else {
+      smoothScroll(carousel.current, "scrollLeft", targetLeft)
+    }
     currentSlide !== slidesLength - 1 && setCurrentSlide(currentSlide + 1)
     if (event.type === "click") {
       nextButtonRef.current.blur()
@@ -199,10 +215,14 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
     const targetLeft = Math.round(
       (currentSlide - 1) * (carousel.current.scrollWidth / slidesLength)
     )
-    carousel.current.scrollTo({
-      left: targetLeft,
-      behavior: "smooth",
-    })
+    if (supportsSmoothScroll) {
+      carousel.current.scrollTo({
+        left: targetLeft,
+        behavior: "smooth",
+      })
+    } else {
+      smoothScroll(carousel.current, "scrollLeft", targetLeft)
+    }
     currentSlide !== 0 && setCurrentSlide(currentSlide - 1)
     if (event.type === "click") {
       previousButtonRef.current.blur()
