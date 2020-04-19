@@ -13,7 +13,7 @@ export default function FourOFour() {
       <GlobalStyle />
       <Header noMarginBottom />
       <Intro>
-        <strong>There's nothing at this URL</strong>
+        <strong>Oops, there's nothing at this URL</strong>
         <br />
         Check the address bar, it might be a typo. If not, the page you're
         looking for has been removed or relocated.
