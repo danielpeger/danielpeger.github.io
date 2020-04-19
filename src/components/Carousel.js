@@ -88,6 +88,7 @@ const ControlButton = styled.a`
   position: absolute;
   top: 50%;
   cursor: pointer;
+  user-select: none;
 
   &:hover svg{
     fill: var(--darkgray);
@@ -135,6 +136,8 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   const slidesLength = video ? images.length + 1 : images.length
   const [currentSlide, setCurrentSlide] = useState(0)
   const carousel = useRef(null)
+  const previousButtonRef = useRef(null)
+  const nextButtonRef = useRef(null)
 
   useEffect(() => {
     let currentCarousel = carousel.current
@@ -177,7 +180,7 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
     }
   }, [currentSlide, setCurrentSlide, slidesLength])
 
-  function scrollToNextSlide() {
+  function scrollToNextSlide(event) {
     carousel.current.scrollTo({
       left: Math.round(
         (currentSlide + 1) * (carousel.current.scrollWidth / slidesLength)
@@ -185,9 +188,12 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
       behavior: "smooth",
     })
     currentSlide !== slidesLength - 1 && setCurrentSlide(currentSlide + 1)
+    if (event.type === "click") {
+      nextButtonRef.current.blur()
+    }
   }
 
-  function scrollToPreviousSlide() {
+  function scrollToPreviousSlide(event) {
     carousel.current.scrollTo({
       left: Math.round(
         (currentSlide - 1) * (carousel.current.scrollWidth / slidesLength)
@@ -195,6 +201,15 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
       behavior: "smooth",
     })
     currentSlide !== 0 && setCurrentSlide(currentSlide - 1)
+    if (event.type === "click") {
+      previousButtonRef.current.blur()
+    }
+  }
+
+  function handleKeyUp(callback, event) {
+    if (event.keyCode === 13) {
+      callback(event)
+    }
   }
 
   return (
@@ -227,16 +242,20 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
         </CarouselElement>
       )}
       <PreviousButton
+        ref={previousButtonRef}
         tabIndex="0"
         onClick={scrollToPreviousSlide}
         hide={currentSlide === 0}
+        onKeyUp={e => handleKeyUp(scrollToPreviousSlide, e)}
       >
         <ArrowLeft />
       </PreviousButton>
       <NextButton
+        ref={nextButtonRef}
         tabIndex="0"
         onClick={scrollToNextSlide}
         hide={currentSlide === slidesLength - 1}
+        onKeyUp={e => handleKeyUp(scrollToNextSlide, e)}
       >
         <ArrowLeft />
       </NextButton>
