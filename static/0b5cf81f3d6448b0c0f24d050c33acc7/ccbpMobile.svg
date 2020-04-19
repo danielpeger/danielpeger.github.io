@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 6" viewBox="0 0 45 45">
 	<defs>
-		<linearGradient id="ccbpmobile-b" x1="12%" x2="93%" y1="2.2%" y2="98.9%">
-			<stop offset="0%" stop-color="#437AF0"/>
-			<stop offset="100%" stop-color="#004D89"/>
+		<linearGradient id="ccbpmobile-b" x1="0%" x2="100%" y1="-3.3%" y2="104.5%">
+			<stop offset="0%" stop-color="#7EA7FF"/>
+			<stop offset="100%" stop-color="#004F8D"/>
 		</linearGradient>
 		<path id="ccbpmobile-a" d="M1.82.02L21.06.3l22.1-.28c.7-.01 1.27.54 1.29 1.24L45 28.72l-.53 15.01c-.03.7-.61 1.25-1.31 1.23l-7.97-.26-33.33.3a1.27 1.27 0 0 1-1.28-1.3l.03-11.2L0 16.88.53 1.24C.56.55 1.13 0 1.83.02z"/>
 	</defs>
