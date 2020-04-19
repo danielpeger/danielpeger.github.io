@@ -49,27 +49,27 @@ export default function Indexhu() {
         <ProjectMain>
           <Carousel assetFolder="indexhu" color="#FC6900"></Carousel>
           <p>
-            <a href="https://index.hu/">Index.hu</a> is the largest Hungarian
-            online news publisher and one of the few mainstream sources still
-            remaining independent from the government.
+            <a href="https://index.hu/">Index.hu</a> is the highest-traffic
+            online news outlet in Hungary. I spent 2 years at Index, working on
+            user research, design, illustrations and motion graphics.
           </p>
           <p>
             I was part of a 3-person team restructuring and visually refreshing
-            Index for iOS in 2017. I was mainly responsible for research,
-            information architecture and project management. The challenge was
-            to make discovering and navigating a complex structure -
-            publications, their sub-sections, content types (articles, videos,
+            the Index iOS application in 2017. I was mainly responsible for
+            research, information architecture and project management. The
+            challenge was to make discovering and navigating a complex structure
+            - publications, their sub-sections, content types (articles, videos,
             podcasts) and app functions (notifications, bookmarks, top charts) -
             simple and intuitive.
           </p>
           <p>
             We started by doing user interviews to map out personas, scenarios
             and journeys. Then based on our learnings we moved key screens out
-            from a hamburger menu to a tab bar, moved sections to their own
-            menu, and added icons to make them easily findable. We also
-            converted some list to horizontal scroll views to separtate and
-            compactize them; and visually refreshed article elements to align
-            them with the brand.
+            from a hamburger menu to a tab bar, relocated sections to their own
+            menu and added icons to make them easily findable. We also converted
+            some list to horizontal scroll views to separtate and compactize
+            them, and redrawn a few components to better align them with the
+            brand.
           </p>
           <p>
             We received a lot of positive reviews as a result, and increased our

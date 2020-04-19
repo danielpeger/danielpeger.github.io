@@ -41,15 +41,15 @@ export default function Kinja() {
           </p>
           <p>
             I've been in the Kinja team since 2018. In my first year I was
-            solely responsible for improving our design system. It was an
-            atomic, bottom-up redesign project of both our UI and workflows.
-            Here are the three goals I set and the way I worked towards them:
+            responsible for improving our design system. It was an atomic,
+            bottom-up redesign project of both our UI and workflows. Here are
+            the 3 goals I set to myself and the ways I worked towards them:
           </p>
           <ol>
             <li>
               <span>
                 <strong css="display:block;">
-                  Bring designers and frontenders closer together
+                  Bring designers and developers together
                 </strong>{" "}
                 Contrary to{" "}
                 <a href="https://bradfrost.com/blog/post/the-workshop-and-the-storefront/">
@@ -58,31 +58,28 @@ export default function Kinja() {
                 , we made our workshop and storefront the same place. We took
                 Storybook, a tool already used and loved by developers, and
                 added styleguide documentation. We retired our static styleguide
-                and replaced it with Storybook, which therefore became a
-                living-breathing cross-disciplinary resource.
+                and replaced it with Storybook, which thereby became a
+                living-breathing resource used by both teams every day.
               </span>
             </li>
             <li>
               <span>
-                <strong css="display:block;">
-                  Refine UI components, starting from the foundation
-                </strong>
-                I worked on accessibility, colors, typography, iconography,
-                spacing, layout and more; trying to design simple, systematic
-                solutions that work for all our brands.
+                <strong css="display:block;">Refine foundations</strong>I
+                tackled accessibility, colors, typography, iconography, spacing,
+                layout and more; trying to design simple, systematic solutions
+                that work well for all our brands.
               </span>
             </li>
             <li>
               <span>
                 <strong css="display:block;">Tools, not rules</strong> A good
-                design system is easier to follow than to ignore, because it
-                gets rid of a lot of guesswork. Instead of excessive
-                documentation and policing, I worked on utilities to simplify
-                designer and developer adoption. For designers I built a Sketch
-                Library, a Sketch Template and a Data Plugin. For developers we
+                design system should be easier to follow than to ignore, because
+                it elliminates guesswork. As a maintainer, one of my primary
+                goals was to simplify adoption. For designers I built a Sketch
+                library, a Sketch template and a data plugin. For developers we
                 created linters that check color-contrast and spacing
-                guidelines, and a utility that makes placing stuff on the layout
-                grid a breeze.
+                guidelines, and a utility that makes it a breeze to align stuff
+                to the layout grid.
               </span>
             </li>
           </ol>

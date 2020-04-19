@@ -37,8 +37,8 @@ export default function Onion() {
             <a href="https://soundcloud.com/user-106163440/tracks">
               interview podcast
             </a>
-            . Our team is a bunch of nice folks from Budapest, and the head of
-            the operation is the amazing{" "}
+            . Our team is a bunch of nice folks from Budapest, the head of the
+            operation is the amazing{" "}
             <a href="https://www.rita.cloud/">Rita Eperjesi</a>.
           </p>
           <p>

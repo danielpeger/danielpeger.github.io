@@ -37,7 +37,7 @@ export default function Onion() {
             <a href="https://jezebel.com/">Jezebel</a>,{" "}
             <a href="https://kotaku.com/">Kotaku</a>,{" "}
             <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
-            outlets. Together these brands reach around{" "}
+            sites. Together these brands reach around{" "}
             <em>100 million unique readers a month.</em> Kinja started out in
             2004 as a blogging engine with reverse-chronological feeds. Today
             most publications on the platform have evolved from blogs to
