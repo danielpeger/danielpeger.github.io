@@ -4,10 +4,10 @@ import media from "../utils/media"
 import Section from "../components/Section"
 import Mark from "../components/Mark"
 
-const IntroContainer = styled(Section)`
+export const IntroContainer = styled(Section)`
   box-sizing: border-box;
   min-height: calc(var(--4xl) * 5);
-  place-items: center;
+place-items: center start;
 
   ${media.xSmallOnly`
     height: 66vh;
@@ -43,20 +43,22 @@ export default function Intro({ children }) {
   return (
     <IntroContainer>
       <main>
-        {children ? (
-          children
-        ) : (
-          <Text>
-            <strong>Hello friend!</strong> I'm Dani, a{" "}
-            <Mark background={"/highlight/intro.svg"}>
-              product designer and developer
-            </Mark>{" "}
-            from Budapest, currently working on{" "}
-            <a href="https://kinja.com/">kinja</a>, previously{" "}
-            <a href="https://index.hu/">index.hu</a> and{" "}
-            <a href="https://battlejungle.com/">battlejungle</a>.
-          </Text>
-        )}
+        <Text>
+          {children ? (
+            children
+          ) : (
+            <>
+              <strong>Hello friend!</strong> I'm Dani, a{" "}
+              <Mark background={"/highlight/intro.svg"}>
+                product designer and developer
+              </Mark>{" "}
+              from Budapest, currently working on{" "}
+              <a href="https://kinja.com/">kinja</a>, previously{" "}
+              <a href="https://index.hu/">index.hu</a> and{" "}
+              <a href="https://battlejungle.com/">battlejungle</a>.
+            </>
+          )}
+        </Text>
       </main>
     </IntroContainer>
   )
