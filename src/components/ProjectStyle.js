@@ -75,7 +75,9 @@ export const ProjectAside = styled.aside`
 
 export const ProjectTitle = styled.h1`
   grid-column: 1 / -1;
-  margin-bottom: var(--m) !important;
+  ${media.mediumUp`
+    margin-bottom: var(--s) !important;
+  `}
 
   a {
     text-decoration: none;

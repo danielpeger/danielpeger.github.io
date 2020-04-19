@@ -5,6 +5,7 @@ import media from "../utils/media"
 import Img from "gatsby-image"
 import Video from "../components/video"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
+import smoothscroll from "smoothscroll-polyfill"
 
 const CarouselSection = styled.section`
   position: relative;
@@ -138,6 +139,7 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   const carousel = useRef(null)
   const previousButtonRef = useRef(null)
   const nextButtonRef = useRef(null)
+  smoothscroll.polyfill()
 
   useEffect(() => {
     let currentCarousel = carousel.current
@@ -181,10 +183,11 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   }, [currentSlide, setCurrentSlide, slidesLength])
 
   function scrollToNextSlide(event) {
+    const targetLeft = Math.round(
+      (currentSlide + 1) * (carousel.current.scrollWidth / slidesLength)
+    )
     carousel.current.scrollTo({
-      left: Math.round(
-        (currentSlide + 1) * (carousel.current.scrollWidth / slidesLength)
-      ),
+      left: targetLeft,
       behavior: "smooth",
     })
     currentSlide !== slidesLength - 1 && setCurrentSlide(currentSlide + 1)
@@ -194,10 +197,11 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   }
 
   function scrollToPreviousSlide(event) {
+    const targetLeft = Math.round(
+      (currentSlide - 1) * (carousel.current.scrollWidth / slidesLength)
+    )
     carousel.current.scrollTo({
-      left: Math.round(
-        (currentSlide - 1) * (carousel.current.scrollWidth / slidesLength)
-      ),
+      left: targetLeft,
       behavior: "smooth",
     })
     currentSlide !== 0 && setCurrentSlide(currentSlide - 1)
