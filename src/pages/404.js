@@ -20,7 +20,7 @@ export default function FourOFour() {
         <br />
         <br />
         <Link to="/">
-          <ArrowLeft css="margin-right: var(--4xs);" />
+          <ArrowLeft css="margin-right: var(--3xs);" />
           Go back home
         </Link>
       </Intro>

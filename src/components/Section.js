@@ -19,9 +19,9 @@ const Section = styled.section`
 
   ${media.mediumOnly`
     grid-template-columns: repeat(10, 1fr);
-    margin-right: var(--6xl);
-    margin-left: var(--6xl);
-    grid-column-gap: var(--8xl);
+    margin-right: var(--5xl);
+    margin-left: var(--5xl);
+    grid-column-gap: var(--6xl);
   `}
   ${media.largeUp`
     grid-template-columns: repeat(12, 1fr);
@@ -30,7 +30,7 @@ const Section = styled.section`
     grid-column-gap: var(--m);
   `}
   ${media.largeOnly`
-    max-width: calc(${breakpoints.largeMin}px - (2 * var(--6xl)));
+    max-width: calc(${breakpoints.largeMin}px - (2 * var(--5xl)));
   `}
   ${media.xLargeOnly`
     max-width: calc(${breakpoints.largeMin + 100}px - (2 * var(--l)));
@@ -40,13 +40,13 @@ const Section = styled.section`
     ${media.xSmallOnly`
 		  grid-column: 1 / -1;
       &:not(:last-child) {
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--7xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
       }
     `}
     ${media.smallOnly`
       grid-column: 1 / 9;
       &:not(:last-child) {
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--9xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--7xl)")};
       }
     `}
     ${media.mediumOnly`
@@ -70,10 +70,10 @@ const Section = styled.section`
 
     > section:not(:last-child) {
       ${media.mediumUp`
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--7xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
       `}
       ${media.smallDown`
-        margin-bottom: ${props => (props.project ? "var(--l)" : "var(--7xl)")};
+        margin-bottom: ${props => (props.project ? "var(--l)" : "var(--5xl)")};
       `}
     }
 

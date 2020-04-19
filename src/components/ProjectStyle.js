@@ -4,25 +4,25 @@ import Section from "./Section"
 
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`
-    margin-bottom: calc(2 * var(--6xl));
+    margin-bottom: calc(2 * var(--5xl));
   `}
 `
 
 export const ProjectMain = styled.main`
   ${media.smallDown`
-    margin-bottom: var(--xl);
+    margin-bottom: var(--4xl) !important;
   `}
 `
 
 export const ProjectAside = styled.aside`
   ${media.xSmallOnly`
-    padding: var(--4xl) var(--m) calc(2 * var(--6xl)) var(--m);
+    padding: var(--4xl) var(--m) calc(2 * var(--5xl)) var(--m);
     margin-right: calc(-1 * var(--m));
     margin-left: calc(-1 * var(--m));
   `}
 
   ${media.smallOnly`
-    padding: var(--5xl) var(--4xl) calc(2 * var(--6xl)) var(--4xl);;
+    padding: var(--4xl) var(--4xl) calc(2 * var(--5xl)) var(--4xl);;
     margin-right: calc(-1 * var(--4xl));
     margin-left: calc(-1 * var(--4xl));
   `}
@@ -53,19 +53,19 @@ export const ProjectAside = styled.aside`
       margin-bottom: 0;
     `}
     ${media.mediumUp`
-      margin-bottom: var(--6xs);
+      margin-bottom: var(--4xs);
     `}
   }
 
   li {
     display: flex;
     &:not(:last-child) {
-      margin-bottom: var(--8xs);
+      margin-bottom: var(--4xs);
     }
 
     &::before {
       content: '\u00b7';
-      margin-right: var(--8xs);
+      margin-right: var(--4xs);
       ${media.smallDown`
         display: none;
       `}

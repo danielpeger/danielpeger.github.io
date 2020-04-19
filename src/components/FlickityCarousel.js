@@ -57,7 +57,7 @@ const FlickityElement = styled(Flickity)`
       display: none;
     `}
     ${media.mediumOnly`
-      padding: var(--4xs);
+      padding: var(--3xs);
     `}
     ${media.largeUp`
       padding: var(--xxs);
@@ -107,7 +107,7 @@ const FlickityElement = styled(Flickity)`
 const ImageContainer = styled.div`
   mask-image: url(${props => `/imageMask${props.bgIndex}.png`});
   mask-size: 100% 100%;
-  margin-right: var(--8xs);
+  margin-right: var(--4xs);
 
   ${media.xSmallOnly`
     width: calc(100% - (2 * var(--m)));

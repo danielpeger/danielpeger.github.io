@@ -14,10 +14,10 @@ import OnionMobile from "../assets/project-icons/onionMobile.svg"
 
 const ProjectsSection = styled(Section)`
   ${media.xSmallOnly`
-    margin-bottom: var(--7xl);
+    margin-bottom: var(--5xl);
   `}
   ${media.smallUp`
-    margin-bottom: var(--10xl);
+    margin-bottom: var(--7xl);
   `}
 `
 
@@ -72,7 +72,7 @@ const Card = styled(Link)`
 
     svg {
       width: var(--3xl) !important;
-      margin-right: var(--3xs);
+      margin-right: var(--xxs);
     }
 	`}
 
@@ -82,7 +82,7 @@ const Card = styled(Link)`
 
     ${media.smallUp`
       font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
-      margin-top: var(--4xs);
+      margin-top: var(--3xs);
       margin-bottom: 0;
       letter-spacing: 0.2px;
     `}

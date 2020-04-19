@@ -13,10 +13,10 @@ import Linkedin from "../../static/icon/linkedin.svg"
 const AboutSection = styled(Section)`
   grid-auto-flow: dense;
   ${media.xSmallOnly`
-    margin-bottom: calc(2 * var(--6xl));
+    margin-bottom: calc(2 * var(--5xl));
   `}
   ${media.smallUp`
-    margin-bottom: calc(2 * var(--8xl));
+    margin-bottom: calc(2 * var(--6xl));
   `}
 `
 
@@ -43,11 +43,11 @@ const AboutAside = styled.aside`
   `}
 
   h3 {
-    margin-bottom: var(--3xs);
+    margin-bottom: var(--xxs);
   }
 
   li:not(:last-child) {
-    margin-bottom: var(--4xs);
+    margin-bottom: var(--3xs);
   }
 
   li:last-child {
@@ -84,13 +84,13 @@ const DesktopHeadshot = styled(Img)`
   ${media.mediumOnly`
     /* 3 grid columns */
     width: calc(
-      ((100vw - (2 * var(--6xl)) - (9 * var(--8xl))) / 10 * 3) + var(--8xl) + var(--8xl)
+      ((100vw - (2 * var(--5xl)) - (9 * var(--6xl))) / 10 * 3) + var(--6xl) + var(--6xl)
     );
   `}
   ${media.largeOnly`
     /* 3 grid columns */
     width: calc(
-      ((${breakpoints.largeMin}px - (2 * var(--6xl)) - (11 * var(--m))) / 4) + var(--m) + var(--m)
+      ((${breakpoints.largeMin}px - (2 * var(--5xl)) - (11 * var(--m))) / 4) + var(--m) + var(--m)
     );
   `}
   ${media.xLargeOnly`
@@ -104,7 +104,7 @@ const DesktopHeadshot = styled(Img)`
 
 const AnchorWithIcon = styled.a`
   svg {
-    margin-right: var(--5xs);
+    margin-right: var(--3xs);
     fill: currentColor;
     vertical-align: middle;
   }

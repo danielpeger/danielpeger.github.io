@@ -39,7 +39,7 @@ const VideoElement = styled.video`
 `
 
 const ReplayIconWithMargin = styled(ReplayIcon)`
-  margin-right: var(--8xs);
+  margin-right: var(--4xs);
   margin-bottom: -2px;
   ${media.xSmallOnly`
       height: var(--s);
@@ -61,7 +61,7 @@ const ReplayButton = styled(Button)`
   display: ${props => (props.show ? "block" : "none")};
   animation: ${fadeIn} 0.4s ease-out;
   ${media.xSmallOnly`
-    bottom: var(--4xs);
+    bottom: var(--3xs);
     right: var(--xxs);
   `}
   ${media.smallUp`

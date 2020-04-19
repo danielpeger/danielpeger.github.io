@@ -10,7 +10,7 @@ const ButtonElement = styled.a`
   font-size: var(--xs);
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  padding: var(--3xs) var(--xs) var(--5xs) var(--xs);
+  padding: calc(var(--3xs) * 1.15) var(--xs) var(--3xs) var(--xs);
   cursor: pointer;
   background: url("/highlight/button.svg");
   background-repeat: no-repeat;

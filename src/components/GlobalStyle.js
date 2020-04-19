@@ -28,13 +28,9 @@ export const Root = styled.main`
 	${media.mediumOnly`--m: 19px;`}
 	${media.largeOnly`--m: 20px;`}
 	${media.xLargeOnly`--m: 23px;`}
-	--8xs: calc(var(--m) / ${Math.pow(scale, 9)});
-	--7xs: calc(var(--m) / ${Math.pow(scale, 8)});
-	--6xs: calc(var(--m) / ${Math.pow(scale, 7)});
-	--5xs: calc(var(--m) / ${Math.pow(scale, 6)});
-	--4xs: calc(var(--m) / ${Math.pow(scale, 5)});
-	--3xs: calc(var(--m) / ${Math.pow(scale, 4)});
-	--xxs: calc(var(--m) / ${Math.pow(scale, 3)});
+	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
+	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
+	--xxs: calc(var(--m) / ${Math.pow(scale, 3)}); 
 	--xs: calc(var(--m) / ${Math.pow(scale, 2)});
 	--s: calc(var(--m) / ${scale});
 	--l: calc(var(--m) * ${scale});
@@ -42,12 +38,9 @@ export const Root = styled.main`
 	--xxl: calc(var(--m) * ${Math.pow(scale, 3)});
 	--3xl: calc(var(--m) * ${Math.pow(scale, 4)});
 	--4xl: calc(var(--m) * ${Math.pow(scale, 5)});
-	--5xl: calc(var(--m) * ${Math.pow(scale, 6)});
-	--6xl: calc(var(--m) * ${Math.pow(scale, 7)});
-	--7xl: calc(var(--m) * ${Math.pow(scale, 8)});
-	--8xl: calc(var(--m) * ${Math.pow(scale, 9)});
-	--9xl: calc(var(--m) * ${Math.pow(scale, 10)});
-	--10xl: calc(var(--m) * ${Math.pow(scale, 12)});
+	--5xl: calc(var(--m) * ${Math.pow(scale, 7)});
+	--6xl: calc(var(--m) * ${Math.pow(scale, 9)});
+	--7xl: calc(var(--m) * ${Math.pow(scale, 12)});
 `
 
 const GlobalStyle = createGlobalStyle`
@@ -153,7 +146,7 @@ const GlobalStyle = createGlobalStyle`
     &::before {
       content: counter(item) ".";
 			font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
-      margin-right: var(--4xs);
+      margin-right: var(--3xs);
 			line-height: var(--xl);
 			font-size: var(--m);
     }
