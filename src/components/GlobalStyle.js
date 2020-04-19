@@ -190,6 +190,16 @@ const GlobalStyle = createGlobalStyle`
 			}
     }
 	}
+
+	@media print {
+		body * {
+			all: initial;
+			font-family: sans-serif;
+		}
+		img, video, svg {
+			display: none !important;
+		}
+	}
 `
 
 export default GlobalStyle

@@ -25,9 +25,10 @@ const SEO = ({ title, description, image, pathname }) => (
 
       return (
         <>
-          <Helmet title={seo.title}>
+          <Helmet>
             <html lang="en" />
             <meta charSet="utf-8" />
+            <title>{seo.title}</title>
             <meta name="description" content={seo.description} />
             <meta name="image" content={seo.image} />
             {seo.url && <meta property="og:url" content={seo.url} />}
