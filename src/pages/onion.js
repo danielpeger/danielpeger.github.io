@@ -79,6 +79,11 @@ export default function Onion() {
               more headlines in fewer scrolls".
             </em>
           </p>
+          <p>
+            <a href="https://www.theonion.com/">
+              See the live Onion fontpage here
+            </a>
+          </p>
         </ProjectMain>
         <ProjectAside>
           <section>

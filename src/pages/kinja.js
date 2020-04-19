@@ -83,6 +83,11 @@ export default function Kinja() {
               </span>
             </li>
           </ol>
+          <p>
+            <a href="https://gawkermedia.github.io/kinja-components">
+              See the Kinja Storybook live here
+            </a>
+          </p>
         </ProjectMain>
         <ProjectAside>
           <section>

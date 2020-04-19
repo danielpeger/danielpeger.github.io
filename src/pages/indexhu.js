@@ -14,6 +14,7 @@ import {
 import LinkArrow from "../../static/icon/linkArrow.svg"
 import FourplusStarts from "../../static/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/threeplusStarts.svg"
+import Button from "../components/Button"
 
 const Rating = styled.strong`
   display: inline-block;
@@ -82,6 +83,11 @@ export default function Indexhu() {
               4.6 <FourplusStarts />
             </Rating>
             .
+          </p>
+          <p>
+            <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">
+              See Index for iOS in the App Store
+            </a>
           </p>
         </ProjectMain>
         <ProjectAside>

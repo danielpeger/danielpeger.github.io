@@ -82,6 +82,8 @@ const GlobalStyle = createGlobalStyle`
 	h2,
 	h3,
 	p,
+	ul,
+	ol,
 	li {
 		margin-top: 0;
 		&:not(:last-child) {
