@@ -49,7 +49,11 @@ export default function Onion() {
             <a href="https://www.instagram.com/INSgraphizm/">
               cool art in processing
             </a>
-            . Check out the site at{" "}
+            .
+          </p>
+          <p>
+            {" "}
+            Check out the site at{" "}
             <a href="https://www.creativecodebudapest.com/">
               creativecodebudapest.com
             </a>{" "}
