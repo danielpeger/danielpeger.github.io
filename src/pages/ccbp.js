@@ -37,14 +37,14 @@ export default function Onion() {
             <a href="https://soundcloud.com/user-106163440/tracks">
               interview podcast
             </a>
-            . It's all done by a bunch of nice folks from Budapest, but the head
-            of the operation is the amazing{" "}
+            . Our team is a bunch of nice folks from Budapest, and the head of
+            the operation is the amazing{" "}
             <a href="https://www.rita.cloud/">Rita Eperjesi</a>.
           </p>
           <p>
-            I usually help out with event logistics and take photos. I also
-            designed and built a gatsby site for the community: a simple backlog
-            of meetups, speakers and photos. Zoli Szalay is responsible for the
+            I usually help with event logistics and photography. I also designed
+            and built a gatsby site for the community: a simple backlog of
+            meetups, speakers and photos. Zoli Szalay is responsible for the
             hero sketch, he does{" "}
             <a href="https://www.instagram.com/INSgraphizm/">
               cool art in processing
