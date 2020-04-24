@@ -5,7 +5,8 @@ import media from "../utils/media"
 import Img from "gatsby-image"
 import Video from "../components/video"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
-import { smoothScroll } from "../utils/smoothScroll"
+import { useSupportsSmoothScroll, smoothScroll } from "../utils/smoothScroll"
+import { debounce } from "lodash"
 
 const CarouselSection = styled.section`
   position: relative;
@@ -135,63 +136,32 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
   )
   const slidesLength = video ? images.length + 1 : images.length
   const [currentSlide, setCurrentSlide] = useState(0)
-  const [supportsSmoothScroll, setSupportsSmoothScroll] = useState(false)
   const carousel = useRef(null)
   const previousButtonRef = useRef(null)
   const nextButtonRef = useRef(null)
+  const supportsSmoothScroll = useSupportsSmoothScroll()
 
   useEffect(() => {
     let currentCarousel = carousel.current
-    let timeout
 
-    // test smooth scroll support
-    try {
-      let div = document.createElement("div")
-      div.scrollTo({
-        top: 0,
-        get behavior() {
-          setSupportsSmoothScroll(true)
-          return "smooth"
-        },
+    const handleWindowResize = debounce(() => {
+      currentCarousel.scrollTo({
+        left: Math.round(
+          currentSlide * (currentCarousel.scrollWidth / slidesLength)
+        ),
       })
-    } catch (err) {}
-
-    function handleScroll() {
-      clearTimeout(timeout)
-      timeout = setTimeout(() => {
-        timeout = null
-        setCurrentSlide(
-          Math.round(
-            currentCarousel.scrollLeft /
-              (currentCarousel.scrollWidth / slidesLength)
-          )
-        )
-      }, 100)
-    }
-    function handleWindowResize() {
-      clearTimeout(timeout)
-      timeout = setTimeout(() => {
-        timeout = null
-        currentCarousel.scrollTo({
-          left: Math.round(
-            currentSlide * (currentCarousel.scrollWidth / slidesLength)
-          ),
-        })
-      }, 100)
-    }
+    }, 200)
 
     if (currentCarousel) {
-      currentCarousel.addEventListener("scroll", handleScroll)
       window.addEventListener("resize", handleWindowResize)
     }
 
     return function cleanup() {
       if (currentCarousel) {
-        currentCarousel.removeEventListener("scroll", handleScroll)
         window.removeEventListener("resize", handleWindowResize)
       }
     }
-  }, [currentSlide, setCurrentSlide, slidesLength, setSupportsSmoothScroll])
+  }, [currentSlide, slidesLength])
 
   function scrollToNextSlide(event) {
     const targetLeft = Math.round(
@@ -242,7 +212,17 @@ export default function Carousel({ assetFolder, loopVideo, color }) {
           <Img fluid={images[0].node.childImageSharp.fluid} loading="eager" />
         </ImageContainer>
       ) : (
-        <CarouselElement ref={carousel}>
+        <CarouselElement
+          ref={carousel}
+          onScroll={debounce(() => {
+            setCurrentSlide(
+              Math.round(
+                carousel.current.scrollLeft /
+                  (carousel.current.scrollWidth / slidesLength)
+              )
+            )
+          }, 200)}
+        >
           {video && (
             <ImageContainer bgIndex={5}>
               <Video

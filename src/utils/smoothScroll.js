@@ -1,3 +1,5 @@
+import { useState, useEffect } from "react"
+
 // via https://github.com/tootsuite/mastodon/blob/f59ed3a4fafab776b4eeb92f805dfe1fecc17ee3/app/javascript/mastodon/scroll.js
 const easingOutQuint = (x, t, b, c, d) =>
   c * ((t = t / d - 1) * t * t * t * t + 1) + b
@@ -42,4 +44,23 @@ export function smoothScroll(node, key, target) {
   step()
 
   return cancel
+}
+
+export function useSupportsSmoothScroll() {
+  const [supportsSmoothScroll, setSupportsSmoothScroll] = useState(false)
+
+  useEffect(() => {
+    try {
+      const div = document.createElement("div")
+      div.scrollTo({
+        top: 0,
+        get behavior() {
+          setSupportsSmoothScroll(true)
+          return "smooth"
+        },
+      })
+    } catch (err) {}
+  })
+
+  return supportsSmoothScroll
 }
