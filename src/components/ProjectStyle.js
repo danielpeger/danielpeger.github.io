@@ -75,6 +75,8 @@ export const ProjectAside = styled.aside`
 
 export const ProjectTitle = styled.h1`
   grid-column: 1 / -1;
+  font-variation-settings: "wght" calc(var(--bold) + 50), "wdth" var(--wide);
+
   ${media.mediumUp`
     margin-bottom: var(--s) !important;
   `}

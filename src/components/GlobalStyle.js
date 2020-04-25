@@ -14,10 +14,10 @@ export const Root = styled.main`
 	--highlight: #F7DF63;
 
 	/* Typography */
-	${media.smallDown`--bold: 770;`}
-	${media.mediumUp`--bold: 680;`}
-	${media.smallDown`--regular: 470;`}
-	${media.mediumUp`--regular: 450;`}
+	${media.smallDown`--bold: 680;`}
+	${media.mediumUp`--bold: 630;`}
+	${media.smallDown`--regular: 420;`}
+	${media.mediumUp`--regular: 400;`}
 	--wide: 60;
 	--narrow: 46;
 	font-variation-settings: "wght" var(--regular), "wdth" var(--wide);

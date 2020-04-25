@@ -84,7 +84,7 @@ const Card = styled(Link)`
       font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
       margin-top: var(--3xs);
       margin-bottom: 0;
-      letter-spacing: 0.2px;
+      letter-spacing: 0.3px;
     `}
     ${media.xSmallOnly`
       line-height: var(--xl);

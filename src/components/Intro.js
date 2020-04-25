@@ -28,6 +28,7 @@ place-items: center start;
 
 const Text = styled.div`
   width: 100%;
+  font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--wide);
 
   ${media.xSmallOnly`
     line-height: var(--3xl);
@@ -37,6 +38,10 @@ const Text = styled.div`
     font-size: var(--xxl);
     line-height: var(--4xl);
   `}
+
+  strong {
+    font-variation-settings: "wght" calc(var(--bold) + 50), "wdth" var(--wide);
+  }
 `
 
 export default function Intro({ children }) {
