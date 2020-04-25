@@ -28,6 +28,7 @@ export const Root = styled.main`
 	${media.mediumOnly`--m: 19px;`}
 	${media.largeOnly`--m: 20px;`}
 	${media.xLargeOnly`--m: 22px;`}
+	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
 	--xxs: calc(var(--m) / ${Math.pow(scale, 3)}); 

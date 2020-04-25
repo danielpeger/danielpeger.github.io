@@ -39,7 +39,7 @@ const ImageContainer = styled.div`
   flex-shrink: 0;
   mask-image: url(${props => `/imageMask${props.bgIndex}.png`});
   mask-size: 100% 100%;
-  margin-right: var(--4xs);
+  margin-right: var(--5xs);
 `
 
 const CarouselElement = styled.div`
