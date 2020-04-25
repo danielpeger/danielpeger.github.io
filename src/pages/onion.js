@@ -81,7 +81,7 @@ export default function Onion() {
           </p>
           <p>
             <a href="https://www.theonion.com/">
-              See the live Onion fontpage here
+              See the live Onion frontpage here
             </a>
           </p>
         </ProjectMain>
