@@ -16,7 +16,7 @@ export const Root = styled.main`
 	/* Typography */
 	${media.smallDown`--bold: 680;`}
 	${media.mediumUp`--bold: 630;`}
-	${media.smallDown`--regular: 420;`}
+	${media.smallDown`--regular: 450;`}
 	${media.mediumUp`--regular: 400;`}
 	--wide: 60;
 	--narrow: 46;
