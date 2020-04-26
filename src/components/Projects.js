@@ -82,7 +82,7 @@ const Card = styled(Link)`
 
     ${media.smallUp`
       font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
-      margin-top: var(--3xs);
+      margin-top: var(--4xs);
       margin-bottom: 0;
       letter-spacing: 0.3px;
     `}
