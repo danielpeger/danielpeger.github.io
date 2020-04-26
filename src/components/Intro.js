@@ -22,7 +22,7 @@ place-items: center start;
   `}
 
   ${media.largeUp`
-    height: 80vh;
+    height: 82vh;
   `}
 `
 
