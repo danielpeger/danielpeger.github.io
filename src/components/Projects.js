@@ -52,7 +52,7 @@ const Card = styled(Link)`
   ${media.mediumOnly`
     flex: 100%;
     &:not(:last-child) {
-      margin-right: var(--s);
+      margin-right: var(--xs);
     }
 	`}
 

@@ -84,20 +84,20 @@ const DesktopHeadshot = styled(Img)`
   ${media.mediumOnly`
     /* 3 grid columns */
     width: calc(
-      ((100vw - (2 * var(--5xl)) - (9 * var(--6xl))) / 10 * 3) + var(--6xl) + var(--6xl)
+      ((100vw - (2 * var(--6xl)) - (9 * var(--6xl))) / 10 * 3) + var(--6xl) + var(--6xl)
     );
   `}
   ${media.largeOnly`
     /* 3 grid columns */
     width: calc(
-      ((${breakpoints.largeMin}px - (2 * var(--5xl)) - (11 * var(--m))) / 4) + var(--m) + var(--m)
+      ((${breakpoints.largeMin -
+        100}px - (2 * var(--5xl)) - (11 * var(--xs))) / 4) + var(--xs) + var(--xs)
     );
   `}
   ${media.xLargeOnly`
     /* 3 grid columns */
     width: calc(
-      ((${breakpoints.largeMin +
-        100}px - (2 * var(--xxl)) - (11 * var(--m))) / 4) + var(--m) + var(--m)
+      ((${breakpoints.largeMin}px - (2 * var(--xxl)) - (11 * var(--xs))) / 4) + var(--xs) + var(--xs)
     );
   `}
 `

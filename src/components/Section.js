@@ -19,21 +19,21 @@ const Section = styled.section`
 
   ${media.mediumOnly`
     grid-template-columns: repeat(10, 1fr);
-    margin-right: var(--5xl);
-    margin-left: var(--5xl);
+    margin-right: var(--6xl);
+    margin-left: var(--6xl);
     grid-column-gap: var(--6xl);
   `}
   ${media.largeUp`
     grid-template-columns: repeat(12, 1fr);
     margin-right: auto;
     margin-left: auto;
-    grid-column-gap: var(--m);
+    grid-column-gap: var(--xs);
   `}
   ${media.largeOnly`
-    max-width: calc(${breakpoints.largeMin}px - (2 * var(--5xl)));
+    max-width: calc(${breakpoints.largeMin - 100}px - (2 * var(--5xl)));
   `}
   ${media.xLargeOnly`
-    max-width: calc(${breakpoints.largeMin + 100}px - (2 * var(--l)));
+    max-width: calc(${breakpoints.largeMin}px - (2 * var(--l)));
   `}
 
   > main {
