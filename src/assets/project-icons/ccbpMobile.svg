@@ -1,16 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 6" viewBox="0 0 45 45">
 	<defs>
-		<linearGradient id="ccbpmobile-b" x1="0%" x2="100%" y1="-3.3%" y2="104.5%">
-			<stop offset="0%" stop-color="#7EA7FF"/>
-			<stop offset="100%" stop-color="#004F8D"/>
-		</linearGradient>
 		<path id="ccbpmobile-a" d="M1.82.02L21.06.3l22.1-.28c.7-.01 1.27.54 1.29 1.24L45 28.72l-.53 15.01c-.03.7-.61 1.25-1.31 1.23l-7.97-.26-33.33.3a1.27 1.27 0 0 1-1.28-1.3l.03-11.2L0 16.88.53 1.24C.56.55 1.13 0 1.83.02z"/>
 	</defs>
 	<g fill="none" fill-rule="evenodd">
-		<mask id="ccbpmobile-c" fill="#fff">
+		<mask id="ccbpmobile-b" fill="#fff">
 			<use xlink:href="#ccbpmobile-a"/>
 		</mask>
-		<use fill="url(#ccbpmobile-b)" xlink:href="#ccbpmobile-a"/>
-		<path fill="#3972D7" fill-rule="nonzero" d="M26.45 46l-.2 14L-32 46h58.45zm59.8 4.93v1.65H27.12v-1.65h59.13zm0-3.29v1.65H27.12v-1.65h59.13zm0-13.14v2.31H88v.37h-1.75v2.25H27.12v1.64h59.13v1.65H27.12v1.64h59.13V46h-59.8l.17-11.5h59.63zM26.79 23l-.07 4.97h-.42v.37h.41l-.09 6.16H-32V23h58.79zm59.46 8.21v1.65H27.12V31.2h59.13zm-1.65-3.24v.37H26.71v-.37h57.9zm1.65-3.33v1.65H27.12v-1.65h59.13zm0-13.14v1.64H27.12v1.64h59.13v1.65H27.12v1.64h59.13v1.75H88v.36h-1.75V23H26.79l.16-11.5h59.3zM26.3 0v.37h.82l-.17 11.13H-32V0h58.3zm59.95 8.21v1.65H27.12V8.2h59.13zm0-3.29v1.65H27.12V4.92h59.13zM84.6 0v.37H27.12V0H84.6z" mask="url(#ccbpmobile-c)"/>
+		<use fill="#FFF" xlink:href="#ccbpmobile-a"/>
+		<path fill="#000" fill-rule="nonzero" d="M32 37v1.57h14.88V45H0v-5h15.62v.24h15.63V40H16v-.12h-.38v-.37H16v-.36h-.38v-.37H16V37h16zm-.77 7.28H15.6v.4h15.62v-.4zm0-.71H15.6v.4h15.62v-.4zm0-2.95H15.6v.36h15.62v.37H15.6v.36h15.62v.37H15.6v.36h15.62v.36H15.6v.37h15.62v-.31h15.61v-2.14h-15.6v-.1zM15.63 27v.41h15.62v.45h15.63v8.57H31.25v-.21H15.62v-.37h15.63v-.36H15.62v-.37h15.63v-.36H15.63V35H0v-8h15.62zm15.6 4.86H15.6v.36h15.62v.37H15.6v.36h15.62v.36H15.6v.37h15.62v.36H15.6v.37h15.62v-.1h15.61v-2.14h-15.6v-.31zm0-.8H15.6v.4h15.62v-.4zm0-.71H15.6v.4h15.62v-.4zm0-1.36H15.6v.48h15.62v-.48zm0-1.03H15.6v.47h15.62v-.47zm.27-8.19v.14h15.75v2.06H31.5v.28H15.75v.5H31.5v.5H15.75v.5H31.5v.28h15.75v2.06H32V27H16v-.77h-.25v-.5H31.5v-.5H15.75v-.5H31.5v-.49H15.75v.2H0v-2.88h15.75v.2H31.5v-.5H15.75v-.5H31.5v-.5H15.75v-.49H31.5zM32 18v1H16v-1h16zm-.75-6v.43H15.62v.43h15.63v.43H15.62v.43h15.63v-.39h15.63v3.81H31.25v.45H15.63V18H0v-6h31.25zm-.02 4.57H15.6v.47h15.62v-.47zm0-1.04H15.6v.48h15.62v-.48zm0-1.35H15.6v.4h15.62v-.4zM0 9V6h16V5h16v1h-.75v.43H15.62v.43h15.63v-.2h15.63v1.67H31.25v-.19H15.62v.43h15.63V9H32v1h14.88v1.67H31.25v-.1H15.62v-.43h15.63v-.43H15.62v-.42h15.63V10H16V9H0zm31.23-1.75H15.6v.4h15.62v-.4zm15.64-3.92V5H31.26v-.29H15.62V4.3h15.63v-.43H15.62v-.43h15.63v-.1h15.63zm0-3.33v1.67H31.26v-.39H15.62v.43h15.63v.43H15.62v.43h15.63V3H0V0h46.88zM31.24.4H15.6v.4h15.62V.4z" mask="url(#ccbpmobile-b)"/>
 	</g>
 </svg>
