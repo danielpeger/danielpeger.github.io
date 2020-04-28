@@ -28,15 +28,16 @@ place-items: center start;
 
 const Text = styled.div`
   width: 100%;
-  font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--wide);
 
   ${media.xSmallOnly`
     line-height: var(--3xl);
     font-size: var(--xl);
+    font-variation-settings: "wght" calc(var(--regular) - 20), "wdth" var(--wide);
   `}
   ${media.smallUp`
-    font-size: var(--xxl);
-    line-height: var(--4xl);
+    font-size: calc(var(--xxl) - 2px);
+    line-height: calc(var(--4xl) - 2px);
+    font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--wide);
   `}
 
   strong {
