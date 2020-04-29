@@ -30,8 +30,8 @@ const Text = styled.div`
   width: 100%;
 
   ${media.xSmallOnly`
-    line-height: var(--3xl);
-    font-size: var(--xl);
+    font-size: calc(var(--xl) - 1px);
+    line-height: calc(var(--3xl) - 2px);
     font-variation-settings: "wght" calc(var(--regular) - 20), "wdth" var(--wide);
   `}
   ${media.smallUp`
