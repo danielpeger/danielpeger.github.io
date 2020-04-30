@@ -101,8 +101,8 @@ const GlobalStyle = createGlobalStyle`
 
 	h1 {
 		${media.xSmallOnly`
-			line-height: var(--3xl);
 			font-size: var(--xl);
+			line-height: var(--3xl);
 		`}
 		${media.smallUp`
 			font-size: var(--xxl);
@@ -111,8 +111,8 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
-		line-height: var(--xxl);
-		font-size: var(--l);
+		font-size: calc(var(--l) - 1px);
+		line-height: calc(var(--xxl) - 2px);
 	}
 
 	p,
