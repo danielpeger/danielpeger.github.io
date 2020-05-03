@@ -131,7 +131,7 @@ export default function About() {
           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
-          , <a href="https://vimeo.com/115154289">Bret Victor</a>,{" "}
+          , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
           <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
           the people who inspire me the most.
