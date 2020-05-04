@@ -9,7 +9,7 @@ export const Root = styled.main`
 	--black: #000;
 	--darkgray: #484848;
 	--gray: #7d7d7d;
-	--lightgray: #e5e5e5;
+	--lightgray: #F7F5EF;
 	--white: #fff;
 	--highlight: #F7DF63;
 
