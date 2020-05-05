@@ -57,9 +57,9 @@ export default function Kinja() {
                 </a>
                 , we made our workshop and storefront the same place. We took
                 Storybook, a tool already used and loved by developers, and
-                added styleguide documentation. We retired our static styleguide
-                and replaced it with Storybook, which thereby became a
-                living-breathing resource used by both teams every day.
+                added styleguide documentation. We retired our static
+                styleguide, replaced it with Storybook and thereby got a
+                living-breathing resource used every day by both teams.
               </span>
             </li>
             <li>
@@ -78,8 +78,8 @@ export default function Kinja() {
                 goals was to simplify adoption. For designers I built a Sketch
                 library, a Sketch template and a data plugin. For developers we
                 created linters that check color-contrast and spacing
-                guidelines, and a utility that makes it a breeze to align stuff
-                to the layout grid.
+                guidelines, and a utility that makes it a breeze to align
+                elements to the layout grid.
               </span>
             </li>
           </ol>

@@ -137,8 +137,8 @@ export default function About() {
           the people who inspire me the most.
         </p>
         <p>
-          I studied business in Budapest & Dublin, and been working in the media
-          industry as a product designer / frontend developer since 2015.
+          I studied business in Budapest & Dublin, and have been working in the
+          media industry as a product designer / frontend developer since 2015.
         </p>
         <p>
           When not at my desk you'll most likely find me out in nature, in a
