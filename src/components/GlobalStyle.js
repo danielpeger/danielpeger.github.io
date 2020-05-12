@@ -7,9 +7,9 @@ const scale = 1.17
 export const Root = styled.main`
 	/* Colors */
 	--black: #000;
-	--darkgray: #484848;
-	--gray: #7d7d7d;
-	--lightgray: #E6E3D9;
+	--darkgray: #48453C;
+	--gray: #7D7B76;
+	--lightgray: #E6E4E1;
 	--white: #fff;
 	--highlight: #F7DF63;
 
