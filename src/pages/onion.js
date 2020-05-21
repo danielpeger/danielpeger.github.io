@@ -16,7 +16,7 @@ export default function Onion() {
   return (
     <Root>
       <SEO
-        title={`The Onion Frontpage - Daniel Péger`}
+        title={`The Onion Front Page - Daniel Péger`}
         pathname={"onion"}
         image={"/onionMetaImage.jpg"}
       />
@@ -25,7 +25,7 @@ export default function Onion() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.theonion.com/">
-            The Onion Frontpage <LinkArrow />
+            The Onion Front Page <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>
@@ -49,7 +49,7 @@ export default function Onion() {
             solution that allows them to highlight their best stories while
             keeping their workflows efficient. We ended up shipping{" "}
             <Mark background={"/highlight/onion.svg"}>
-              a modular frontpage that supports a blend of manual and
+              a modular front page that supports a blend of manual and
               algorithmic curation,
             </Mark>{" "}
             alongside with a powerful editor interface. We launched the new page
@@ -81,7 +81,7 @@ export default function Onion() {
           </p>
           <p>
             <a href="https://www.theonion.com/">
-              See the live Onion frontpage here
+              See the live Onion front page here
             </a>
           </p>
         </ProjectMain>
@@ -95,8 +95,8 @@ export default function Onion() {
           <section>
             <h3>Scope</h3>
             <ul>
-              <li>Frontpage redesign</li>
-              <li>Frontpage editor interface</li>
+              <li>Page redesign</li>
+              <li>Page editor interface</li>
             </ul>
           </section>
           <section>

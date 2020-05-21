@@ -147,7 +147,7 @@ export default function Projects() {
         <Card to="/onion">
           <Onion />
           <OnionMobile className="mobile" />
-          <h3>The Onion Frontpage</h3>
+          <h3>The Onion Front Page</h3>
         </Card>
         <Card to="/kinja">
           <Kinja />
