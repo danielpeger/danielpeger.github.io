@@ -18,10 +18,10 @@ export default function FourOFour() {
           <p>
             I’m probably wasting my time applying, but couldn’t resist. I’ll be
             brief. I don’t have the javascript experience you’re looking for,
-            but I was amazed by the honesty and friendliness of this job
-            posting. It’s kinda already enough for me to deduce that I’d fit in,
+            but I was amazed by the honesty and friendliness in this job
+            posting. It’s kinda already enough for me to deduce that I'd fit in,
             and grow into the technical requirements. I learn pretty quickly. I
-            also love the direction I think Tailwind will take the web.
+            also love the direction I see Tailwind taking the web.
           </p>
           <p>
             Just in case, here’s my portfolio:{" "}
