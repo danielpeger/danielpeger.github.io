@@ -7,7 +7,7 @@ import Mark from "../components/Mark"
 export const IntroContainer = styled(Section)`
   box-sizing: border-box;
   min-height: calc(var(--4xl) * 5);
-place-items: center start;
+  place-items: center start;
 
   ${media.xSmallOnly`
     height: 66vh;
@@ -32,16 +32,16 @@ const Text = styled.div`
   ${media.xSmallOnly`
     font-size: calc(var(--xl) - 1px);
     line-height: calc(var(--3xl) - 2px);
-    font-variation-settings: "wght" calc(var(--regular) - 20), "wdth" var(--wide);
+    font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
   `}
   ${media.smallUp`
     font-size: calc(var(--xxl) - 2px);
-    line-height: calc(var(--4xl) - 2px);
-    font-variation-settings: "wght" calc(var(--regular) + 50), "wdth" var(--wide);
+    line-height: calc(var(--4xl) - 3px);
+    font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
   `}
 
   strong {
-    font-variation-settings: "wght" calc(var(--bold) + 50), "wdth" var(--wide);
+    font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
   }
 `
 
