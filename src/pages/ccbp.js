@@ -42,18 +42,21 @@ export default function Onion() {
             <a href="https://www.rita.cloud/">Rita Eperjesi</a>.
           </p>
           <p>
-            I usually help with event logistics and photography. I also designed
-            and built a gatsby site for the community: a simple backlog of
-            meetups, speakers and photos. Zoli Szalay is responsible for the
-            hero sketch, he does{" "}
+            What I do to help is document and promote events, usually with
+            photos. I'm proud of{" "}
+            <a href="https://giphy.com/channel/creativecodebudapest?view=feed">
+              this GIF series I made about our first meetup
+            </a>{" "}
+            for example.
+          </p>
+          <p>
+            I also designed and built a gatsby site for the community: an online
+            backlog of meetups, speakers and photos. Zoli Szalay is responsible
+            for the hero sketch, he does{" "}
             <a href="https://www.instagram.com/INSgraphizm/">
               cool art in processing
             </a>
-            .
-          </p>
-          <p>
-            {" "}
-            Check out the site at{" "}
+            . Check out the site at{" "}
             <a href="https://www.creativecodebudapest.com/">
               creativecodebudapest.com
             </a>{" "}
