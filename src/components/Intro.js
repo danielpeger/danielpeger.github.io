@@ -14,15 +14,15 @@ export const IntroContainer = styled(Section)`
   `}
 
   ${media.smallOnly`
-    height: 82vh;
+    height: calc(100vh - var(--7xl) - var(--xxl));
   `}
 
   ${media.mediumOnly`
-    height: 82vh;
+    height: calc(100vh - var(--7xl) - var(--xxl));
   `}
 
   ${media.largeUp`
-    height: 80vh;
+    height: calc(100vh - var(--7xl) - var(--xxl));
   `}
 `
 
@@ -37,7 +37,7 @@ const Text = styled.div`
   ${media.smallUp`
     font-size: calc(var(--3xl) - 6px);
     line-height: calc(var(--4xl) - 3px);
-    letter-spacing: -0.7px;
+    letter-spacing: -0.6px;
     font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
   `}
 
