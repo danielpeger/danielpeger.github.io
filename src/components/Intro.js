@@ -35,8 +35,9 @@ const Text = styled.div`
     font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
   `}
   ${media.smallUp`
-    font-size: calc(var(--xxl) - 2px);
+    font-size: calc(var(--3xl) - 6px);
     line-height: calc(var(--4xl) - 3px);
+    letter-spacing: -0.7px;
     font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
   `}
 

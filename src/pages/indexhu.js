@@ -14,7 +14,6 @@ import {
 import LinkArrow from "../../static/icon/linkArrow.svg"
 import FourplusStarts from "../../static/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/threeplusStarts.svg"
-import Button from "../components/Button"
 
 const Rating = styled.strong`
   display: inline-block;
