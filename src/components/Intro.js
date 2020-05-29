@@ -36,7 +36,7 @@ const Text = styled.div`
   `}
   ${media.smallUp`
     font-size: calc(var(--3xl) - 6px);
-    line-height: calc(var(--4xl) - 3px);
+    line-height: calc(var(--4xl) - 2px);
     letter-spacing: -0.6px;
     font-variation-settings: "wght" var(--regular), "wdth" var(--wide);
   `}
