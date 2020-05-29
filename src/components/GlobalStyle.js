@@ -100,6 +100,7 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h1 {
+		letter-spacing: -0.6px;
 		${media.xSmallOnly`
 			font-size: var(--xl);
 			line-height: var(--3xl);
@@ -111,6 +112,7 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
+		letter-spacing: -0.2px;
 		font-size: calc(var(--l) - 1px);
 		line-height: calc(var(--xxl) - 2px);
 	}
@@ -127,7 +129,7 @@ const GlobalStyle = createGlobalStyle`
   	font-size: var(--s);
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
-		letter-spacing: 0.5px;
+		letter-spacing: 0.4px;
 	}
 
 	small {
