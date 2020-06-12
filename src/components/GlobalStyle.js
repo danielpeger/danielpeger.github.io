@@ -85,7 +85,8 @@ const GlobalStyle = createGlobalStyle`
 	p,
 	ul,
 	ol,
-	li {
+	li,
+	blockquote {
 		margin-top: 0;
 		&:not(:last-child) {
 			margin-bottom: var(--xs);
@@ -99,7 +100,7 @@ const GlobalStyle = createGlobalStyle`
 		margin-top: var(--xl);
 	}
 
-	h1 {
+	h1{
 		letter-spacing: -0.6px;
 		${media.xSmallOnly`
 			font-size: var(--xl);
@@ -111,10 +112,12 @@ const GlobalStyle = createGlobalStyle`
 		`}
 	}
 
-	h2 {
+	h2, blockquote {
 		letter-spacing: -0.2px;
-		font-size: calc(var(--l) - 1px);
-		line-height: calc(var(--xxl) - 2px);
+		font-size: var(--l);
+		line-height: var(--xxl);
+		margin: 0;
+		padding: 0;
 	}
 
 	p,

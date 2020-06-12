@@ -25,36 +25,61 @@ export default function Onion() {
         <ProjectTitle>Making Kinja Front Pages Modular</ProjectTitle>
         <ProjectMain>
           <Carousel assetFolder="onion" color="#029254"></Carousel>
-          <p>what it was actually about</p>
-          {/* picture of people, team, bp office, onion editorial? */}
+          <blockquote>
+            Kinja started out as a simple blogging engine in 2004, but the sites
+            it hosted outgrew the platform's capabilities by 2019. Editorial
+            teams were{" "}
+            <mark>stuck presenting content in reverse-chronological feeds</mark>
+            , a format which the volume and breadth of their output rendered
+            ill-suited. That year I was part of a 6-person team tasked with
+            reshaping Kinja's front page experience and curatorial workflow. Our
+            challenge was to create a powerful solution, yet keep the
+            essentialism that defines the platform.
+          </blockquote>
+          <hr css="margin-bottom: var(--xl);" />
           <p>
-            I was part of a 5-person team at G/O Media in 2019 who laid out the
-            foundation of an entireyl new page type and curation experience in
-            our CMS, Kinja. We built this page type explicitly intended to
-            replace the prevous front pages and we already launched it on The
-            Onion, The A. V. Club, Deadspin and Gizmodo. This means our work
-            reaches around 100 million unique readers a month already, and we're
-            planning to launch it on even more G/O properties in the coming
-            months.
+            <h2>Kinja overview</h2>
+            <p>
+              <a href="https://kinja.com/">Kinja</a> is the publishing platform
+              powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
+              <a href="https://www.theonion.com/">The Onion</a>,{" "}
+              <a href="https://jezebel.com/">Jezebel</a>, and 7 other sites.
+              Together these outlets reach around{" "}
+              <em>100 million unique readers a month.</em>
+            </p>
           </p>
+          <section>
+            <h2>Project overview, constraints</h2>
+            <p>
+              I was part of a 5-person team in 2019 who laid out the foundation
+              of an entireyl new page type and curation experience in our CMS,
+              Kinja. We built this page type explicitly intended to replace the
+              prevous front pages and we already launched it on The Onion, The
+              A. V. Club, Deadspin and Gizmodo. This means our work reaches
+              around 100 million unique readers a month already, and we're
+              planning to launch it on even more G/O properties in the coming
+              months.
+            </p>
+            {/* picture of people, team, bp office, onion editorial? */}
+            <p>
+              {" "}
+              bg, acquisition, motivations. time, budget, authority limitations
+              This wasn'rt the ideal project, it was shaped by external
+              constaints. I actually was on the fence whether I should include
+              it in my protfolio or not, because the process wasn't up to par
+              with my and my team's standards. I decided to included it because
+              I'm proud of the oputcome given the circumstances, we didn't have
+              control over them and I know what we should have done differently
+              .
+            </p>
+            <p>
+              my role: making final visual designs from mockups, applying design
+              system, optimizing maintainability and reusable component
+              structure.
+            </p>
+          </section>
           <p>
-            <h2>How we went into it</h2>
-            bg, acquisition, motivations. time, budget, authority limitations
-            This wasn'rt the ideal project. I actually was on the fence whether
-            I should include it in my protfolio or not, because the process
-            wasn't up to par with my and my team's standards. I decided to
-            included it because I'm proud of the oputcome given the
-            circumstances, we didn't have control over them and I know what we
-            should have done differently .
-          </p>
-          <p>
-            my role: making final visual designs from mockups, applying design
-            system, optimizing maintainability and reusable component structure.
-          </p>
-          <p>Kinja background</p>
-          <p>problem: reverse-chron feeds</p>
-          <p>
-            <h2></h2>research, getting to know the problem going to modular
+            <h2>research, getting to know the problem</h2> going to modular
             layout was pretty much a made editorial decision, according to their
             judgement it was better suited for the quantity of their content and
             how they want to present it
@@ -119,10 +144,7 @@ export default function Onion() {
             </em>
           </p>
           <p>
-            <h3>
-              decisions we've struggled with/didn't make , thing we should've
-              done differently
-            </h3>
+            <h3>thing we should've done differently</h3>
             <ul>
               <li>communication with sales</li>
               <li>commerce, splicing concept</li>
