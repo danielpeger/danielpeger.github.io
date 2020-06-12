@@ -26,20 +26,25 @@ export default function Onion() {
         <ProjectMain>
           <Carousel assetFolder="onion" color="#029254"></Carousel>
           <blockquote>
-            Kinja started out as a simple blogging engine in 2004, but the sites
-            it hosted outgrew the platform's capabilities by 2019. Editorial
-            teams were{" "}
+            Kinja started out as a simple blogging engine in 2013, but the sites
+            it hosts outgrew its capabilities. In 2019 editorial teams were
+            still{" "}
             <mark>stuck presenting content in reverse-chronological feeds</mark>
-            , a format which the volume and breadth of their output rendered
-            ill-suited. That year I was part of a 6-person team tasked with
-            reshaping Kinja's front page experience and curatorial workflow. Our
-            challenge was to create a powerful solution, yet keep the
-            essentialism that defines the platform.
+            , a format which the volume and breadth of their output have
+            rendered ill-suited by then. That year I was part of a 6-person team
+            tasked with reshaping Kinja's front page experience and curatorial
+            workflow. Our challenge was to create a powerful solution, while
+            keeping the essentialism and efficiency that define the platform.
           </blockquote>
           <hr css="margin-bottom: var(--xl);" />
           <p>
             <h2>Kinja overview</h2>
             <p>
+              From the early days of Gawker to G/O Media today the company's
+              editorial teams and the content they produce changed
+              significantly, but the platform they publish on lagged behind.
+              From a quniqe, community focused platform it turned into
+              professionally produced high-volume news publishers.{" "}
               <a href="https://kinja.com/">Kinja</a> is the publishing platform
               powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
               <a href="https://www.theonion.com/">The Onion</a>,{" "}
@@ -49,7 +54,7 @@ export default function Onion() {
             </p>
           </p>
           <section>
-            <h2>Project overview, constraints</h2>
+            <h2>Project overview, problem, goal, constraints</h2>
             <p>
               I was part of a 5-person team in 2019 who laid out the foundation
               of an entireyl new page type and curation experience in our CMS,
@@ -60,17 +65,32 @@ export default function Onion() {
               planning to launch it on even more G/O properties in the coming
               months.
             </p>
+            <p>users</p>
             {/* picture of people, team, bp office, onion editorial? */}
             <p>
-              {" "}
-              bg, acquisition, motivations. time, budget, authority limitations
-              This wasn'rt the ideal project, it was shaped by external
-              constaints. I actually was on the fence whether I should include
-              it in my protfolio or not, because the process wasn't up to par
-              with my and my team's standards. I decided to included it because
-              I'm proud of the oputcome given the circumstances, we didn't have
-              control over them and I know what we should have done differently
-              .
+              goals
+              <ul>
+                <li>
+                  give editors the ability to curate and highlight their best
+                  work
+                </li>
+                <li>make the page more browsable for readers</li>
+                <li>introduce more variety and brand voices</li>
+              </ul>
+            </p>
+            <p>
+              <h2>The leanest redesign ever</h2>
+              The projects was shaped mostly by external constraints. Managemnt
+              had very specific ideas of how we should work and a strict time
+              limit of 2 months from discovery to release. We had to change a
+              significant portion of our process, we dind't have time to explore
+              our ideas and we didn't do much validative testing, none at all
+              with readers. Fortunately the problem and goals were well defined,
+              we could use reader insights from previous projects, and we had
+              access to talk to all internal stakeholders. I included this
+              project in my portfolio despite the imperfect process, because I'm
+              proud of the outcome given the circumstances and I'll explain what
+              we would have done differently if we could.
             </p>
             <p>
               my role: making final visual designs from mockups, applying design
