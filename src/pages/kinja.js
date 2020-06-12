@@ -15,7 +15,7 @@ export default function Kinja() {
   return (
     <Root>
       <SEO
-        title={`Kinja Design System - Daniel Péger`}
+        title={`Shaping Kinja's Product Language - Daniel Péger`}
         pathname={"kinja"}
         image={"/kinjaMetaImage.jpg"}
       />
@@ -24,11 +24,16 @@ export default function Kinja() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://gawkermedia.github.io/kinja-components">
-            Kinja Design System <LinkArrow />
+            Shaping Kinja's Product Language <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>
           <Carousel assetFolder="kinja" loopVideo color="#d6a2e9"></Carousel>
+          <p>
+            *Even though the offical name of our system is Kinja Design System,
+            I like to use the word <em>Product Language</em> beacause it's even
+            more descriptive. XY has a great talk on this.
+          </p>
           <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
             powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
