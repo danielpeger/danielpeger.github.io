@@ -1,6 +1,6 @@
 import React from "react"
 import SEO from "../components/SEO"
-import GlobalStyle, { Root } from "../components/GlobalStyle"
+import GlobalStyle, { Root, H3 } from "../components/GlobalStyle"
 import Header from "../components/Header"
 import Carousel from "../components/Carousel"
 import {
@@ -25,7 +25,7 @@ export default function Onion() {
         <ProjectTitle>Making Kinja Front Pages Modular</ProjectTitle>
         <ProjectMain>
           <Carousel assetFolder="onion" color="#029254"></Carousel>
-          <blockquote>
+          <p>
             Kinja started out as a simple blogging engine in 2013, but the sites
             it hosts outgrew its capabilities. In 2019 editorial teams were
             still{" "}
@@ -35,7 +35,7 @@ export default function Onion() {
             tasked with reshaping Kinja's front page experience and curatorial
             workflow. Our challenge was to create a powerful solution, while
             keeping the essentialism and efficiency that define the platform.
-          </blockquote>
+          </p>
           <hr css="margin-bottom: var(--xl);" />
           <p>
             <h2>Kinja overview</h2>
@@ -54,7 +54,7 @@ export default function Onion() {
             </p>
           </p>
           <section>
-            <h2>Project overview, problem, goal, constraints</h2>
+            <h2>Problem</h2>
             <p>
               I was part of a 5-person team in 2019 who laid out the foundation
               of an entireyl new page type and curation experience in our CMS,
@@ -68,7 +68,7 @@ export default function Onion() {
             <p>users</p>
             {/* picture of people, team, bp office, onion editorial? */}
             <p>
-              goals
+              initial goals
               <ul>
                 <li>
                   give editors the ability to curate and highlight their best
@@ -79,7 +79,7 @@ export default function Onion() {
               </ul>
             </p>
             <p>
-              <h2>The leanest redesign ever</h2>
+              <h2>Constraints The leanest redesign ever</h2>
               The projects was shaped mostly by external constraints. Managemnt
               had very specific ideas of how we should work and a strict time
               limit of 2 months from discovery to release. We had to change a
@@ -91,6 +91,22 @@ export default function Onion() {
               project in my portfolio despite the imperfect process, because I'm
               proud of the outcome given the circumstances and I'll explain what
               we would have done differently if we could.
+              <h3>decisions we made bbeacouse of the conbstraints</h3>
+              <ul>
+                <li>keep research and ideation to minimum</li>
+                <li>
+                  platform-wide template system instead of separate site
+                  redesigns
+                </li>
+                <li>
+                  prioritize solutions to common problems, tailor to
+                  site-specific needs later
+                </li>
+                <li>
+                  focus on foundations and maintainability. create something
+                  that can be built upon later.
+                </li>
+              </ul>
             </p>
             <p>
               my role: making final visual designs from mockups, applying design
@@ -102,51 +118,156 @@ export default function Onion() {
             <h2>research, getting to know the problem</h2> going to modular
             layout was pretty much a made editorial decision, according to their
             judgement it was better suited for the quantity of their content and
-            how they want to present it
-            <h3>
-              reader side: prevous research: some people like the feed for its
-              clarity some dislike it for being too loose, having to scroll too
-              much. we knew we had to think about people who prefer feeds and
-              there was no reason to remove the feed cpompletely.
-            </h3>
-            <h3>editorial side</h3>
+            how they want to present it. We had well defined goals and user
+            insights form prevous projects. We knew we wanted to make a
+            platfoprm-wide reusable system and we want to prioritize solutions
+            to common editorial problems. Exploratory research: Etele
+            interviewed all 10 editorial teams and the design team analyzed
+            their input together.
+            <H3 centered>
+              reader insights: prevous research: some people like the feed for
+              its clarity some dislike it for being too loose, having to scroll
+              too much. we knew we had to think about people who prefer feeds
+              and there was no reason to remove the feed cpompletely. it's a
+              matter of preference and we saw no reason not to keep it as an
+              option.
+            </H3>
+            <h3>editorial insights</h3>
             <ul>
-              <li>etele's interviews</li>
-              <li>most used module layouts</li>
-              <li>click event tracking for 2 weeks</li>
+              <li>previous curation module</li>
+              <li>
+                etele's interviews:
+                <ul>
+                  <li>
+                    flexible thematic sections, pull together packages and
+                    sections in a way that is cohesive and intuitive for the
+                    reader
+                  </li>
+                  <li>
+                    ability to clearly distinguish distinguish different types
+                    of posts. the serious posts from the lighter fare.
+                  </li>
+                  <li>showcase more immediately what the site is best at</li>
+                  <li>Subheds</li>
+                  <li>keeping latest posts part of the page</li>
+                  <li>Concern about time to spend on curation </li>
+                  <li>
+                    a way to highlist a single cover story but still hav space
+                    for other stories in the initial view
+                  </li>
+                  <li>automating content when the team is out </li>
+                  <li>autoimatically feature top-performing stories</li>
+                </ul>
+              </li>
+              <li>
+                most used module layouts, editorial click event tracking for 2
+                weeks
+              </li>
             </ul>
             {/* grid of user goals illustrated */}
           </p>
-          <p>design phases</p>
           <p>
-            <h2>ideation and decisions</h2>
+            <h2>goals and metrics after research</h2>
+          </p>
+          <p>
+            <h2>design process</h2>
+            <ul>
+              <li>
+                wireframe 5 sites: gizmodo, jalopnik, jezebel, the onion and
+                lifehacker and validate with the edit team
+              </li>
+              <li>reduce block ideas to the minimum common set</li>
+              <li>start iomplementation</li>
+              <li>work out architecture, typography, responsive design</li>
+              <li>
+                simultaniously design the simplest editor interface we can think
+                of
+              </li>
+            </ul>
             dind't have time for ideation and exploration, we needed to gather
             the key decisions around making an minimal-effort solution -keeping
             the old curation module or write a new one?
             <ul>
               <li>
-                make a fully modular homepage, don't keep any of the previous
-                one. move previous one to new page in nav.
+                make a fully modular homepage or keep some of the previous one?
+                move previous one to new page in nav. everything's a block.
+                there's nothing on the frpontpage (beside navigation) that isn't
+                part of the m odular system.
               </li>
-              <li>addign algorithmic content</li>
               <li>
-                platform-wide template system instead of separate site redesigns
+                will blocks have layout variations? nope, keep the structure
+                flat
               </li>
-              <li>atomic approach: typographic system, cards, block layouts</li>
               <li>
-                simplification, throwing out complicated unnecessary things:
-                column reordering, layout settings within blocks
+                what features do we need ovsimplification, throwing out
+                complicated unnecessary things: column reordering, layout
+                settings within blocks
                 {/* illustration: colnsolidating prev curation module to 2 layouts */}
               </li>
-              <li></li>
-              <li></li>
+              <li>how do we add algorithmic content</li>
+              <li>putting blocks side-by-side?</li>
+              <li>
+                how do we showcase video, commerce, splices, promoted? do they
+                live in blocks or hava dedicated block? general and
+                single-purpose blocks
+              </li>
+              <li>
+                <h2>editor interface decisions</h2>
+                In estimated order of frequency: As an editor, I want to replace
+                an article on the homepage, because it’s getting old because an
+                important article just got published The above account for more
+                than 80% of the actions performed. As an editor, I want to move
+                an article into a less prominent position, because I want to add
+                a new article in its original spot This accounts for an
+                additional 10% of the actions. Further, rare actions: As an
+                editor, I want to change an article’s headline on the homepage
+                because the original headline is too long because the original
+                headline is not clickable enough As an editor, I want to change
+                an article’s excerpt on the homepage, because i have an idea
+                that works better as a teaser As an editor, I want to change the
+                layout of a curation module on the homepage because we have more
+                articles than what we have space for in the current layout
+                because we have less articles than what would fill the current
+                layout As an editor, I want to change the order of columns in a
+                curation module on the homepage because i want to change the
+                order of articles to give something more/less attention because
+                I want to mix up the layout and have the homepage feel new
+              </li>
+              <li>Where do ads live? </li>
+              <li>commerce</li>
+              <li>splicing</li>
+              {/* design explorations/mocks thatr didn't make it: alt aspect ratios, multi-thumb cards */}
+              <li>live event coverage</li>
+              <li>blocks with descriptions</li>
+              <li>card metadata</li>
             </ul>
           </p>
           <p>
-            code decisions: prevously stored curation module layout data in a
-            complex json format keeping layout data static, in block component
-            as css, since its unique to each block and non-editable keeping it
-            dry using css mixins
+            <h2>imeplementation decisions</h2>
+            <ul>
+              <li>
+                we’re facing the decision of updating the current curation
+                module with some additional functionality like the ability to
+                include multiple copies on a page, or creating a new curation
+                module from scratch. re-implement curation block:
+                simplifications in design allowed us to re-base our technical
+                implementation on simpler foundations and therefore create a
+                more easily maintanable system. prevously stored curation module
+                layout data in a complex json format keeping layout data static,
+                in block component as css, since its unique to each block and
+                non-editable. A flat layout structure: a layout doesn’t have
+                variations, just a set number of slots in a predetermined
+                arrangement.
+              </li>
+              <li>keeping it dry using css mixins</li>
+              <li>
+                atomic approach: typographic system, cards, block layouts
+                {/* illustration: card layout, block layout docs */}
+              </li>
+            </ul>{" "}
+          </p>
+          <p>
+            <h2>validation and launch</h2>
           </p>
           <p>
             <h2>outcomes</h2>
@@ -162,6 +283,9 @@ export default function Onion() {
               gives us much more control", "It feels more browsable", "I get
               more headlines in fewer scrolls".
             </em>
+            we expected negativity in comment sections from people who prefered
+            the feed format, but most of the people complaining actually thanked
+            us for keeping 'Latest' as an option.
           </p>
           <p>
             <h3>thing we should've done differently</h3>

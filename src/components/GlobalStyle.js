@@ -85,8 +85,7 @@ const GlobalStyle = createGlobalStyle`
 	p,
 	ul,
 	ol,
-	li,
-	blockquote {
+	li {
 		margin-top: 0;
 		&:not(:last-child) {
 			margin-bottom: var(--xs);
@@ -107,12 +106,12 @@ const GlobalStyle = createGlobalStyle`
 			line-height: var(--3xl);
 		`}
 		${media.smallUp`
-			font-size: var(--xxl);
-			line-height: var(--4xl);
+			font-size: var(--3xl);
+			line-height: var(--5xl);
 		`}
 	}
 
-	h2, blockquote {
+	h2 {
 		letter-spacing: -0.2px;
 		font-size: var(--l);
 		line-height: var(--xxl);
@@ -201,6 +200,15 @@ const GlobalStyle = createGlobalStyle`
 			display: none !important;
 		}
 	}
+`
+
+export const H3 = styled.h3`
+  line-height: var(--xxl);
+  font-size: var(--l);
+  font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  text-align: ${props => (props.centered ? "center" : "left")};
 `
 
 export default GlobalStyle
