@@ -26,47 +26,53 @@ export default function Onion() {
         <ProjectMain>
           <Carousel assetFolder="onion" color="#029254"></Carousel>
           <p>
-            Kinja started out as a simple blogging engine in 2013, but the sites
-            it hosts outgrew its capabilities. In 2019 editorial teams were
-            still{" "}
-            <mark>stuck presenting content in reverse-chronological feeds</mark>
-            , a format which the volume and breadth of their output have
-            rendered ill-suited by then. That year I was part of a 6-person team
-            tasked with reshaping Kinja's front page experience and curatorial
-            workflow. Our challenge was to create a powerful solution, while
-            keeping the essentialism and efficiency that define the platform.
+            Kinja started out as a simple blogging engine in 2013, but by 2019
+            <a href="https://kinja.com/">the sites it hosted</a> outgrew the
+            platform's capabilities. Large editorial teams were{" "}
+            <mark>
+              stuck presenting their content in reverse-chronological feeds
+            </mark>
+            , a format which the volume and breadth of their output rendered
+            ill-suited. I was part of a 6-person team tasked with reshaping
+            Kinja's front page experience and curatorial workflow.
           </p>
+          {/* picture of team */}
           <hr css="margin-bottom: var(--xl);" />
+          <h2>Kinja overview, problem</h2>
           <p>
-            <h2>Kinja overview</h2>
-            <p>
-              From the early days of Gawker to G/O Media today the company's
-              editorial teams and the content they produce changed
-              significantly, but the platform they publish on lagged behind.
-              From a quniqe, community focused platform it turned into
-              professionally produced high-volume news publishers.{" "}
-              <a href="https://kinja.com/">Kinja</a> is the publishing platform
-              powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
-              <a href="https://www.theonion.com/">The Onion</a>,{" "}
-              <a href="https://jezebel.com/">Jezebel</a>, and 7 other sites.
-              Together these outlets reach around{" "}
-              <em>100 million unique readers a month.</em>
-            </p>
+            <a href="https://kinja.com/">Kinja</a> is the in-house publishing
+            platform powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
+            <a href="https://www.theonion.com/">The Onion</a>,{" "}
+            <a href="https://jezebel.com/">Jezebel</a>, and 7 other sites.
+            Together these outlets reach around{" "}
+            <em>100 million unique readers a month.</em> From its conception
+            through 2 major aquisitions (Univison 2016, Great Hill Partners
+            2019) the company's goals and vision regarding the CMS it owns
+            varied a lot, but actually implemented changes show clear direction
+            in some aspects: the platform is moving away from the initial
+            concept of an open, community-focused blogging app to focus on
+            providing a home for more traditional, professional news publishing
+            teams.
           </p>
           <section>
-            <h2>Problem</h2>
             <p>
               I was part of a 5-person team in 2019 who laid out the foundation
-              of an entireyl new page type and curation experience in our CMS,
-              Kinja. We built this page type explicitly intended to replace the
-              prevous front pages and we already launched it on The Onion, The
-              A. V. Club, Deadspin and Gizmodo. This means our work reaches
-              around 100 million unique readers a month already, and we're
-              planning to launch it on even more G/O properties in the coming
-              months.
+              of an entireyl new front page and curation experience in our CMS,
+              Kinja. As of June 2020 we launched the new page on The Onion, The
+              A. V. Club, Deadspin and Gizmodo. This means our work is the first
+              thing 70+ million readers see when they visit one of those sites.
+              We're planning to launch it on even more G/O properties in the
+              coming months.
             </p>
-            <p>users</p>
-            {/* picture of people, team, bp office, onion editorial? */}
+            <h2>users</h2>
+            <p>
+              Although it affects all readers, we primarily targeted editors in
+              this project. Their work is why the audience is there and should
+              give them the fullest set of tools and felxibility to make
+              decisions about how they want to commumnicate with readership. The
+              catalyst of this project was also feedback and prior user research
+              insight coming from editorial teams.
+            </p>
             <p>
               initial goals
               <ul>
@@ -74,23 +80,24 @@ export default function Onion() {
                   give editors the ability to curate and highlight their best
                   work
                 </li>
-                <li>make the page more browsable for readers</li>
                 <li>introduce more variety and brand voices</li>
+                <li>make the page more browsable for readers</li>
               </ul>
             </p>
             <p>
               <h2>Constraints The leanest redesign ever</h2>
               The projects was shaped mostly by external constraints. Managemnt
               had very specific ideas of how we should work and a strict time
-              limit of 2 months from discovery to release. We had to change a
-              significant portion of our process, we dind't have time to explore
-              our ideas and we didn't do much validative testing, none at all
-              with readers. Fortunately the problem and goals were well defined,
-              we could use reader insights from previous projects, and we had
-              access to talk to all internal stakeholders. I included this
-              project in my portfolio despite the imperfect process, because I'm
-              proud of the outcome given the circumstances and I'll explain what
-              we would have done differently if we could.
+              limit of 2 months from discovery to first release. We started
+              november 2019 and released the onion in january 2020. We had to
+              change a significant portion of our process, we dind't have time
+              to explore our ideas and we didn't do much validative testing,
+              none at all with readers. Fortunately the problem and goals were
+              well defined, we could use reader insights from previous projects,
+              and we had access to talk to all internal stakeholders. I included
+              this project in my portfolio despite the imperfect process,
+              because I'm proud of the outcome given the circumstances and I'll
+              explain what we would have done differently if we could.
               <h3>decisions we made bbeacouse of the conbstraints</h3>
               <ul>
                 <li>keep research and ideation to minimum</li>
@@ -109,9 +116,14 @@ export default function Onion() {
               </ul>
             </p>
             <p>
-              my role: making final visual designs from mockups, applying design
-              system, optimizing maintainability and reusable component
-              structure.
+              I worked with 2 other designers, 2 engineers and 1 project
+              manager. One of us was located in NY handling research, my
+              Budapest collegue was working on the curatorial UI, and I was
+              responsible for the reader-facing UI. My job was to translate
+              ideas to visual designs, organize them into reusable components
+              and implement them in React. The code I wrote mostly concerns
+              layout and styles, data and interaction were handled by our
+              engineers.
             </p>
           </section>
           <p>
@@ -124,6 +136,7 @@ export default function Onion() {
             to common editorial problems. Exploratory research: Etele
             interviewed all 10 editorial teams and the design team analyzed
             their input together.
+            {/* illustration: grid of google documnmets and charts */}
             <H3 centered>
               reader insights: prevous research: some people like the feed for
               its clarity some dislike it for being too loose, having to scroll
@@ -142,6 +155,10 @@ export default function Onion() {
                     flexible thematic sections, pull together packages and
                     sections in a way that is cohesive and intuitive for the
                     reader
+                  </li>
+                  <li>
+                    different modes of story presentation: big thumbnail, small
+                    thumbanil, text-only
                   </li>
                   <li>
                     ability to clearly distinguish distinguish different types
@@ -168,6 +185,10 @@ export default function Onion() {
           </p>
           <p>
             <h2>goals and metrics after research</h2>
+            answer key quiestions thta pave the road to implementation,
+            parallellize tasks. dind't have time for ideation and exploration,
+            we needed to gather the key decisions around making an
+            minimal-effort solution.
           </p>
           <p>
             <h2>design process</h2>
@@ -184,19 +205,31 @@ export default function Onion() {
                 of
               </li>
             </ul>
-            dind't have time for ideation and exploration, we needed to gather
-            the key decisions around making an minimal-effort solution -keeping
-            the old curation module or write a new one?
+            <h2>design decisions</h2>
             <ul>
               <li>
-                make a fully modular homepage or keep some of the previous one?
-                move previous one to new page in nav. everything's a block.
-                there's nothing on the frpontpage (beside navigation) that isn't
-                part of the m odular system.
+                Flexible Structures Component based system that can be leveraged
+                in a wide array of combinations to customize based on site and
+                reader need
               </li>
               <li>
-                will blocks have layout variations? nope, keep the structure
-                flat
+                Modules with different visual hierarchy and density. Modules
+                that work well both as heroes and thematic sections further down
+                thae page.
+              </li>
+              <li>
+                make a fully modular homepage or keep some of the previous one?
+                insert blocks in the feed? move previous one to new page in nav.
+                everything's a block. there's nothing on the frpontpage (beside
+                navigation) that isn't part of the m odular system.
+              </li>
+              <li>
+                flat component structure. will blocks have variations? areas
+                within blocks? blocks that don't extend next to each other on
+                the page? we examined these possibilities and while some of them
+                seemed promising we said no to all of them because they wouldn't
+                be worth the effort and technical complexity wouldn't pay off
+                and they might compromise timeline.nope, keep the structure flat
               </li>
               <li>
                 what features do we need ovsimplification, throwing out
@@ -204,12 +237,16 @@ export default function Onion() {
                 settings within blocks
                 {/* illustration: colnsolidating prev curation module to 2 layouts */}
               </li>
-              <li>how do we add algorithmic content</li>
+              <li>
+                how do we add algorithmic content. sourcing, ordering. most
+                recent, most popular, network roundup
+              </li>
               <li>putting blocks side-by-side?</li>
               <li>
                 how do we showcase video, commerce, splices, promoted? do they
                 live in blocks or hava dedicated block? general and
                 single-purpose blocks
+                {/* illustrate generla vs single-purpose */}
               </li>
               <li>
                 <h2>editor interface decisions</h2>
@@ -259,15 +296,40 @@ export default function Onion() {
                 variations, just a set number of slots in a predetermined
                 arrangement.
               </li>
-              <li>keeping it dry using css mixins</li>
               <li>
                 atomic approach: typographic system, cards, block layouts
                 {/* illustration: card layout, block layout docs */}
+                variables: layout, size, imageposition. these variables
+                frequently changed on different size screens. => keeping it dry:
+                impelemnting styles using css mixins card
+                {/* illustration: mixin slides i made as gif */}
+              </li>
+              <li>
+                component architecture: standard-curation-block.js => passes
+                rendering to the correct Layout component for the block layout
+                components => only concern themselves with layout / css, render
+                cards card.js => collects data from rendering context, passes
+                rendering to the correct card: StaticCard, EditableCard,
+                EmptyCard card components => render the cards themselves that
+                are context-agnostic, very little css
+              </li>
+              <li>
+                react context for passing down data. Since data needs to travel
+                downwards through components a lot, we have a
+                StandardBlockDataContext. Data gets passed in it at the top of
+                the chain, and the Card component collects the necessary data
+                from it. This way Layout components don’t need to concern
+                themselves with data, and Card components don’t need to concern
+                themselves with layout
               </li>
             </ul>{" "}
           </p>
           <p>
-            <h2>validation and launch</h2>
+            <h2>validation</h2>
+            Video walkthrough The Onion and The AVCLUB
+          </p>
+          <p>
+            <h2>validation</h2>
           </p>
           <p>
             <h2>outcomes</h2>
