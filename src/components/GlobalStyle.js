@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.17
+const scale = 1.15
 
 export const Root = styled.main`
 	/* Colors */
@@ -14,6 +14,7 @@ export const Root = styled.main`
 	--highlight: #F7DF63;
 
 	/* Typography */
+	--extrabold: 800;
 	${media.smallDown`--bold: 680;`}
 	${media.mediumUp`--bold: 630;`}
 	${media.smallDown`--regular: 450;`}
@@ -48,6 +49,7 @@ const GlobalStyle = createGlobalStyle`
 	@font-face {
 		font-family: Konsole;
 		src: url(${Konsole}) format("truetype-variations");
+		font-weight: 1 900;
 	}
 
 	html {
@@ -56,10 +58,6 @@ const GlobalStyle = createGlobalStyle`
 		text-rendering: geometricPrecision;
 		-webkit-font-feature-settings: "kern" 1;
 		-webkit-font-smoothing: subpixel-antialiased;
-	}
-
-	* {
-		font-weight: 400 !important;
 	}
 	
   body {
@@ -79,7 +77,7 @@ const GlobalStyle = createGlobalStyle`
 		background: #FFE04D;
 	}
 
-	h1,
+	/* h1,
 	h2,
 	h3,
 	p,
@@ -93,21 +91,20 @@ const GlobalStyle = createGlobalStyle`
 		&:last-child {
 			margin-bottom: 0;
 		}
-	}
+	} */
 
 	* + h2 {
 		margin-top: var(--xl);
 	}
 
 	h1 {
-		letter-spacing: -0.6px;
 		${media.xSmallOnly`
 			font-size: var(--xl);
 			line-height: var(--3xl);
 		`}
 		${media.smallUp`
-			font-size: var(--xxl);
-			line-height: var(--4xl);
+			font-size: var(--3xl);
+			line-height: var(--5xl);
 		`}
 	}
 
