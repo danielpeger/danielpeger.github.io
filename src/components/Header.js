@@ -11,7 +11,7 @@ const HeaderElement = styled(Section)`
   `}
 
   ${media.smallUp`
-    margin-top: var(--4xl);
+    margin-top: var(--5xl);
     margin-bottom: ${props => (props.noMarginBottom ? 0 : "var(--xxl)")};
   `}
 `
@@ -20,12 +20,11 @@ const H3 = styled.div`
   grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
-  font-variation-settings: "wght" calc(var(--regular) + 50),
-    "wdth" var(--narrow);
-  line-height: var(--xl);
-  font-size: var(--m);
+  font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
+  line-height: var(--l);
+  font-size: var(--s);
   text-transform: uppercase;
-  letter-spacing: 0.1px;
+  letter-spacing: 0.4px;
 `
 
 const HeaderLink = styled(Link)`

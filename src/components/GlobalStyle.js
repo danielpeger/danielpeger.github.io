@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.15
+const scale = 1.18
 
 export const Root = styled.main`
 	/* Colors */
@@ -26,9 +26,9 @@ export const Root = styled.main`
 	/* Sizes */
 	${media.xSmallOnly`--m: 16px;`}
 	${media.smallOnly`--m: 18px;`}
-	${media.mediumOnly`--m: 19px;`}
-	${media.largeOnly`--m: 20px;`}
-	${media.xLargeOnly`--m: 22px;`}
+	${media.mediumOnly`--m: 20px;`}
+	${media.largeOnly`--m: 23px;`}
+	${media.xLargeOnly`--m: 24px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
@@ -91,11 +91,11 @@ const GlobalStyle = createGlobalStyle`
 		&:last-child {
 			margin-bottom: 0;
 		}
-	} */
+	} 
 
 	* + h2 {
 		margin-top: var(--xl);
-	}
+	}*/
 
 	h1 {
 		${media.xSmallOnly`
@@ -109,9 +109,8 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
-		letter-spacing: -0.2px;
-		font-size: calc(var(--l) - 1px);
-		line-height: calc(var(--xxl) - 2px);
+		font-size: var(--l);
+		line-height: calc(var(--xxl) * 0.8);
 	}
 
 	p,
@@ -126,7 +125,7 @@ const GlobalStyle = createGlobalStyle`
   	font-size: var(--s);
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
-		letter-spacing: 0.4px;
+		letter-spacing: 0.6px;
 	}
 
 	small {

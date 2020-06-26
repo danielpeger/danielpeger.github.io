@@ -2,7 +2,6 @@ import React from "react"
 import styled from "styled-components"
 import media, { breakpoints } from "../utils/media"
 import Img from "gatsby-image"
-import { useStaticQuery, graphql } from "gatsby"
 import Section from "./Section"
 import Mark from "../components/Mark"
 import Mail from "../../static/icon/mail.svg"
@@ -55,53 +54,6 @@ const AboutAside = styled.aside`
   }
 `
 
-const MobileHeadshotContainer = styled.div`
-  ${media.xSmallOnly`
-    padding-right: var(--s);
-    grid-column: 3 / 5;
-    grid-row: span 10;
-  `}
-  ${media.smallUp`
-    display: none;
-  `}
-`
-
-const DesktopHeadshot = styled(Img)`
-  ${media.xSmallOnly`
-    display: none;
-  `}
-  ${media.smallOnly`
-    /* 2 grid columns */
-    width: calc(
-      ((100vw - (2 * var(--4xl)) - (5 * var(--m))) / 3) + var(--m)
-    );
-  `}
-  ${media.smallUp`
-    float: right;
-    margin-left: var(--m);
-    margin-bottom: var(--m);
-  `}
-  ${media.mediumOnly`
-    /* 3 grid columns */
-    width: calc(
-      ((100vw - (2 * var(--6xl)) - (9 * var(--6xl))) / 10 * 3) + var(--6xl) + var(--6xl)
-    );
-  `}
-  ${media.largeOnly`
-    /* 3 grid columns */
-    width: calc(
-      ((${breakpoints.largeMin -
-        50}px - (2 * var(--5xl)) - (11 * var(--xs))) / 4) + var(--xs) + var(--xs)
-    );
-  `}
-  ${media.xLargeOnly`
-    /* 3 grid columns */
-    width: calc(
-      ((${breakpoints.largeMin}px - (2 * var(--xxl)) - (11 * var(--xs))) / 4) + var(--xs) + var(--xs)
-    );
-  `}
-`
-
 const AnchorWithIcon = styled.a`
   svg {
     margin-right: var(--3xs);
@@ -111,18 +63,10 @@ const AnchorWithIcon = styled.a`
 `
 
 export default function About() {
-  const headshots = useStaticQuery(query)
-  const headshotMobile = headshots.allFile.edges.find(
-    headshot => headshot.node.name === "mobile"
-  )
-  const headshotDesktop = headshots.allFile.edges.find(
-    headshot => headshot.node.name === "desktop"
-  )
   return (
     <AboutSection>
       <AboutMain>
         <h2>About Me</h2>
-        <DesktopHeadshot fluid={headshotDesktop.node.childImageSharp.fluid} />
         <p>
           I love building useful and fun things, explaining ideas, making sense
           of complexity. I'm a{" "}
@@ -151,9 +95,6 @@ export default function About() {
         </p>
       </AboutMain>
       <AboutAside>
-        <MobileHeadshotContainer>
-          <Img fluid={headshotMobile.node.childImageSharp.fluid} />
-        </MobileHeadshotContainer>
         <section>
           <h3>Contact</h3>
           <ul>
@@ -192,20 +133,3 @@ export default function About() {
     </AboutSection>
   )
 }
-
-const query = graphql`
-  query {
-    allFile(filter: { relativePath: { regex: "/headshot/" } }) {
-      edges {
-        node {
-          name
-          childImageSharp {
-            fluid(maxWidth: 350) {
-              ...GatsbyImageSharpFluid_withWebp
-            }
-          }
-        }
-      }
-    }
-  }
-`

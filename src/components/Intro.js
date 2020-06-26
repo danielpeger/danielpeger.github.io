@@ -28,16 +28,16 @@ const IntroText = styled.div`
 `
 
 const IntoHeading = styled.h1`
-  font-size: var(--5xl);
-  line-height: calc(var(--7xl) * ${Math.pow(0.98, 12)});
+  font-size: var(--4xl);
+  line-height: calc(var(--6xl) * 0.82);
   margin: 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 `
 
 const IntoParagraph = styled.p`
   margin: 0;
-  font-size: var(--xxl);
-  line-height: calc(var(--5xl) * ${Math.pow(0.98, 12)});
+  font-size: calc(var(--xl) * 0.95);
+  line-height: calc(var(--4xl) * 0.78);
 `
 
 export default function Intro() {
@@ -54,11 +54,12 @@ export default function Intro() {
       <IntroText>
         <IntoHeading>Hello friend! I'm Dani,</IntoHeading>
         <IntoParagraph>
-          a{" "}
+          a
           <Mark background={"/highlight/intro.svg"}>
-            product designer and developer
-          </Mark>{" "}
-          from Budapest, working on improving human lives through software.
+            {" "}
+            product designer and develope
+          </Mark>
+          r from Budapest, striving to improve human lives through technology.
         </IntoParagraph>
       </IntroText>
     </IntroContainer>
