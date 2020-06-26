@@ -21,7 +21,7 @@ const ProjectsSection = styled(Section)`
   `}
 `
 
-const IndexImg = styled(Img)``
+const IconImg = styled(Img)``
 
 const List = styled.div`
   ${media.smallDown`
@@ -98,7 +98,7 @@ const Card = styled(Link)`
   }
 
   svg,
-  ${IndexImg} {
+  ${IconImg} {
     width: 100%;
     height: auto;
 
@@ -122,14 +122,14 @@ const Card = styled(Link)`
 
   &:hover {
     svg,
-    ${IndexImg} {
+    ${IconImg} {
       filter: brightness(103%);
     }
   }
 
   &:active {
     svg,
-    ${IndexImg} {
+    ${IconImg} {
       filter: brightness(97%);
     }
   }
@@ -139,6 +139,9 @@ export default function Projects() {
   const projectIcons = useStaticQuery(query)
   const indexIcon = projectIcons.allFile.edges.find(
     projectIcon => projectIcon.node.name === "index"
+  )
+  const ccbpIcon = projectIcons.allFile.edges.find(
+    projectIcon => projectIcon.node.name === "ccbp"
   )
   return (
     <ProjectsSection>
@@ -155,12 +158,12 @@ export default function Projects() {
           <h3>Shaping Kinja’s Product Language</h3>
         </Card>
         <Card to="/indexhu">
-          <IndexImg fluid={indexIcon.node.childImageSharp.fluid} />
+          <IconImg fluid={indexIcon.node.childImageSharp.fluid} />
           <IndexMobile className="mobile" />
           <h3>Refreshing Index for iOS</h3>
         </Card>
         <Card to="/ccbp">
-          <CCBP />
+          <IconImg fluid={ccbpIcon.node.childImageSharp.fluid} />
           <CCBPMobile className="mobile" />
           <h3>Organizing Creative Code Budapest</h3>
         </Card>

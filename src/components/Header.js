@@ -20,6 +20,7 @@ const H3 = styled.h3`
   grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
+  margin: 0;
 `
 
 const HeaderLink = styled(Link)`
