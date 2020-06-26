@@ -16,15 +16,10 @@ const HeaderElement = styled(Section)`
   `}
 `
 
-const H3 = styled.div`
+const H3 = styled.h3`
   grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
-  font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
-  line-height: var(--l);
-  font-size: var(--s);
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
 `
 
 const HeaderLink = styled(Link)`

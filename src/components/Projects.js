@@ -130,7 +130,7 @@ const Card = styled(Link)`
   &:active {
     svg,
     ${IndexImg} {
-      filter: brightness(106%);
+      filter: brightness(97%);
     }
   }
 `
@@ -147,22 +147,22 @@ export default function Projects() {
         <Card to="/onion">
           <Onion />
           <OnionMobile className="mobile" />
-          <h3>The Onion Front Page</h3>
+          <h3>Making Kinja Front Pages Modular</h3>
         </Card>
         <Card to="/kinja">
           <Kinja />
           <KinjaMobile className="mobile" />
-          <h3>Kinja Design System</h3>
+          <h3>Shaping Kinja’s Product Language</h3>
         </Card>
         <Card to="/indexhu">
           <IndexImg fluid={indexIcon.node.childImageSharp.fluid} />
           <IndexMobile className="mobile" />
-          <h3>Index for iOS</h3>
+          <h3>Refreshing Index for iOS</h3>
         </Card>
         <Card to="/ccbp">
           <CCBP />
           <CCBPMobile className="mobile" />
-          <h3>Creative Code Budapest</h3>
+          <h3>Organizing Creative Code Budapest</h3>
         </Card>
       </List>
     </ProjectsSection>
