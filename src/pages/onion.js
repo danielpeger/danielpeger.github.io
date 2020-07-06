@@ -26,8 +26,9 @@ export default function Onion() {
         <ProjectMain>
           <Carousel assetFolder="onion" color="#029254"></Carousel>
           <p>
-            Kinja started out as a simple blogging engine in 2013, but by 2019
-            <a href="https://kinja.com/">the sites it hosted</a> outgrew the
+            Kinja started out as a simple CMS for Gawker blogs in 2013, but by
+            2019
+            <a href="https://kinja.com/">the sites</a> outgrew many of the
             platform's capabilities. Large editorial teams were{" "}
             <mark>
               stuck presenting their content in reverse-chronological feeds
@@ -38,12 +39,12 @@ export default function Onion() {
           </p>
           {/* picture of team */}
           <hr css="margin-bottom: var(--xl);" />
-          <h2>Kinja overview, problem</h2>
+          <h2>Kinja overview</h2>
           <p>
             <a href="https://kinja.com/">Kinja</a> is the in-house publishing
             platform powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
             <a href="https://www.theonion.com/">The Onion</a>,{" "}
-            <a href="https://jezebel.com/">Jezebel</a>, and 7 other sites.
+            <a href="https://jezebel.com/">Jezebel</a> among 7 other sites.
             Together these outlets reach around{" "}
             <em>100 million unique readers a month.</em> From its conception
             through 2 major aquisitions (Univison 2016, Great Hill Partners
@@ -54,135 +55,139 @@ export default function Onion() {
             providing a home for more traditional, professional news publishing
             teams.
           </p>
-          <section>
-            <p>
-              I was part of a 5-person team in 2019 who laid out the foundation
-              of an entireyl new front page and curation experience in our CMS,
-              Kinja. As of June 2020 we launched the new page on The Onion, The
-              A. V. Club, Deadspin and Gizmodo. This means our work is the first
-              thing 70+ million readers see when they visit one of those sites.
-              We're planning to launch it on even more G/O properties in the
-              coming months.
-            </p>
-            <h2>users</h2>
-            <p>
-              Although it affects all readers, we primarily targeted editors in
-              this project. Their work is why the audience is there and should
-              give them the fullest set of tools and felxibility to make
-              decisions about how they want to commumnicate with readership. The
-              catalyst of this project was also feedback and prior user research
-              insight coming from editorial teams.
-            </p>
-            <p>
-              initial goals
-              <ul>
-                <li>
-                  give editors the ability to curate and highlight their best
-                  work
-                </li>
-                <li>introduce more variety and brand voices</li>
-                <li>make the page more browsable for readers</li>
-              </ul>
-            </p>
-            <p>
-              <h2>Constraints The leanest redesign ever</h2>
-              The projects was shaped mostly by external constraints. Managemnt
-              had very specific ideas of how we should work and a strict time
-              limit of 2 months from discovery to first release. We started
-              november 2019 and released the onion in january 2020. We had to
-              change a significant portion of our process, we dind't have time
-              to explore our ideas and we didn't do much validative testing,
-              none at all with readers. Fortunately the problem and goals were
-              well defined, we could use reader insights from previous projects,
-              and we had access to talk to all internal stakeholders. I included
-              this project in my portfolio despite the imperfect process,
-              because I'm proud of the outcome given the circumstances and I'll
-              explain what we would have done differently if we could.
-              <h3>decisions we made bbeacouse of the conbstraints</h3>
-              <ul>
-                <li>keep research and ideation to minimum</li>
-                <li>
-                  platform-wide template system instead of separate site
-                  redesigns
-                </li>
-                <li>
-                  prioritize solutions to common problems, tailor to
-                  site-specific needs later
-                </li>
-                <li>
-                  focus on foundations and maintainability. create something
-                  that can be built upon later.
-                </li>
-              </ul>
-            </p>
-            <p>
-              I worked with 2 other designers, 2 engineers and 1 project
-              manager. One of us was located in NY handling research, my
-              Budapest collegue was working on the curatorial UI, and I was
-              responsible for the reader-facing UI. My job was to translate
-              ideas to visual designs, organize them into reusable components
-              and implement them in React. The code I wrote mostly concerns
-              layout and styles, data and interaction were handled by our
-              engineers.
-            </p>
-          </section>
+          <h2>project problem, goal, desired outcome</h2>
           <p>
-            <h2>research, getting to know the problem</h2> going to modular
-            layout was pretty much a made editorial decision, according to their
-            judgement it was better suited for the quantity of their content and
-            how they want to present it. We had well defined goals and user
-            insights form prevous projects. We knew we wanted to make a
-            platfoprm-wide reusable system and we want to prioritize solutions
-            to common editorial problems. Exploratory research: Etele
-            interviewed all 10 editorial teams and the design team analyzed
-            their input together.
-            {/* illustration: grid of google documnmets and charts */}
-            <H3 centered>
-              reader insights: prevous research: some people like the feed for
-              its clarity some dislike it for being too loose, having to scroll
-              too much. we knew we had to think about people who prefer feeds
-              and there was no reason to remove the feed cpompletely. it's a
-              matter of preference and we saw no reason not to keep it as an
-              option.
-            </H3>
-            <h3>editorial insights</h3>
+            I was part of a 5-person team in 2019 who laid out the foundation of
+            an entireyl new front page and curation experience in our CMS,
+            Kinja. As of June 2020 we launched the new page on The Onion, The A.
+            V. Club, Deadspin and Gizmodo. This means our work is the first
+            thing 70+ million readers see when they visit one of those sites.
+            We're planning to launch it on even more G/O properties in the
+            coming months.
+          </p>
+          <ul>
+            <li>
+              give editors the ability to curate and highlight their best work
+            </li>
+            <li>introduce more variety and brand voices</li>
+            <li>make the page more browsable for readers</li>
+          </ul>
+          <h2>users</h2>
+          <p>
+            Although it affects all readers, we primarily targeted editors in
+            this project. Their work is why the audience is there and should
+            give them the fullest set of tools and felxibility to make decisions
+            about how they want to commumnicate with readership. The catalyst of
+            this project was also feedback and prior user research insight
+            coming from editorial teams.
+          </p>
+          <h2>Roles</h2>
+          <p>
+            I worked with 2 other designers, 2 engineers and 1 project manager.
+            I was responsible for the reader-facing UI, my collegue in Budapest
+            was working on the curatorial UI, and our NY-based designer was
+            handling research. My job was to translate ideas to visual designs,
+            organize them into reusable components and implement them in React.
+            The code I wrote mostly concerns layout and styles, data and
+            interaction were handled by our engineers.
+          </p>
+          <h2>Constraints</h2>
+          <p>
+            The projects was shaped by external constraints. Managemnt had very
+            specific ideas of how we should work and a strict time limit of 2
+            months from discovery to first release. We started november 2019 and
+            released the onion in january 2020. We had to change a significant
+            portion of our process, we dind't have time to explore our ideas and
+            we didn't do much validative testing, none at all with readers.
+            Fortunately the problem and goals were well defined, we could use
+            reader insights from previous projects, and we had access to talk to
+            all internal stakeholders. I included this project in my portfolio
+            despite the imperfect process, because I'm proud of the outcome
+            given the circumstances and I'll explain what we would have done
+            differently if we could.
+            <h3>decisions we made bbeacouse of the conbstraints</h3>
             <ul>
-              <li>previous curation module</li>
+              <li>keep exploratory research lean</li>
               <li>
-                etele's interviews:
-                <ul>
-                  <li>
-                    flexible thematic sections, pull together packages and
-                    sections in a way that is cohesive and intuitive for the
-                    reader
-                  </li>
-                  <li>
-                    different modes of story presentation: big thumbnail, small
-                    thumbanil, text-only
-                  </li>
-                  <li>
-                    ability to clearly distinguish distinguish different types
-                    of posts. the serious posts from the lighter fare.
-                  </li>
-                  <li>showcase more immediately what the site is best at</li>
-                  <li>Subheds</li>
-                  <li>keeping latest posts part of the page</li>
-                  <li>Concern about time to spend on curation </li>
-                  <li>
-                    a way to highlist a single cover story but still hav space
-                    for other stories in the initial view
-                  </li>
-                  <li>automating content when the team is out </li>
-                  <li>autoimatically feature top-performing stories</li>
-                </ul>
+                platform-wide template system instead of separate site redesigns
               </li>
               <li>
-                most used module layouts, editorial click event tracking for 2
-                weeks
+                prioritize solutions to common problems, tailor to site-specific
+                needs later
+              </li>
+              <li>
+                focus on foundations and maintainability. create something that
+                can be built upon later.
               </li>
             </ul>
-            {/* grid of user goals illustrated */}
           </p>
+          <h2>research, getting to know the problem</h2>{" "}
+          <p>
+            We had a previous project before that tried to solve this problem by
+            introducing a configurable curation module to the top of front
+            pages. This module allowed editors to pull out 1 to 5 stories from
+            the feed. We started our reaserch by reviewing analytics data from
+            this module.
+          </p>
+          <ul>
+            <li>
+              unsurprisingly, these stories received more clicks than any story
+              in the feed
+            </li>
+            <li>
+              out of 6 available layouts, 2 received 90% of the clicks. editors
+              rarely changed layouts. {/* chart: most used module layouts */}
+            </li>
+            <li>80% of the actions performed were replacing a story</li>
+            <li>
+              it was over-complicated and had a lot of features editors weren't
+              using. rare thumbanil change, virtualy no-one rearranged columns.{" "}
+            </li>
+          </ul>
+          <p>
+            We wanted to dig deeper into editorial needs and find out how they
+            would present their content in an ideal world. Etele conducted
+            interviews with 5 editors-in-chief to gather their input. The 5
+            outlets most interested in a new front page were gizmodo, jalopnik,
+            jezebel, the onion and lifehacker. Findings:
+          </p>
+          <ul>
+            <li>the current curation module was not enough</li>
+            <li>
+              flexible thematic sections, pull together packages and sections in
+              a way that is cohesive and intuitive for the reader
+            </li>
+            <li>
+              different modes of story presentation: big thumbnail, small
+              thumbanil, text-only
+            </li>
+            <li>
+              ability to clearly distinguish distinguish different types of
+              posts. the serious posts from the lighter fare.
+            </li>
+            <li>showcase more immediately what the site is best at</li>
+            <li>Subheds</li>
+            <li>keeping latest posts part of the page</li>
+            <li>Concern about time to spend on curation </li>
+            <li>
+              {" "}
+              they weren't using the 'headline' layout because it covered too
+              much of the viewport. they wanted to have more than one story in
+              initial view. a way to highlist a single cover story but still hav
+              space for other stories in the initial view
+            </li>
+            <li>automating content when the team is out </li>
+            <li>autoimatically feature top-performing stories</li>
+          </ul>
+          {/* grid/list of editorial goals illustrated */}
+          <H3 centered>
+            we decided not to conduct research with readers at that point.
+            reader insights: prevous research: some people like the feed for its
+            clarity some dislike it for being too loose, having to scroll too
+            much. we knew we had to think about people who prefer feeds and
+            there was no reason to remove the feed cpompletely. it's a matter of
+            preference and we saw no reason not to keep it as an option.
+          </H3>
           <p>
             <h2>goals and metrics after research</h2>
             answer key quiestions thta pave the road to implementation,
