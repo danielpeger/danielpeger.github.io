@@ -16,12 +16,11 @@ const Section = styled.section`
     margin-left: var(--4xl);
     grid-column-gap: var(--xs);
   `}
-
   ${media.mediumOnly`
     grid-template-columns: repeat(10, 1fr);
     margin-right: var(--6xl);
     margin-left: var(--6xl);
-    grid-column-gap: var(--6xl);
+    grid-column-gap: var(--xs);
   `}
   ${media.largeUp`
     grid-template-columns: repeat(12, 1fr);
@@ -30,7 +29,7 @@ const Section = styled.section`
     grid-column-gap: var(--xs);
   `}
   ${media.largeOnly`
-    max-width: calc(${breakpoints.largeMin}px - (2 * var(--5xl)));
+    max-width: calc(${breakpoints.largeMin}px - (2 * var(--6xl)));
   `}
   ${media.xLargeOnly`
     max-width: calc(${breakpoints.largeMin}px - (2 * var(--l)));
@@ -62,7 +61,7 @@ const Section = styled.section`
       grid-column: 10 / 13;
     `}
     ${media.mediumOnly`
-      grid-column: 8 / 11;
+      grid-column: 9 / -1;
     `}
     ${media.smallDown`
       grid-column: 1 / -1;

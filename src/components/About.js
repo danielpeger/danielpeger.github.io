@@ -27,13 +27,7 @@ const AboutMain = styled.main`
 `
 
 const AboutAside = styled.aside`
-  ${media.xSmallOnly`
-    display: contents;
-    section {
-      grid-column: 1 / 3;
-    }
-  `}
-  ${media.smallOnly`
+  ${media.smallDown`
     display: flex;
     justify-content: space-between;
     section:last-of-type {
@@ -68,30 +62,24 @@ export default function About() {
       <AboutMain>
         <h2>About Me</h2>
         <p>
-          I love building useful and fun things, explaining ideas, making sense
-          of complexity. I'm a{" "}
-          <Mark background={"/highlight/about.svg"}>generalist</Mark>, driven by
-          the vision of tech enhancing humanity.{" "}
+          <Mark background={"/highlight/about.svg"}>I'm a generalist</Mark>. I
+          love building useful and fun things, explaining ideas, making sense of
+          complexity.{" "}
           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
           <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
-          the people who inspire me the most.
-        </p>
-        <p>
-          I studied business in Budapest & Dublin, and have been working in the
-          media industry as a product designer / frontend developer since 2015.
-        </p>
-        <p>
-          When not at my desk you'll most likely find me out in nature, in a
-          cinema or in a swimming pool.
+          the people who inspire me the most. I studied business in Budapest &
+          Dublin, and have been working in the media industry as a product
+          designer / frontend developer since 2015. When not at my desk you'll
+          most likely find me out in nature, in a cinema or in a swimming pool.
         </p>
         <p>
           <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
-          to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if you have
-          a cool idea!
+          to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
+          a problem I can help you solve.
         </p>
       </AboutMain>
       <AboutAside>

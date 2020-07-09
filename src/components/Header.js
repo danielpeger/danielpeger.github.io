@@ -21,6 +21,7 @@ const H3 = styled.h3`
   display: flex;
   justify-content: space-between;
   margin: 0;
+  font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
 `
 
 const HeaderLink = styled(Link)`

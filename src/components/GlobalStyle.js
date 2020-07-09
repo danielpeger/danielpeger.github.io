@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.18
+const scale = 1.17
 
 export const Root = styled.main`
 	/* Colors */
@@ -27,7 +27,7 @@ export const Root = styled.main`
 	${media.xSmallOnly`--m: 16px;`}
 	${media.smallOnly`--m: 18px;`}
 	${media.mediumOnly`--m: 20px;`}
-	${media.largeOnly`--m: 23px;`}
+	${media.largeOnly`--m: 22px;`}
 	${media.xLargeOnly`--m: 24px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
@@ -77,47 +77,26 @@ const GlobalStyle = createGlobalStyle`
 		background: #FFE04D;
 	}
 
-	/* h1,
-	h2,
-	h3,
-	p,
-	ul,
-	ol,
-	li {
-		margin-top: 0;
-		&:not(:last-child) {
-			margin-bottom: var(--xs);
-		}
-		&:last-child {
-			margin-bottom: 0;
-		}
-	} 
-
-	* + h2 {
-		margin-top: var(--xl);
-	}*/
-
 	h1 {
+		margin-top: 0;
+
 		${media.xSmallOnly`
 			font-size: var(--xl);
 			line-height: var(--3xl);
+			margin-bottom: var(--l);
 		`}
 		${media.smallUp`
-			font-size: var(--3xl);
-			line-height: var(--5xl);
+			font-size: var(--xxl);
+			line-height: var(--4xl);
+			margin-bottom: var(--xxl);
 		`}
 	}
 
 	h2 {
 		font-size: var(--l);
 		line-height: calc(var(--xxl) * 0.8);
-	}
-
-	p,
-	ul,
-	ol {
-		line-height: var(--xl);
-		font-size: var(--m);
+		margin-top: 0;
+		margin-bottom: var(--m);
 	}
 
 	h3 {
@@ -126,6 +105,17 @@ const GlobalStyle = createGlobalStyle`
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
 		letter-spacing: 0.6px;
+		margin-top: 0;
+		margin-bottom: var(--xs);
+	}
+
+	p,
+	ul,
+	ol {
+		line-height: var(--xl);
+		font-size: var(--m);
+		margin-top: 0;
+		margin-bottom: var(--s);
 	}
 
 	small {

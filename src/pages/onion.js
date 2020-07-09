@@ -25,7 +25,7 @@ export default function Onion() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.theonion.com/">
-            The Onion Front Page <LinkArrow />
+            Making Kinja Front Pages Modular <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>

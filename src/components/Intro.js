@@ -9,26 +9,57 @@ import Mark from "../components/Mark"
 export const IntroContainer = styled(Section)`
   box-sizing: border-box;
   min-height: calc(var(--4xl) * 5);
-  place-items: center start;
 
   ${media.xSmallOnly`
     height: 66vh;
   `}
+
+  ${media.smallDown`
+    place-content: center;
+  `}
+
   ${media.smallUp`
     height: calc(100vh - (2 * (var(--5xl) + var(--l))));
+  `}
+
+  ${media.mediumUp`
+    place-items: center start;
   `}
 `
 
 const DesktopHeadshot = styled(Img)`
-  grid-column: 1 / 4;
-  width: 90%;
+  ${media.xSmallOnly`
+    display:none;
+  `}
+  ${media.smallOnly`
+    grid-column: 1 / 3;
+    width: 100%;
+    margin-bottom: var(--s);
+  `}
+  ${media.mediumUp`
+    grid-column: 1 / 4;
+    width: 90%;
+  `}
 `
 const IntroText = styled.div`
-  grid-column: 4 / 11;
+  ${media.xSmallOnly`
+    grid-column: 1 / -1;
+  `}
+  ${media.smallOnly`
+    grid-column: 1 / 8;
+  `}
+  ${media.mediumUp`
+    grid-column: 4 / 11;
+  `}
 `
 
 const IntoHeading = styled.h1`
-  font-size: var(--4xl);
+  ${media.xSmallOnly`
+    font-size: var(--3xl);
+  `}
+  ${media.smallUp`
+    font-size: var(--4xl);
+  `}
   line-height: calc(var(--6xl) * 0.82);
   margin: 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
@@ -59,7 +90,8 @@ export default function Intro() {
             {" "}
             product designer and develope
           </Mark>
-          r from Budapest, striving to improve human lives through technology.
+          r driven by the vision of software improving human lives, currently
+          honing user experience at <a href="https://kinja.com/">kinja</a>.
         </IntoParagraph>
       </IntroText>
     </IntroContainer>
