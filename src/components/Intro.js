@@ -19,7 +19,7 @@ export const IntroContainer = styled(Section)`
   `}
 
   ${media.smallUp`
-    height: calc(100vh - (2 * (var(--5xl) + var(--l))));
+    height: calc(100vh - (2 * (var(--4xl) + var(--l))));
   `}
 
   ${media.mediumUp`
@@ -37,8 +37,16 @@ const DesktopHeadshot = styled(Img)`
     margin-bottom: var(--s);
   `}
   ${media.mediumUp`
-    grid-column: 1 / 4;
-    width: 90%;
+
+  `}
+  ${media.mediumOnly`
+    grid-column: 1 / 3;
+    width: 100%;
+  `}
+  ${media.largeUp`
+    grid-column: 1 / 5;
+    width: 100%;
+    grid-row: 1;
   `}
 `
 const IntroText = styled.div`
@@ -48,8 +56,18 @@ const IntroText = styled.div`
   ${media.smallOnly`
     grid-column: 1 / 8;
   `}
-  ${media.mediumUp`
-    grid-column: 4 / 11;
+  ${media.mediumOnly`
+    grid-column: 3 / 10;
+    margin-left: var(--s);
+  `}
+  ${media.largeUp`
+    grid-column: 4 / 12;
+    margin-left: var(--s);
+    grid-row: 1;
+    z-index: 2;
+    background: var(--white);
+    border-radius: var(--s);
+    padding: var(--xl) var(--xxl) var(--xxl) var(--xxl);
   `}
 `
 
@@ -58,17 +76,18 @@ const IntoHeading = styled.h1`
     font-size: var(--3xl);
   `}
   ${media.smallUp`
-    font-size: var(--4xl);
+    font-size: calc(var(--4xl) * 1.18);
   `}
-  line-height: calc(var(--6xl) * 0.82);
+  line-height: calc(var(--5xl) * 1.18);
   margin: 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
+  white-space: nowrap;
 `
 
 const IntoParagraph = styled.p`
   margin: 0;
-  font-size: calc(var(--xl) * 0.95);
-  line-height: calc(var(--4xl) * 0.78);
+  font-size: calc(var(--xl) * 1.1);
+  line-height: calc(var(--3xl) * 1.1);
 `
 
 export default function Intro() {
@@ -90,8 +109,7 @@ export default function Intro() {
             {" "}
             product designer and develope
           </Mark>
-          r driven by the vision of software improving human lives, currently
-          honing user experience at <a href="https://kinja.com/">kinja</a>.
+          r driven by the vision of software improving human lives.
         </IntoParagraph>
       </IntroText>
     </IntroContainer>

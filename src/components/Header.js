@@ -11,7 +11,7 @@ const HeaderElement = styled(Section)`
   `}
 
   ${media.smallUp`
-    margin-top: var(--5xl);
+    margin-top: var(--4xl);
     margin-bottom: ${props => (props.noMarginBottom ? 0 : "var(--xxl)")};
   `}
 `
@@ -21,7 +21,8 @@ const H3 = styled.h3`
   display: flex;
   justify-content: space-between;
   margin: 0;
-  font-variation-settings: "wght" var(--regular), "wdth" var(--narrow);
+  font-variation-settings: "wght" calc(var(--regular) + 50),
+    "wdth" var(--narrow);
 `
 
 const HeaderLink = styled(Link)`

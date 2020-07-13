@@ -165,12 +165,12 @@ const GlobalStyle = createGlobalStyle`
 			}
     }
     &:active {
-      color: var(--gray);
-      outline-color: var(--gray);
+      color: var(--black);
+      outline-color: var(--black);
 			outline: none;
 
 			svg {
-				fill: var(--gray);
+				fill: var(--black);
 			}
     }
 	}

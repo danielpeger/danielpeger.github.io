@@ -129,7 +129,7 @@ const Card = styled(Link)`
   &:active {
     svg,
     ${IconImg} {
-      filter: brightness(97%);
+      filter: brightness(100%);
     }
   }
 `
