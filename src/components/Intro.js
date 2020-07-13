@@ -19,7 +19,7 @@ export const IntroContainer = styled(Section)`
   `}
 
   ${media.smallUp`
-    height: calc(100vh - (2 * (var(--4xl) + var(--l))));
+    height: calc(100vh - var(--6xl));
   `}
 
   ${media.mediumUp`

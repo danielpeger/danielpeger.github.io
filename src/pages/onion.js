@@ -21,7 +21,6 @@ export default function Onion() {
         image={"/onionMetaImage.jpg"}
       />
       <GlobalStyle />
-      <Header />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.theonion.com/">

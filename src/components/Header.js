@@ -34,7 +34,6 @@ export default function Header({ noMarginBottom }) {
     <HeaderElement noMarginBottom={noMarginBottom}>
       <H3>
         <HeaderLink to="/">Daniel Péger</HeaderLink>
-        <span>✣</span>
       </H3>
     </HeaderElement>
   )

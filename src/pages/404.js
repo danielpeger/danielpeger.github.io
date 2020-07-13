@@ -10,7 +10,6 @@ export default function FourOFour() {
     <Root>
       <SEO />
       <GlobalStyle />
-      <Header noMarginBottom />
       <p>
         <strong>Oops, there's nothing at this URL</strong>
         <br />

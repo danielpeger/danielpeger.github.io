@@ -39,7 +39,6 @@ export default function Indexhu() {
         image={"/indexhuMetaImage.jpg"}
       />
       <GlobalStyle />
-      <Header />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">

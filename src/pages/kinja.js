@@ -20,7 +20,6 @@ export default function Kinja() {
         image={"/kinjaMetaImage.jpg"}
       />
       <GlobalStyle />
-      <Header />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://gawkermedia.github.io/kinja-components">

@@ -20,7 +20,6 @@ export default function Onion() {
         image={"/ccbpMetaImage.jpg"}
       />
       <GlobalStyle />
-      <Header />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.creativecodebudapest.com/">
