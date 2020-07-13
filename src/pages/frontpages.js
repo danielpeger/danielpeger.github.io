@@ -84,7 +84,6 @@ export default function Frontpages() {
               See the live Onion front page here
             </a>
           </p>
-          <Nav next="/kds" />
         </ProjectMain>
         <ProjectAside>
           <section>
@@ -118,6 +117,7 @@ export default function Frontpages() {
           </section>
         </ProjectAside>
       </ProjectSection>
+      <Nav next="/kds" />
     </Root>
   )
 }

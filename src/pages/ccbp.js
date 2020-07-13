@@ -66,7 +66,6 @@ export default function CCBP() {
             </a>
             .
           </p>
-          <Nav prev="/indexhu" />
         </ProjectMain>
         <ProjectAside>
           <section>
@@ -106,6 +105,7 @@ export default function CCBP() {
           </section>
         </ProjectAside>
       </ProjectSection>
+      <Nav prev="/indexhu" />
     </Root>
   )
 }

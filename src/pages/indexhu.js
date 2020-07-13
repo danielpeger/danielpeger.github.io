@@ -88,7 +88,6 @@ export default function Indexhu() {
               See Index for iOS in the App Store
             </a>
           </p>
-          <Nav prev="/kds" next="/ccbp" />
         </ProjectMain>
         <ProjectAside>
           <section>
@@ -119,6 +118,7 @@ export default function Indexhu() {
           </section>
         </ProjectAside>
       </ProjectSection>
+      <Nav prev="/kds" next="/ccbp" />
     </Root>
   )
 }

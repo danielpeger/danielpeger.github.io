@@ -62,7 +62,7 @@ export default function About() {
       <AboutMain>
         <h2>About Me</h2>
         <p>
-          My full name is Daniel Péger.{" "}
+          My full name is Daniel PÃ©ger.{" "}
           <Mark background={"/highlight/about.svg"}>I'm a generalist</Mark>. I
           love building useful and fun things, explaining ideas, making sense of
           complexity.{" "}

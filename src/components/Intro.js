@@ -9,76 +9,70 @@ import Mark from "../components/Mark"
 export const IntroContainer = styled(Section)`
   box-sizing: border-box;
   min-height: calc(var(--4xl) * 5);
-
-  ${media.xSmallOnly`
-    height: 66vh;
-  `}
+  place-items: end;
+  place-content: center;
 
   ${media.smallDown`
-    place-content: center;
+    margin-top: var(--5xl);
+    margin-bottom: var(--5xl);
   `}
-
-  ${media.smallUp`
-    height: calc(100vh - var(--6xl));
-  `}
-
   ${media.mediumUp`
-    place-items: end;
-    place-content: center;
+    height: calc(100vh - var(--6xl));
   `}
 `
 
 const DesktopHeadshot = styled(Img)`
+  width: 100%;
+
   ${media.xSmallOnly`
-    display:none;
+    grid-column: 1 / 3;
+    margin-bottom: var(--3xs);
   `}
   ${media.smallOnly`
     grid-column: 1 / 3;
-    width: 100%;
     margin-bottom: var(--s);
   `}
   ${media.mediumUp`
-
-  `}
-  ${media.mediumOnly`
-    grid-column: 1 / 3;
-    width: 100%;
-  `}
-  ${media.largeUp`
     grid-column: 1 / 5;
-    width: 100%;
     grid-row: 1;
   `}
 `
 const IntroText = styled.div`
-  ${media.xSmallOnly`
+  ${media.smallDown`
     grid-column: 1 / -1;
   `}
-  ${media.smallOnly`
-    grid-column: 1 / 8;
-  `}
   ${media.mediumOnly`
-    grid-column: 3 / 10;
-    margin-left: var(--s);
+    grid-column: 4 / -1;
+    grid-row: 1;
+    z-index: 2;
+    background: var(--white);
+    border-radius: var(--xxs) 0 0 0;
+    padding: var(--m) var(--l) 0 var(--l);
   `}
   ${media.largeUp`
     grid-column: 4 / 12;
     grid-row: 1;
     z-index: 2;
     background: var(--white);
-    border-radius: var(--s) 0 0 0;
-    padding: var(--l) var(--xxl) 0 var(--xxl);
+    border-radius: var(--xs) 0 0 0;
+    padding: var(--xl) var(--xxl) 0 var(--xxl);
   `}
 `
 
 const IntoHeading = styled.h1`
   ${media.xSmallOnly`
     font-size: var(--3xl);
+    line-height: calc(var(--4xl) * 1.18);
   `}
   ${media.smallUp`
     font-size: calc(var(--4xl) * 1.18);
+    line-height: calc(var(--5xl) * 1.18);
   `}
-  line-height: calc(var(--5xl) * 1.18);
+  ${media.mediumOnly`
+    font-size: calc(var(--4xl) * 1.07);
+    line-height: calc(var(--5xl) * 1.07);
+  `}
+  
   margin: 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
   white-space: nowrap;
@@ -86,8 +80,22 @@ const IntoHeading = styled.h1`
 
 const IntoParagraph = styled.p`
   margin: 0;
-  font-size: calc(var(--xl) * 1.1);
-  line-height: calc(var(--3xl) * 1.07);
+  ${media.xSmallOnly`
+    font-size: var(--l);
+    line-height: var(--xxl);
+  `}
+  ${media.smallOnly`
+    font-size: calc(var(--xl) * 1.04);
+    line-height: calc(var(--3xl) * 1.02);
+  `}
+  ${media.mediumOnly`
+    font-size: calc(var(--xl) * 1.04);
+    line-height: calc(var(--3xl) * 1.02);
+  `}
+  ${media.largeUp`
+    font-size: calc(var(--xl) * 1.1);
+    line-height: calc(var(--3xl) * 1.07);
+  `}
 `
 
 export default function Intro() {

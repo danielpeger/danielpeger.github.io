@@ -88,7 +88,6 @@ export default function Kinja() {
               See the Kinja Storybook live here
             </a>
           </p>
-          <Nav prev="/frontpages" next="/indexhu" />
         </ProjectMain>
         <ProjectAside>
           <section>
@@ -115,6 +114,7 @@ export default function Kinja() {
           </section>
         </ProjectAside>
       </ProjectSection>
+      <Nav prev="/frontpages" next="/indexhu" />
     </Root>
   )
 }

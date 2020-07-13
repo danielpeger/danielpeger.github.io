@@ -62,7 +62,8 @@ const Section = styled.section`
       margin-left: var(--5xl);
     `}
     ${media.mediumOnly`
-      grid-column: 9 / -1;
+      grid-column: 8 / -1;
+      margin-left: var(--5xl);
     `}
     ${media.smallDown`
       grid-column: 1 / -1;
