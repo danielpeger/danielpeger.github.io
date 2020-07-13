@@ -8,15 +8,15 @@ import Mark from "../components/Mark"
 
 export const IntroContainer = styled(Section)`
   box-sizing: border-box;
-  min-height: calc(var(--4xl) * 5);
   place-items: end;
   place-content: center;
 
-  ${media.smallDown`
+  ${media.xSmallOnly`
     margin-top: var(--5xl);
     margin-bottom: var(--5xl);
   `}
-  ${media.mediumUp`
+  ${media.smallUp`
+    min-height: calc(var(--4xl) * 5);
     height: calc(100vh - var(--6xl));
   `}
 `
@@ -25,8 +25,7 @@ const DesktopHeadshot = styled(Img)`
   width: 100%;
 
   ${media.xSmallOnly`
-    grid-column: 1 / 3;
-    margin-bottom: var(--3xs);
+    display: none;
   `}
   ${media.smallOnly`
     grid-column: 1 / 3;
@@ -61,21 +60,27 @@ const IntroText = styled.div`
 
 const IntoHeading = styled.h1`
   ${media.xSmallOnly`
-    font-size: var(--3xl);
-    line-height: calc(var(--4xl) * 1.18);
+    font-size: calc(var(--4xl) * 1.18);
+    line-height: var(--5xl);
+    margin-bottom: var(--4xs);
+    span {
+      display: inline-block;
+    }
   `}
   ${media.smallUp`
     font-size: calc(var(--4xl) * 1.18);
     line-height: calc(var(--5xl) * 1.18);
+    white-space: nowrap;
   `}
   ${media.mediumOnly`
     font-size: calc(var(--4xl) * 1.07);
     line-height: calc(var(--5xl) * 1.07);
+    white-space: nowrap;
   `}
   
   margin: 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
-  white-space: nowrap;
+
 `
 
 const IntoParagraph = styled.p`
@@ -110,14 +115,16 @@ export default function Intro() {
     <IntroContainer>
       <DesktopHeadshot fluid={headshotDesktop.node.childImageSharp.fluid} />
       <IntroText>
-        <IntoHeading>Hello friend, I'm Dani</IntoHeading>
+        <IntoHeading>
+          <span>Hello friend,</span> <span>I'm Dani</span>
+        </IntoHeading>
         <IntoParagraph>
           a
           <Mark background={"/highlight/intro.svg"}>
             {" "}
             product designer and develope
           </Mark>
-          r driven by the vision of software improving human lives.
+          r striving to improve human lives through software.
         </IntoParagraph>
       </IntroText>
     </IntroContainer>
