@@ -2,7 +2,7 @@ import React from "react"
 import { Link } from "gatsby"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
-import Header from "../components/Header"
+import Nav from "../components/Nav"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 export default function FourOFour() {

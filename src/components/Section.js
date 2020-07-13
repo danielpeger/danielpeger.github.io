@@ -58,7 +58,8 @@ const Section = styled.section`
 
   > aside {
     ${media.largeUp`
-      grid-column: 10 / 13;
+      grid-column: 9 / 13;
+      margin-left: var(--5xl);
     `}
     ${media.mediumOnly`
       grid-column: 9 / -1;

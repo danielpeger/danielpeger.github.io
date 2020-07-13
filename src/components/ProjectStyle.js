@@ -3,9 +3,8 @@ import media from "../utils/media"
 import Section from "./Section"
 
 export const ProjectSection = styled(Section)`
-  margin-top: var(--6xl);
   ${media.mediumUp`
-
+    margin-top: var(--xl);
     margin-bottom: calc(2 * var(--5xl));
   `}
 `

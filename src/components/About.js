@@ -62,8 +62,9 @@ export default function About() {
       <AboutMain>
         <h2>About Me</h2>
         <p>
+          My full name is Daniel PÈger.{" "}
           <Mark background={"/highlight/about.svg"}>I'm a generalist</Mark>. I
-          love building useful or fun things, explaining ideas, making sense of
+          love building useful and fun things, explaining ideas, making sense of
           complexity.{" "}
           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
@@ -71,15 +72,15 @@ export default function About() {
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
           <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
-          the people who inspire me the most. I work to see potentials in
-          humanity actualized, envisioning a world where technology expands our
-          minds instead of slowing us down.
+          the people who inspire me the most. I work to see humanity's
+          potentials actualized, envisioning a world where technology expands
+          our minds instead of slowing us down.
         </p>
         <p>
           I live in Budapest, Hungary. I studied business here and in Dublin,
           then went on to learn to code at a software startup. Since 2016 I've
           been in the media industry desigining, prototyping and testing tools
-          and experiences that enhance journalists relationships with their
+          and experiences that enhance journalists' relationships with their
           readers.
         </p>
         <p>
@@ -87,7 +88,7 @@ export default function About() {
           cinema or in a swimming pool.
         </p>
         <p>
-          I am currently open to full-time remote positions.{" "}
+          I'm currently open to full-time remote positions.{" "}
           <a href="/DanielPeger.pdf">See my resum√© here</a>, and don't hesitate
           to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
           a problem I can help you solve.

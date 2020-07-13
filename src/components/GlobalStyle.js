@@ -8,7 +8,7 @@ export const Root = styled.main`
 	/* Colors */
 	--black: #000;
 	--darkgray: #48453C;
-	--gray: #7D7B76;
+	--gray: #626058;
 	--lightgray: #E6E4E1;
 	--white: #fff;
 	--highlight: #F7DF63;
@@ -111,7 +111,8 @@ const GlobalStyle = createGlobalStyle`
 
 	p,
 	ul,
-	ol {
+	ol,
+	li {
 		line-height: var(--xl);
 		font-size: var(--m);
 		margin-top: 0;
@@ -155,7 +156,16 @@ const GlobalStyle = createGlobalStyle`
 			outline-style: dashed;
 			outline-width: 3px;
     }
-		&:visited,
+
+		&:visited {
+      color: var(--gray);
+      outline-color: var(--gray);
+
+			svg {
+				fill: var(--gray);
+			}
+		}
+
     &:hover {
       color: var(--darkgray);
       outline-color: var(--darkgray);
@@ -164,6 +174,7 @@ const GlobalStyle = createGlobalStyle`
 				fill: var(--darkgray);
 			}
     }
+
     &:active {
       color: var(--black);
       outline-color: var(--black);
@@ -173,6 +184,18 @@ const GlobalStyle = createGlobalStyle`
 				fill: var(--black);
 			}
     }
+
+		&[disabled] {
+			color: var(--lightgray);
+      outline-color: var(--lightgray);
+			outline: none;
+			pointer-events: none;
+			cursor: default;
+
+			svg {
+				fill: var(--lightgray);
+			}
+		}
 	}
 
 	@media print {

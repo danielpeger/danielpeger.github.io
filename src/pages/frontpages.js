@@ -1,7 +1,7 @@
 import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
-import Header from "../components/Header"
+import Nav from "../components/Nav"
 import Carousel from "../components/Carousel"
 import {
   ProjectSection,
@@ -12,15 +12,16 @@ import {
 import LinkArrow from "../../static/icon/linkArrow.svg"
 import Mark from "../components/Mark"
 
-export default function Onion() {
+export default function Frontpages() {
   return (
     <Root>
       <SEO
-        title={`The Onion Front Page - Daniel Péger`}
+        title={`Making Kinja Front Pages Modular - Daniel Péger`}
         pathname={"onion"}
         image={"/onionMetaImage.jpg"}
       />
       <GlobalStyle />
+      <Nav />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.theonion.com/">
@@ -30,13 +31,13 @@ export default function Onion() {
         <ProjectMain>
           <Carousel assetFolder="onion" color="#029254"></Carousel>
           <p>
-            <a href="https://www.theonion.com/">The Onion</a> runs on{" "}
-            <a href="https://kinja.com/">Kinja</a>, the CMS also home to{" "}
-            <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
+            <a href="https://kinja.com/">Kinja</a> is the publishing platform
+            powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
+            <a href="https://www.theonion.com/">The Onion</a>,{" "}
             <a href="https://jezebel.com/">Jezebel</a>,{" "}
             <a href="https://kotaku.com/">Kotaku</a>,{" "}
             <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
-            sites. Together these brands reach around{" "}
+            sites. Together Kinja brands reach around{" "}
             <em>100 million unique readers a month.</em> Kinja started out in
             2004 as a blogging engine with reverse-chronological feeds. Today
             most publications on the platform have evolved from blogs to
@@ -83,6 +84,7 @@ export default function Onion() {
               See the live Onion front page here
             </a>
           </p>
+          <Nav next="/kds" />
         </ProjectMain>
         <ProjectAside>
           <section>

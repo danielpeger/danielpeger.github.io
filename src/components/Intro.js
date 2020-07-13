@@ -23,7 +23,8 @@ export const IntroContainer = styled(Section)`
   `}
 
   ${media.mediumUp`
-    place-items: center start;
+    place-items: end;
+    place-content: center;
   `}
 `
 
@@ -62,12 +63,11 @@ const IntroText = styled.div`
   `}
   ${media.largeUp`
     grid-column: 4 / 12;
-    margin-left: var(--s);
     grid-row: 1;
     z-index: 2;
     background: var(--white);
-    border-radius: var(--s);
-    padding: var(--xl) var(--xxl) var(--xxl) var(--xxl);
+    border-radius: var(--s) 0 0 0;
+    padding: var(--l) var(--xxl) 0 var(--xxl);
   `}
 `
 
@@ -87,7 +87,7 @@ const IntoHeading = styled.h1`
 const IntoParagraph = styled.p`
   margin: 0;
   font-size: calc(var(--xl) * 1.1);
-  line-height: calc(var(--3xl) * 1.1);
+  line-height: calc(var(--3xl) * 1.07);
 `
 
 export default function Intro() {
@@ -102,7 +102,7 @@ export default function Intro() {
     <IntroContainer>
       <DesktopHeadshot fluid={headshotDesktop.node.childImageSharp.fluid} />
       <IntroText>
-        <IntoHeading>Hello friend! I'm Dani,</IntoHeading>
+        <IntoHeading>Hello friend, I'm Dani</IntoHeading>
         <IntoParagraph>
           a
           <Mark background={"/highlight/intro.svg"}>

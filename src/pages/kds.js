@@ -1,7 +1,7 @@
 import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
-import Header from "../components/Header"
+import Nav from "../components/Nav"
 import Carousel from "../components/Carousel"
 import {
   ProjectSection,
@@ -20,6 +20,7 @@ export default function Kinja() {
         image={"/kinjaMetaImage.jpg"}
       />
       <GlobalStyle />
+      <Nav />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://gawkermedia.github.io/kinja-components">
@@ -87,6 +88,7 @@ export default function Kinja() {
               See the Kinja Storybook live here
             </a>
           </p>
+          <Nav prev="/frontpages" next="/indexhu" />
         </ProjectMain>
         <ProjectAside>
           <section>

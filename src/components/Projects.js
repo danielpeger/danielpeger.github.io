@@ -146,12 +146,12 @@ export default function Projects() {
     <ProjectsSection>
       <Heading>Projects I'm Most Proud Of</Heading>
       <List>
-        <Card to="/onion">
+        <Card to="/frontpages">
           <Onion />
           <OnionMobile className="mobile" />
           <h3>Making Kinja Front Pages Modular</h3>
         </Card>
-        <Card to="/kinja">
+        <Card to="/kds">
           <Kinja />
           <KinjaMobile className="mobile" />
           <h3>Shaping Kinja’s Product Language</h3>

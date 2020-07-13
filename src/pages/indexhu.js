@@ -3,7 +3,7 @@ import styled from "styled-components"
 import media from "../utils/media"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
-import Header from "../components/Header"
+import Nav from "../components/Nav"
 import Carousel from "../components/Carousel"
 import {
   ProjectSection,
@@ -39,6 +39,7 @@ export default function Indexhu() {
         image={"/indexhuMetaImage.jpg"}
       />
       <GlobalStyle />
+      <Nav />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">
@@ -87,6 +88,7 @@ export default function Indexhu() {
               See Index for iOS in the App Store
             </a>
           </p>
+          <Nav prev="/kds" next="/ccbp" />
         </ProjectMain>
         <ProjectAside>
           <section>
