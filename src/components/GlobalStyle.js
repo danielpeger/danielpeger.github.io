@@ -86,8 +86,8 @@ const GlobalStyle = createGlobalStyle`
 			margin-bottom: var(--l);
 		`}
 		${media.smallUp`
-			font-size: var(--xxl);
-			line-height: var(--4xl);
+			font-size: var(--3xl);
+			line-height: var(--5xl);
 			margin-bottom: var(--xxl);
 		`}
 	}

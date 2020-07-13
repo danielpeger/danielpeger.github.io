@@ -15,7 +15,7 @@ export default function Onion() {
   return (
     <Root>
       <SEO
-        title={`Creative Code Budapest - Daniel Péger`}
+        title={`Organizing Creative Code Budapest - Daniel Péger`}
         pathname={"ccbp"}
         image={"/ccbpMetaImage.jpg"}
       />
@@ -23,7 +23,7 @@ export default function Onion() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.creativecodebudapest.com/">
-            Creative Code Budapest <LinkArrow />
+            Organizing Creative Code Budapest <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>

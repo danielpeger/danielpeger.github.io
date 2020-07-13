@@ -34,7 +34,7 @@ export default function Indexhu() {
   return (
     <Root>
       <SEO
-        title={`Index for iOS - Daniel Péger`}
+        title={`Refreshing Index for iOS - Daniel Péger`}
         pathname={"indexhu"}
         image={"/indexhuMetaImage.jpg"}
       />
@@ -42,7 +42,7 @@ export default function Indexhu() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">
-            Index for iOS <LinkArrow css="margin-bottom: 4px;" />
+            Refreshing Index for iOS <LinkArrow css="margin-bottom: 4px;" />
           </a>
         </ProjectTitle>
         <ProjectMain>

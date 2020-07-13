@@ -15,7 +15,7 @@ export default function Kinja() {
   return (
     <Root>
       <SEO
-        title={`Kinja Design System - Daniel Péger`}
+        title={`Shaping Kinja’s Product Language - Daniel Péger`}
         pathname={"kinja"}
         image={"/kinjaMetaImage.jpg"}
       />
@@ -23,7 +23,7 @@ export default function Kinja() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://gawkermedia.github.io/kinja-components">
-            Kinja Design System <LinkArrow />
+            Shaping Kinja’s Product Language <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>
