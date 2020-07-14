@@ -26,9 +26,9 @@ export const Root = styled.main`
 	/* Sizes */
 	${media.xSmallOnly`--m: 16px;`}
 	${media.smallOnly`--m: 19px;`}
-	${media.mediumOnly`--m: 21px;`}
-	${media.largeOnly`--m: 22px;`}
-	${media.xLargeOnly`--m: 24px;`}
+	${media.mediumOnly`--m: 20px;`}
+	${media.largeOnly`--m: 21px;`}
+	${media.xLargeOnly`--m: 23px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});

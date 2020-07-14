@@ -12,6 +12,9 @@ const NavElement = styled(Section)`
           ${media.smallDown`
       margin-bottom: var(--6xl);
     `}
+          ${media.mediumUp`
+      margin-bottom: var(--xxl);
+    `}
         `
       : css`
           ${media.xSmallOnly`
