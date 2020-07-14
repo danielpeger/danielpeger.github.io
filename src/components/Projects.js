@@ -12,11 +12,11 @@ import CCBPMobile from "../assets/project-icons/ccbpMobile.svg"
 import OnionMobile from "../assets/project-icons/onionMobile.svg"
 
 const ProjectsSection = styled(Section)`
-  ${media.xSmallOnly`
+  ${media.smallDown`
     margin-bottom: var(--6xl);
   `}
-  ${media.smallUp`
-    margin-bottom: var(--6xl);
+  ${media.mediumUp`
+    margin-bottom: var(--7xl);
   `}
 `
 
