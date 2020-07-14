@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 3" viewBox="0 0 45 45">
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" aria-label="Group 3" viewBox="0 0 45 45">
 	<defs>
-		<path id="indexmobile-a" d="M1.5 0h42a1.47 1.47 0 0 1 1.48 1.5l-.55 41.45a1.48 1.48 0 0 1-1.48 1.46h-24.3l-17.11.54a1.47 1.47 0 0 1-1.52-1.49L.3 17.5v-.04L.03 1.5A1.47 1.47 0 0 1 1.5 0z"/>
+		<radialGradient id="indexmobile-a" cx="50%" cy="0%" r="100%" fx="50%" fy="0%">
+			<stop offset="0%" stop-color="#FFBC58"/>
+			<stop offset="100%" stop-color="#FF9256"/>
+		</radialGradient>
 	</defs>
 	<g fill="none" fill-rule="evenodd">
-		<mask id="indexmobile-b" fill="#fff">
-			<use xlink:href="#indexmobile-a"/>
-		</mask>
-		<use fill="#F0F0F0" xlink:href="#indexmobile-a"/>
-		<path fill="#F90" fill-rule="nonzero" d="M18 10h9.9v4.9H18z" mask="url(#indexmobile-b)"/>
-		<path fill="#000" fill-rule="nonzero" d="M18 17.1h9.9v18.2H18z" mask="url(#indexmobile-b)"/>
+		<path fill="url(#indexmobile-a)" d="M6.59 0h31.85a6.47 6.47 0 0 1 6.47 6.56l-.42 31.46a6.47 6.47 0 0 1-6.47 6.39H18.73a5 5 0 0 0-.16 0l-11.82.38a6.47 6.47 0 0 1-6.68-6.55L.3 17.56v-.18L.1 6.58A6.47 6.47 0 0 1 6.6 0z"/>
+		<path fill="#FFF" fill-rule="nonzero" d="M18 10h9.9v4.9H18zm0 7.1h9.9v18.2H18z"/>
 	</g>
 </svg>

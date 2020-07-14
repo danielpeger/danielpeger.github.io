@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 6" viewBox="0 0 45 45">
 	<defs>
-		<path id="ccbpmobile-a" d="M1.82.02L21.06.3l22.1-.28c.7-.01 1.27.54 1.29 1.24L45 28.72l-.53 15.01c-.03.7-.61 1.25-1.31 1.23l-7.97-.26-33.33.3a1.27 1.27 0 0 1-1.28-1.3l.03-11.2L0 16.88.53 1.24C.56.55 1.13 0 1.83.02z"/>
+		<path id="ccbpmobile-a" d="M5.74.07L21 .3a4 4 0 0 0 .11 0L39.2.07a5.27 5.27 0 0 1 5.34 5.16L45 28.61a4 4 0 0 1 0 .22l-.41 11.56a4.63 4.63 0 0 1-4.78 4.46l-4.54-.14a4 4 0 0 0-.16 0l-29.2.24a5.27 5.27 0 0 1-5.32-5.28l.02-7.08a4 4 0 0 0 0-.16L0 17.03v-.3L.4 5.17A5.27 5.27 0 0 1 5.74.07z"/>
 	</defs>
 	<g fill="none" fill-rule="evenodd">
 		<mask id="ccbpmobile-b" fill="#fff">

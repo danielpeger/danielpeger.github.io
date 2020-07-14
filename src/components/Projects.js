@@ -13,10 +13,10 @@ import OnionMobile from "../assets/project-icons/onionMobile.svg"
 
 const ProjectsSection = styled(Section)`
   ${media.xSmallOnly`
-    margin-bottom: var(--5xl);
+    margin-bottom: var(--6xl);
   `}
   ${media.smallUp`
-    margin-bottom: var(--7xl);
+    margin-bottom: var(--6xl);
   `}
 `
 
@@ -64,9 +64,9 @@ const Card = styled(Link)`
     align-items: center;
     grid-column: 1 / -1;
     &:not(:last-child) {
-      padding-bottom: var(--3xs);
+      padding-bottom: var(--xxs);
       border-bottom: 1px solid var(--lightgray);
-      margin-bottom: var(--3xs);
+      margin-bottom: var(--xxs);
     }
 
     svg {

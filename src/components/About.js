@@ -1,4 +1,5 @@
 import React from "react"
+import { useStaticQuery, graphql } from "gatsby"
 import styled from "styled-components"
 import media, { breakpoints } from "../utils/media"
 import Img from "gatsby-image"
@@ -12,10 +13,10 @@ import Linkedin from "../../static/icon/linkedin.svg"
 const AboutSection = styled(Section)`
   grid-auto-flow: dense;
   ${media.xSmallOnly`
-    margin-bottom: calc(2 * var(--5xl));
+    margin-bottom: var(--7xl);
   `}
   ${media.smallUp`
-    margin-bottom: calc(2 * var(--6xl));
+    margin-bottom: var(--7xl);
   `}
 `
 
@@ -27,7 +28,13 @@ const AboutMain = styled.main`
 `
 
 const AboutAside = styled.aside`
-  ${media.smallDown`
+  ${media.xSmallOnly`
+    display: contents;
+    section {
+      grid-column: 1 / 3;
+    }
+  `}
+  ${media.smallOnly`
     display: flex;
     justify-content: space-between;
     section:last-of-type {
@@ -56,7 +63,22 @@ const AnchorWithIcon = styled.a`
   }
 `
 
+const MobileHeadshotContainer = styled.div`
+  ${media.xSmallOnly`
+    padding-right: var(--s);
+    grid-column: 3 / 5;
+    grid-row: span 10;
+  `}
+  ${media.smallUp`
+    display: none;
+  `}
+`
+
 export default function About() {
+  const headshots = useStaticQuery(query)
+  const headshotMobile = headshots.allFile.edges.find(
+    headshot => headshot.node.name === "mobile"
+  )
   return (
     <AboutSection>
       <AboutMain>
@@ -95,6 +117,9 @@ export default function About() {
         </p>
       </AboutMain>
       <AboutAside>
+        <MobileHeadshotContainer>
+          <Img fluid={headshotMobile.node.childImageSharp.fluid} />
+        </MobileHeadshotContainer>
         <section>
           <h3>Contact</h3>
           <ul>
@@ -133,3 +158,20 @@ export default function About() {
     </AboutSection>
   )
 }
+
+const query = graphql`
+  query {
+    allFile(filter: { relativePath: { regex: "/headshot/" } }) {
+      edges {
+        node {
+          name
+          childImageSharp {
+            fluid(maxWidth: 350) {
+              ...GatsbyImageSharpFluid_withWebp
+            }
+          }
+        }
+      }
+    }
+  }
+`

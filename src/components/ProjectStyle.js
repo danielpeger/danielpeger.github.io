@@ -35,14 +35,15 @@ export const ProjectAside = styled.aside`
     background-position: top center;
   `} */
 
+  ${media.smallDown`
+    margin-bottom: var(--4xl);
+  `}
+
   section {
     ${media.smallDown`
       display: flex;
       align-items: baseline;
     `}
-    &:not(:last-child) {
-      margin-bottom: var(--xxl);
-    }
   }
 
   h3 {

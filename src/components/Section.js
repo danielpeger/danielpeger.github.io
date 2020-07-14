@@ -39,13 +39,13 @@ const Section = styled.section`
     ${media.xSmallOnly`
 		  grid-column: 1 / -1;
       &:not(:last-child) {
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--6xl)")};
       }
     `}
     ${media.smallOnly`
       grid-column: 1 / 9;
       &:not(:last-child) {
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--7xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--6xl)")};
       }
     `}
     ${media.mediumOnly`
@@ -74,7 +74,7 @@ const Section = styled.section`
         margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
       `}
       ${media.smallDown`
-        margin-bottom: ${props => (props.project ? "var(--l)" : "var(--5xl)")};
+        margin-bottom: ${props => (props.project ? "var(--s)" : "var(--5xl)")};
       `}
     }
 

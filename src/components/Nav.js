@@ -1,20 +1,28 @@
 import React from "react"
-import styled from "styled-components"
+import styled, { css } from "styled-components"
 import media from "../utils/media"
 import { Link } from "gatsby"
 import Section from "./Section"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 const NavElement = styled(Section)`
-  ${media.xSmallOnly`
-    margin-top: var(--xl);
-    margin-bottom: var(--xl);
-  `}
-
-  ${media.smallUp`
-    margin-top: var(--4xl);
-    margin-bottom: var(--xxl);
-  `}
+  ${props =>
+    props.project
+      ? css`
+          ${media.smallDown`
+      margin-bottom: var(--6xl);
+    `}
+        `
+      : css`
+          ${media.xSmallOnly`
+      margin-top: var(--xl);
+      margin-bottom: var(--xl);
+    `}
+          ${media.smallUp`
+      margin-top: var(--4xl);
+      margin-bottom: var(--xxl);
+    `}
+        `}
 `
 
 const H3 = styled.h3`
@@ -22,7 +30,7 @@ const H3 = styled.h3`
   display: flex;
   justify-content: space-between;
   margin: 0;
-  font-variation-settings: "wght" calc(var(--regular) + 50),
+  font-variation-settings: "wght" calc(var(--regular) + 100),
     "wdth" var(--narrow);
 `
 
@@ -40,9 +48,9 @@ const StyledArrowLeft = styled(ArrowLeft)`
   transform: scale(0.8);
 `
 
-export default function Nav({ prev, next }) {
+export default function Nav({ prev, next, className }) {
   return (
-    <NavElement>
+    <NavElement className={className} project={prev || next}>
       <H3>
         {prev || next ? (
           <>

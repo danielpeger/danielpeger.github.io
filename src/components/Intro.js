@@ -12,12 +12,12 @@ export const IntroContainer = styled(Section)`
   place-content: center;
 
   ${media.xSmallOnly`
-    margin-top: var(--5xl);
-    margin-bottom: var(--5xl);
+    margin-top: 40vh;
+    margin-bottom: var(--6xl);
   `}
   ${media.smallUp`
     min-height: calc(var(--4xl) * 5);
-    height: calc(100vh - var(--6xl));
+    height: calc(100vh - var(--6xl) - var(--xl));
   `}
 `
 
@@ -54,7 +54,7 @@ const IntroText = styled.div`
     z-index: 2;
     background: var(--white);
     border-radius: var(--xs) 0 0 0;
-    padding: var(--xl) var(--xxl) 0 var(--xxl);
+    padding: var(--l) var(--xl) 0 var(--xl);
   `}
 `
 
@@ -62,7 +62,7 @@ const IntoHeading = styled.h1`
   ${media.xSmallOnly`
     font-size: calc(var(--4xl) * 1.18);
     line-height: var(--5xl);
-    margin-bottom: var(--4xs);
+    margin-bottom: var(--xxs);
     span {
       display: inline-block;
     }
@@ -99,15 +99,12 @@ const IntoParagraph = styled.p`
   `}
   ${media.largeUp`
     font-size: calc(var(--xl) * 1.1);
-    line-height: calc(var(--3xl) * 1.07);
+    line-height: calc(var(--3xl) * 1.05);
   `}
 `
 
 export default function Intro() {
   const headshots = useStaticQuery(query)
-  const headshotMobile = headshots.allFile.edges.find(
-    headshot => headshot.node.name === "mobile"
-  )
   const headshotDesktop = headshots.allFile.edges.find(
     headshot => headshot.node.name === "desktop"
   )

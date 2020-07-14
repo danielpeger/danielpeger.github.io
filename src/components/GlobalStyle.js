@@ -115,8 +115,10 @@ const GlobalStyle = createGlobalStyle`
 	li {
 		line-height: var(--xl);
 		font-size: var(--m);
-		margin-top: 0;
-		margin-bottom: var(--s);
+		margin: 0;
+		&:not(:last-child) {
+			margin-bottom: var(--s);
+		}
 	}
 
 	small {
