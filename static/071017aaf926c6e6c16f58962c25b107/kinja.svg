@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="kinja" viewBox="0 0 177 177">
+	<defs>
+		<radialGradient id="kinja-b" cx="5.6%" cy="1.5%" r="106.3%" fx="5.6%" fy="1.5%">
+			<stop offset="0%" stop-color="#F3BCF4"/>
+			<stop offset="100%" stop-color="#D99BF0"/>
+		</radialGradient>
+		<path id="kinja-a" d="M5.34 1.81C19.82.61 37.06 0 57.06 0 78.79 0 116.8.71 171.1 2.14a5.82 5.82 0 0 1 5.66 6.05c-1.4 34.91-2.09 61.68-2.09 80.31 0 18.65.7 46.13 2.1 82.45a5.82 5.82 0 0 1-5.82 6.05H5.82A5.82 5.82 0 0 1 0 171.18V7.62a5.82 5.82 0 0 1 5.34-5.8z"/>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="kinja-c" fill="#fff">
+			<use xlink:href="#kinja-a"/>
+		</mask>
+		<use fill="url(#kinja-b)" xlink:href="#kinja-a"/>
+		<g mask="url(#kinja-c)" opacity=".9">
+			<g transform="translate(10 27)">
+				<g transform="rotate(-1 4998.3 -3092.7)">
+					<rect width="86.2" height="30.2" fill="#83469B" fill-rule="nonzero" rx="15.1"/>
+					<path fill="#E0A3F4" d="M44 22.03a1.28 1.28 0 0 1-1.81 0l-6.14-6.22a4.67 4.67 0 0 1 0-6.6 4.61 4.61 0 0 1 6.6 0l.45.47.45-.46a4.61 4.61 0 0 1 6.6 0 4.7 4.7 0 0 1 0 6.6l-5.27 5.32-.87.89z" opacity=".9"/>
+				</g>
+				<g transform="rotate(5 1.8 156.4)">
+					<rect width="128.2" height="31.9" fill="#FBDDFF" fill-rule="nonzero" rx="2.6"/>
+					<path fill="#82459A" fill-rule="nonzero" d="M24.92 7.67a2.58 2.58 0 0 1 2.58 2.58v12.06a2.58 2.58 0 0 1-2.58 2.58H12.86a2.58 2.58 0 0 1-2.58-2.58V10.25a2.58 2.58 0 0 1 2.58-2.58h12.06zm88.23 5.39a.43.43 0 0 1 .63.58l-4.73 5.17a.43.43 0 0 1-.64 0l-4.73-5.17a.43.43 0 1 1 .63-.58l4.42 4.82z"/>
+				</g>
+				<path fill="#F9F9F9" fill-rule="nonzero" d="M97.65 62.04c1.19-.06 2.2.84 2.26 2.04l.91 17.35a2.15 2.15 0 0 1-2.03 2.26l-36.17 1.9-4.39 4.55-4.84-4.07-38.18 2a2.15 2.15 0 0 1-2.27-2.04l-.9-17.34a2.15 2.15 0 0 1 2.03-2.27l83.58-4.38z"/>
+				<path fill="#8D4FA4" fill-rule="nonzero" d="M62.07 62.62a12.1 12.1 0 0 1-12-12.21 12.1 12.1 0 0 1 12.41-11.79 12.1 12.1 0 0 1 12 12.21 12.1 12.1 0 0 1-12.41 11.79zm25.6-1.74a9.9 9.9 0 0 1-9.81-9.99A9.9 9.9 0 0 1 88 41.25a9.9 9.9 0 0 1 9.81 10 9.9 9.9 0 0 1-10.15 9.63zm23.24.41a9.9 9.9 0 0 1-9.81-10 9.9 9.9 0 0 1 10.15-9.63 9.9 9.9 0 0 1 9.81 9.99 9.9 9.9 0 0 1-10.15 9.64z"/>
+				<path fill="#F9D9FD" fill-rule="nonzero" d="M16.34 120.83l-.04-2 137.38-2.4.04 2z"/>
+			</g>
+		</g>
+	</g>
+</svg>

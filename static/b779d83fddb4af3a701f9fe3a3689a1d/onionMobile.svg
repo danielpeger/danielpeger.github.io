@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" aria-label="Group 3" viewBox="0 0 45 45">
+	<defs>
+		<radialGradient id="onionmobile-c" cx="50%" cy="50%" r="70.1%" fx="50%" fy="50%">
+			<stop offset="0%" stop-color="#6CACFF"/>
+			<stop offset="100%" stop-color="#D1E3FF"/>
+		</radialGradient>
+		<path id="onionmobile-b" d="M4.54.04l24.16.2.88.01h.33l.88-.01 6.98-.12a7 7 0 0 1 7.11 7.11l-.37 23.05-.02.96v.4l.05.96.2 5.62a6.47 6.47 0 0 1-6.52 6.71l-17.35-.17-.88-.01h-1.2l-11.6.16A7 7 0 0 1 .1 37.8l.4-27.5V8.84l-.06-1-.19-3.3a4.26 4.26 0 0 1 4.3-4.5z"/>
+		<path id="onionmobile-a" d="M0 6.9h25.2v25.2H0z"/>
+		<mask id="onionmobile-e" width="25.2" height="25.2" x="0" y="0" fill="#fff" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox">
+			<use xlink:href="#onionmobile-a"/>
+		</mask>
+		<path id="onionmobile-g" d="M.9.9h25.2v25.2H.9z"/>
+		<filter id="onionmobile-f" width="234.8%" height="234.8%" x="-67.4%" y="-51.6%" filterUnits="objectBoundingBox">
+			<feOffset dy="4" in="SourceAlpha" result="shadowOffsetOuter1"/>
+			<feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="5"/>
+			<feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"/>
+			<feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0.280076914   0 0 0 0 0.354367797   0 0 0 0 0.67931952  0 0 0 0.89024257 0"/>
+		</filter>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="onionmobile-d" fill="#fff">
+			<use xlink:href="#onionmobile-b"/>
+		</mask>
+		<use fill="url(#onionmobile-c)" xlink:href="#onionmobile-b"/>
+		<g mask="url(#onionmobile-d)">
+			<g transform="translate(8 5)">
+				<use stroke="#000" stroke-dasharray="2.1" stroke-width="2" mask="url(#onionmobile-e)" xlink:href="#onionmobile-a"/>
+				<g transform="rotate(-3 34.4 -64.5)">
+					<use fill="#000" filter="url(#onionmobile-f)" xlink:href="#onionmobile-g"/>
+					<path fill="#FFF" stroke="#000" stroke-linejoin="square" d="M25.58 1.37v24.21H1.37V1.37h24.21z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
