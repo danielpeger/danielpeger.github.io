@@ -2,8 +2,7 @@ import React from "react"
 import { Link } from "gatsby"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
-import Header from "../components/Header"
-import Intro from "../components/Intro"
+import Nav from "../components/Nav"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 export default function FourOFour() {
@@ -11,8 +10,7 @@ export default function FourOFour() {
     <Root>
       <SEO />
       <GlobalStyle />
-      <Header noMarginBottom />
-      <Intro>
+      <p>
         <strong>Oops, there's nothing at this URL</strong>
         <br />
         Check the address bar, it might be a typo. If not, the page you're
@@ -23,7 +21,7 @@ export default function FourOFour() {
           <ArrowLeft css="margin-right: var(--3xs);" />
           Go back home
         </Link>
-      </Intro>
+      </p>
     </Root>
   )
 }

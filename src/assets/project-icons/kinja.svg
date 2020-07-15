@@ -1,27 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="Group 5" viewBox="0 0 177 177">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="kinja" viewBox="0 0 177 177">
 	<defs>
+		<radialGradient id="kinja-b" cx="5.6%" cy="1.5%" r="106.3%" fx="5.6%" fy="1.5%">
+			<stop offset="0%" stop-color="#F3BCF4"/>
+			<stop offset="100%" stop-color="#D99BF0"/>
+		</radialGradient>
 		<path id="kinja-a" d="M5.34 1.81C19.82.61 37.06 0 57.06 0 78.79 0 116.8.71 171.1 2.14a5.82 5.82 0 0 1 5.66 6.05c-1.4 34.91-2.09 61.68-2.09 80.31 0 18.65.7 46.13 2.1 82.45a5.82 5.82 0 0 1-5.82 6.05H5.82A5.82 5.82 0 0 1 0 171.18V7.62a5.82 5.82 0 0 1 5.34-5.8z"/>
 	</defs>
 	<g fill="none" fill-rule="evenodd">
-		<mask id="kinja-b" fill="#fff">
+		<mask id="kinja-c" fill="#fff">
 			<use xlink:href="#kinja-a"/>
 		</mask>
-		<use fill="#CB8EE3" xlink:href="#kinja-a"/>
-		<g mask="url(#kinja-b)" opacity=".8">
-			<g transform="translate(-54 -8)">
-				<g transform="scale(-1 1) rotate(-7 249 688.5)">
-					<path fill="#F8E5FF" fill-rule="nonzero" d="M71.2 27.25H.05V81a2.27 2.27 0 0 0 2.26 2.27h66.62A2.27 2.27 0 0 0 71.2 81V27.25z" opacity=".6"/>
-					<path fill="#F6EBFA" fill-rule="nonzero" d="M71.2 2.27A2.27 2.27 0 0 0 68.93 0H2.31A2.27 2.27 0 0 0 .05 2.27V28H71.2V2.27z"/>
-					<path fill="#F3DFFA" fill-rule="nonzero" d="M71.1 28.4H.2v27.3h70.9z"/>
-					<ellipse cx="15.8" cy="42.3" stroke="#A568BD" stroke-linecap="square" stroke-width=".7" rx="8.2" ry="8.2"/>
-					<circle cx="15.5" cy="69.6" r="8.2" fill="#83469B" fill-rule="nonzero"/>
+		<use fill="url(#kinja-b)" xlink:href="#kinja-a"/>
+		<g mask="url(#kinja-c)" opacity=".9">
+			<g transform="translate(10 27)">
+				<g transform="rotate(-1 4998.3 -3092.7)">
+					<rect width="86.2" height="30.2" fill="#83469B" fill-rule="nonzero" rx="15.1"/>
+					<path fill="#E0A3F4" d="M44 22.03a1.28 1.28 0 0 1-1.81 0l-6.14-6.22a4.67 4.67 0 0 1 0-6.6 4.61 4.61 0 0 1 6.6 0l.45.47.45-.46a4.61 4.61 0 0 1 6.6 0 4.7 4.7 0 0 1 0 6.6l-5.27 5.32-.87.89z" opacity=".9"/>
 				</g>
-				<rect width="53" height="24" x="196.7" y="152.9" fill="#8E51A6" fill-rule="nonzero" rx="12" transform="rotate(2 223.2 164.9)"/>
-				<circle cx="227.2" cy="68.3" r="22.6" fill="#FFF"/>
-				<path fill="#9457AC" fill-rule="nonzero" d="M189.9.74c1.14-.04 2.1.85 2.14 2l.5 14.44a2.06 2.06 0 0 1-1.99 2.13l-30.8 1.08-4.28 4.28-4.57-3.97-32.56 1.14a2.06 2.06 0 0 1-2.14-2l-.5-14.44a2.06 2.06 0 0 1 1.99-2.13L189.9.74z"/>
-				<path fill="#EBC6FA" fill-rule="nonzero" d="M129.26 169.35a12.52 12.52 0 0 1 10.19 14.5 12.52 12.52 0 0 1-14.53 10.12 12.52 12.52 0 0 1-10.18-14.48c1.2-6.8 7.7-11.34 14.52-10.14zm-26.28-2.32c5.58.98 9.31 6.29 8.33 11.85a10.25 10.25 0 0 1-11.88 8.3 10.25 10.25 0 0 1-8.34-11.86c.98-5.57 6.3-9.28 11.89-8.3zm-23.54-4.15c5.59.98 9.32 6.29 8.34 11.85a10.25 10.25 0 0 1-11.89 8.3 10.25 10.25 0 0 1-8.33-11.86c.98-5.57 6.3-9.28 11.88-8.3z"/>
+				<g transform="rotate(5 1.8 156.4)">
+					<rect width="128.2" height="31.9" fill="#FBDDFF" fill-rule="nonzero" rx="2.6"/>
+					<path fill="#82459A" fill-rule="nonzero" d="M24.92 7.67a2.58 2.58 0 0 1 2.58 2.58v12.06a2.58 2.58 0 0 1-2.58 2.58H12.86a2.58 2.58 0 0 1-2.58-2.58V10.25a2.58 2.58 0 0 1 2.58-2.58h12.06zm88.23 5.39a.43.43 0 0 1 .63.58l-4.73 5.17a.43.43 0 0 1-.64 0l-4.73-5.17a.43.43 0 1 1 .63-.58l4.42 4.82z"/>
+				</g>
+				<path fill="#F9F9F9" fill-rule="nonzero" d="M97.65 62.04c1.19-.06 2.2.84 2.26 2.04l.91 17.35a2.15 2.15 0 0 1-2.03 2.26l-36.17 1.9-4.39 4.55-4.84-4.07-38.18 2a2.15 2.15 0 0 1-2.27-2.04l-.9-17.34a2.15 2.15 0 0 1 2.03-2.27l83.58-4.38z"/>
+				<path fill="#8D4FA4" fill-rule="nonzero" d="M62.07 62.62a12.1 12.1 0 0 1-12-12.21 12.1 12.1 0 0 1 12.41-11.79 12.1 12.1 0 0 1 12 12.21 12.1 12.1 0 0 1-12.41 11.79zm25.6-1.74a9.9 9.9 0 0 1-9.81-9.99A9.9 9.9 0 0 1 88 41.25a9.9 9.9 0 0 1 9.81 10 9.9 9.9 0 0 1-10.15 9.63zm23.24.41a9.9 9.9 0 0 1-9.81-10 9.9 9.9 0 0 1 10.15-9.63 9.9 9.9 0 0 1 9.81 9.99 9.9 9.9 0 0 1-10.15 9.64z"/>
+				<path fill="#F9D9FD" fill-rule="nonzero" d="M16.34 120.83l-.04-2 137.38-2.4.04 2z"/>
 			</g>
 		</g>
-		<path fill="#000" fill-rule="nonzero" d="M45.41 84.96c5.33 1.72 10.17 6.99 12.39 10.68 2.21 3.7 16.04 27 20.75 35.11C83.74 139.71 91 140 95.04 140h29.46s-21.6-38.41-28.16-48.9c-4.45-7.1-10.38-7.93-16.96-7.93H39.7c-.05 0 6.43-6.98 20.72-7.45 14.28-.46 37.74.05 47.43 0 9.67-.04 14.61-5.19 16.64-8.53 2.03-3.34 14.5-27.14 14.5-27.14s-51.48-.07-64.34-.04c-8.65.03-12.39 4.61-15.7 10.07L39.02 82.93c-.07.11.05.49.12.69 0 0 2.5.13 6.27 1.33v.01z" mask="url(#kinja-b)"/>
 	</g>
 </svg>

@@ -2,18 +2,19 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.17
+const scale = 1.16
 
 export const Root = styled.main`
 	/* Colors */
 	--black: #000;
 	--darkgray: #48453C;
-	--gray: #7D7B76;
+	--gray: #626058;
 	--lightgray: #E6E4E1;
 	--white: #fff;
 	--highlight: #F7DF63;
 
 	/* Typography */
+	--extrabold: 800;
 	${media.smallDown`--bold: 680;`}
 	${media.mediumUp`--bold: 630;`}
 	${media.smallDown`--regular: 450;`}
@@ -24,10 +25,10 @@ export const Root = styled.main`
 
 	/* Sizes */
 	${media.xSmallOnly`--m: 16px;`}
-	${media.smallOnly`--m: 18px;`}
-	${media.mediumOnly`--m: 19px;`}
-	${media.largeOnly`--m: 20px;`}
-	${media.xLargeOnly`--m: 22px;`}
+	${media.smallOnly`--m: 19px;`}
+	${media.mediumOnly`--m: 20px;`}
+	${media.largeOnly`--m: 21px;`}
+	${media.xLargeOnly`--m: 23px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
@@ -48,6 +49,7 @@ const GlobalStyle = createGlobalStyle`
 	@font-face {
 		font-family: Konsole;
 		src: url(${Konsole}) format("truetype-variations");
+		font-weight: 1 900;
 	}
 
 	html {
@@ -56,10 +58,6 @@ const GlobalStyle = createGlobalStyle`
 		text-rendering: geometricPrecision;
 		-webkit-font-feature-settings: "kern" 1;
 		-webkit-font-smoothing: subpixel-antialiased;
-	}
-
-	* {
-		font-weight: 400 !important;
 	}
 	
   body {
@@ -79,51 +77,26 @@ const GlobalStyle = createGlobalStyle`
 		background: #FFE04D;
 	}
 
-	h1,
-	h2,
-	h3,
-	p,
-	ul,
-	ol,
-	li {
+	h1 {
 		margin-top: 0;
-		&:not(:last-child) {
-			margin-bottom: var(--xs);
-		}
-		&:last-child {
-			margin-bottom: 0;
-		}
-	}
 
-	* + h2 {
-		margin-top: var(--xl);
-	}
-
-	h1{
-		letter-spacing: -0.6px;
 		${media.xSmallOnly`
 			font-size: var(--xl);
 			line-height: var(--3xl);
+			margin-bottom: var(--l);
 		`}
 		${media.smallUp`
 			font-size: var(--3xl);
 			line-height: var(--5xl);
+			margin-bottom: var(--xxl);
 		`}
 	}
 
 	h2 {
-		letter-spacing: -0.2px;
 		font-size: var(--l);
-		line-height: var(--xxl);
-		margin: 0;
-		padding: 0;
-	}
-
-	p,
-	ul,
-	ol {
-		line-height: var(--xl);
-		font-size: var(--m);
+		line-height: calc(var(--xxl) * 0.8);
+		margin-top: 0;
+		margin-bottom: var(--m);
 	}
 
 	h3 {
@@ -131,7 +104,21 @@ const GlobalStyle = createGlobalStyle`
   	font-size: var(--s);
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
-		letter-spacing: 0.4px;
+		letter-spacing: 0.6px;
+		margin-top: 0;
+		margin-bottom: var(--xs);
+	}
+
+	p,
+	ul,
+	ol,
+	li {
+		line-height: var(--xl);
+		font-size: var(--m);
+		margin: 0;
+		&:not(:last-child) {
+			margin-bottom: var(--s);
+		}
 	}
 
 	small {
@@ -171,7 +158,16 @@ const GlobalStyle = createGlobalStyle`
 			outline-style: dashed;
 			outline-width: 3px;
     }
-		&:visited,
+
+		&:visited {
+      color: var(--gray);
+      outline-color: var(--gray);
+
+			svg {
+				fill: var(--gray);
+			}
+		}
+
     &:hover {
       color: var(--darkgray);
       outline-color: var(--darkgray);
@@ -180,15 +176,28 @@ const GlobalStyle = createGlobalStyle`
 				fill: var(--darkgray);
 			}
     }
+
     &:active {
-      color: var(--gray);
-      outline-color: var(--gray);
+      color: var(--black);
+      outline-color: var(--black);
 			outline: none;
 
 			svg {
-				fill: var(--gray);
+				fill: var(--black);
 			}
     }
+
+		&[disabled] {
+			color: var(--lightgray);
+      outline-color: var(--lightgray);
+			outline: none;
+			pointer-events: none;
+			cursor: default;
+
+			svg {
+				fill: var(--lightgray);
+			}
+		}
 	}
 
 	@media print {

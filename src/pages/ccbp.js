@@ -1,7 +1,7 @@
 import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
-import Header from "../components/Header"
+import Nav from "../components/Nav"
 import Carousel from "../components/Carousel"
 import {
   ProjectSection,
@@ -11,20 +11,20 @@ import {
 } from "../components/ProjectStyle"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 
-export default function Onion() {
+export default function CCBP() {
   return (
     <Root>
       <SEO
-        title={`Creative Code Budapest - Daniel Péger`}
+        title={`Organizing Creative Code Budapest - Daniel Péger`}
         pathname={"ccbp"}
         image={"/ccbpMetaImage.jpg"}
       />
       <GlobalStyle />
-      <Header />
+      <Nav />
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.creativecodebudapest.com/">
-            Creative Code Budapest <LinkArrow />
+            Organizing Creative Code Budapest <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>
@@ -105,6 +105,7 @@ export default function Onion() {
           </section>
         </ProjectAside>
       </ProjectSection>
+      <Nav prev="/indexhu" />
     </Root>
   )
 }

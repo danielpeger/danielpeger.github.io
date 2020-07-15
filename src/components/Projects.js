@@ -5,7 +5,6 @@ import Img from "gatsby-image"
 import { Link, useStaticQuery, graphql } from "gatsby"
 import Section from "./Section"
 import Kinja from "../assets/project-icons/kinja.svg"
-import CCBP from "../assets/project-icons/ccbp.svg"
 import Onion from "../assets/project-icons/onion.svg"
 import IndexMobile from "../assets/project-icons/indexMobile.svg"
 import KinjaMobile from "../assets/project-icons/kinjaMobile.svg"
@@ -13,15 +12,15 @@ import CCBPMobile from "../assets/project-icons/ccbpMobile.svg"
 import OnionMobile from "../assets/project-icons/onionMobile.svg"
 
 const ProjectsSection = styled(Section)`
-  ${media.xSmallOnly`
-    margin-bottom: var(--5xl);
+  ${media.smallDown`
+    margin-bottom: var(--6xl);
   `}
-  ${media.smallUp`
+  ${media.mediumUp`
     margin-bottom: var(--7xl);
   `}
 `
 
-const IndexImg = styled(Img)``
+const IconImg = styled(Img)``
 
 const List = styled.div`
   ${media.smallDown`
@@ -72,7 +71,7 @@ const Card = styled(Link)`
 
     svg {
       width: var(--3xl) !important;
-      margin-right: var(--xxs);
+      margin-right: var(--3xs);
     }
 	`}
 
@@ -98,7 +97,7 @@ const Card = styled(Link)`
   }
 
   svg,
-  ${IndexImg} {
+  ${IconImg} {
     width: 100%;
     height: auto;
 
@@ -122,15 +121,15 @@ const Card = styled(Link)`
 
   &:hover {
     svg,
-    ${IndexImg} {
+    ${IconImg} {
       filter: brightness(103%);
     }
   }
 
   &:active {
     svg,
-    ${IndexImg} {
-      filter: brightness(106%);
+    ${IconImg} {
+      filter: brightness(100%);
     }
   }
 `
@@ -140,29 +139,32 @@ export default function Projects() {
   const indexIcon = projectIcons.allFile.edges.find(
     projectIcon => projectIcon.node.name === "index"
   )
+  const ccbpIcon = projectIcons.allFile.edges.find(
+    projectIcon => projectIcon.node.name === "ccbp"
+  )
   return (
     <ProjectsSection>
       <Heading>Projects I'm Most Proud Of</Heading>
       <List>
-        <Card to="/onion">
+        <Card to="/frontpages">
           <Onion />
           <OnionMobile className="mobile" />
-          <h3>The Onion Front Page</h3>
+          <h3>Making Kinja Front Pages Modular</h3>
         </Card>
-        <Card to="/kinja">
+        <Card to="/kds">
           <Kinja />
           <KinjaMobile className="mobile" />
-          <h3>Kinja Design System</h3>
+          <h3>Shaping Kinja’s Product Language</h3>
         </Card>
         <Card to="/indexhu">
-          <IndexImg fluid={indexIcon.node.childImageSharp.fluid} />
+          <IconImg fluid={indexIcon.node.childImageSharp.fluid} />
           <IndexMobile className="mobile" />
-          <h3>Index for iOS</h3>
+          <h3>Refreshing Index for iOS</h3>
         </Card>
         <Card to="/ccbp">
-          <CCBP />
+          <IconImg fluid={ccbpIcon.node.childImageSharp.fluid} />
           <CCBPMobile className="mobile" />
-          <h3>Creative Code Budapest</h3>
+          <h3>Organizing Creative Code Budapest</h3>
         </Card>
       </List>
     </ProjectsSection>
