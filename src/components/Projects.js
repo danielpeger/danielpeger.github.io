@@ -2,14 +2,15 @@ import React from "react"
 import styled from "styled-components"
 import media from "../utils/media"
 import Img from "gatsby-image"
-import { Link, useStaticQuery, graphql } from "gatsby"
+import { Link } from "gatsby"
 import Section from "./Section"
-import Kinja from "../assets/project-icons/kinja.svg"
-import Onion from "../assets/project-icons/onion.svg"
-import IndexMobile from "../assets/project-icons/indexMobile.svg"
-import KinjaMobile from "../assets/project-icons/kinjaMobile.svg"
-import CCBPMobile from "../assets/project-icons/ccbpMobile.svg"
-import OnionMobile from "../assets/project-icons/onionMobile.svg"
+import Kds from "../assets/kds/icon.svg"
+import Frontpages from "../assets/frontpages/icon.svg"
+import IndexhuMobile from "../assets/indexhu/iconMobile.svg"
+import KdsMobile from "../assets/kds/iconMobile.svg"
+import CCBPMobile from "../assets/ccbp/iconMobile.svg"
+import FrontpagesMobile from "../assets/frontpages/iconMobile.svg"
+import { useAsset } from "../components/ProjectCommon"
 
 const ProjectsSection = styled(Section)`
   ${media.smallDown`
@@ -135,34 +136,27 @@ const Card = styled(Link)`
 `
 
 export default function Projects() {
-  const projectIcons = useStaticQuery(query)
-  const indexIcon = projectIcons.allFile.edges.find(
-    projectIcon => projectIcon.node.name === "index"
-  )
-  const ccbpIcon = projectIcons.allFile.edges.find(
-    projectIcon => projectIcon.node.name === "ccbp"
-  )
   return (
     <ProjectsSection>
       <Heading>Projects I'm Most Proud Of</Heading>
       <List>
         <Card to="/frontpages">
-          <Onion />
-          <OnionMobile className="mobile" />
+          <Frontpages />
+          <FrontpagesMobile className="mobile" />
           <h3>Making Kinja Front Pages Modular</h3>
         </Card>
         <Card to="/kds">
-          <Kinja />
-          <KinjaMobile className="mobile" />
+          <Kds />
+          <KdsMobile className="mobile" />
           <h3>Shaping Kinja’s Product Language</h3>
         </Card>
         <Card to="/indexhu">
-          <IconImg fluid={indexIcon.node.childImageSharp.fluid} />
-          <IndexMobile className="mobile" />
+          <IconImg fluid={useAsset("/indexhu/icon.png")} />
+          <IndexhuMobile className="mobile" />
           <h3>Refreshing Index for iOS</h3>
         </Card>
         <Card to="/ccbp">
-          <IconImg fluid={ccbpIcon.node.childImageSharp.fluid} />
+          <IconImg fluid={useAsset("/ccbp/icon.png")} />
           <CCBPMobile className="mobile" />
           <h3>Organizing Creative Code Budapest</h3>
         </Card>
@@ -170,20 +164,3 @@ export default function Projects() {
     </ProjectsSection>
   )
 }
-
-const query = graphql`
-  query {
-    allFile(filter: { relativePath: { regex: "/project-icons/" } }) {
-      edges {
-        node {
-          name
-          childImageSharp {
-            fluid(maxWidth: 210) {
-              ...GatsbyImageSharpFluid_withWebp
-            }
-          }
-        }
-      }
-    }
-  }
-`

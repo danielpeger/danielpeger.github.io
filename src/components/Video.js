@@ -6,7 +6,6 @@ import ReplayIcon from "../../static/icon/replay.svg"
 
 const Container = styled.div`
   position: relative;
-  height: 100%;
 
   ${props =>
     props.loading &&

@@ -1,6 +1,7 @@
 import styled from "styled-components"
 import media from "../utils/media"
 import Section from "./Section"
+import { useStaticQuery, graphql } from "gatsby"
 
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`
@@ -16,25 +17,6 @@ export const ProjectMain = styled.main`
 `
 
 export const ProjectAside = styled.aside`
-  /* ${media.xSmallOnly`
-    padding: var(--4xl) var(--m) calc(2 * var(--5xl)) var(--m);
-    margin-right: calc(-1 * var(--m));
-    margin-left: calc(-1 * var(--m));
-  `}
-
-  ${media.smallOnly`
-    padding: var(--4xl) var(--4xl) calc(2 * var(--5xl)) var(--4xl);;
-    margin-right: calc(-1 * var(--4xl));
-    margin-left: calc(-1 * var(--4xl));
-  `}
-
-  ${media.smallDown`
-    background: url('/footerBackground.svg');
-    background-repeat: no-repeat;
-    background-size: 120%;
-    background-position: top center;
-  `} */
-
   ${media.smallDown`
     margin-bottom: var(--4xl);
   `}
@@ -66,7 +48,7 @@ export const ProjectAside = styled.aside`
     }
 
     &::before {
-      content: '\u00b7';
+      content: "\u00b7";
       margin-right: var(--4xs);
       ${media.smallDown`
         display: none;
@@ -92,5 +74,33 @@ export const ProjectTitle = styled.h1`
     ${media.smallDown`
       width: var(--s);
     `}
+  }
+`
+export const useAsset = path => {
+  const file = useStaticQuery(query).allFile.edges.find(edge =>
+    edge.node.relativePath.includes(path)
+  )
+  if (file.node.childImageSharp) {
+    return file.node.childImageSharp.fluid
+  } else {
+    return file.node.publicURL
+  }
+}
+
+const query = graphql`
+  query {
+    allFile {
+      edges {
+        node {
+          relativePath
+          publicURL
+          childImageSharp {
+            fluid(maxWidth: 900) {
+              ...GatsbyImageSharpFluid_withWebp
+            }
+          }
+        }
+      }
+    }
   }
 `

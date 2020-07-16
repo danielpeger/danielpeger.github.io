@@ -8,8 +8,12 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectAside,
-} from "../components/ProjectStyle"
+  useAsset,
+} from "../components/ProjectCommon"
 import Mark from "../components/Mark"
+import LinkArrow from "../../static/icon/linkArrow.svg"
+import Img from "gatsby-image"
+import Video from "../components/video"
 
 export default function Frontpages() {
   return (
@@ -28,7 +32,7 @@ export default function Frontpages() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="onion" color="#029254"></Carousel>
+          <Video src={useAsset("onionhero.mp4")} bgColor="#029254" />
           <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
             powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
@@ -219,14 +223,14 @@ export default function Frontpages() {
             <li>autoimatically feature top-performing stories</li>
           </ul>
           {/* grid/list of editorial goals illustrated */}
-          <H3 centered>
+          <h3 centered>
             we decided not to conduct research with readers at that point.
             reader insights: prevous research: some people like the feed for its
             clarity some dislike it for being too loose, having to scroll too
             much. we knew we had to think about people who prefer feeds and
             there was no reason to remove the feed cpompletely. it's a matter of
             preference and we saw no reason not to keep it as an option.
-          </H3>
+          </h3>
           <p>
             <h2>goals and metrics after research</h2>
             answer key quiestions thta pave the road to implementation,

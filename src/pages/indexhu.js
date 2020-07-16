@@ -10,7 +10,7 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectAside,
-} from "../components/ProjectStyle"
+} from "../components/ProjectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 import FourplusStarts from "../../static/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/threeplusStarts.svg"

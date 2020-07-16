@@ -8,7 +8,7 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectAside,
-} from "../components/ProjectStyle"
+} from "../components/ProjectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 
 export default function CCBP() {
