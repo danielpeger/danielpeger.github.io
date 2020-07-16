@@ -151,12 +151,12 @@ export default function Projects() {
           <h3>Shaping Kinja’s Product Language</h3>
         </Card>
         <Card to="/indexhu">
-          <IconImg fluid={useAsset("/indexhu/icon.png")} />
+          <IconImg fluid={useAsset("indexhu/icon.png")} />
           <IndexhuMobile className="mobile" />
           <h3>Refreshing Index for iOS</h3>
         </Card>
         <Card to="/ccbp">
-          <IconImg fluid={useAsset("/ccbp/icon.png")} />
+          <IconImg fluid={useAsset("ccbp/icon.png")} />
           <CCBPMobile className="mobile" />
           <h3>Organizing Creative Code Budapest</h3>
         </Card>

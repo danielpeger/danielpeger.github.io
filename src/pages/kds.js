@@ -2,12 +2,14 @@ import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import Carousel from "../components/Carousel"
+import Img from "gatsby-image"
+import Video from "../components/video"
 import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
   ProjectAside,
+  useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
 
@@ -28,7 +30,7 @@ export default function Kinja() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="kinja" loopVideo color="#d6a2e9"></Carousel>
+          <Video src={useAsset("kds/hero.mp4")} bgColor="#d6a2e9" loop />
           <p>
             *Even though the offical name of our system is Kinja Design System,
             I like to use the word <em>Product Language</em> beacause it's even

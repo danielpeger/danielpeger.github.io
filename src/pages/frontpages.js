@@ -2,7 +2,8 @@ import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import Carousel from "../components/Carousel"
+import Img from "gatsby-image"
+import Video from "../components/video"
 import {
   ProjectSection,
   ProjectTitle,
@@ -12,8 +13,6 @@ import {
 } from "../utils/projectCommon"
 import Mark from "../components/Mark"
 import LinkArrow from "../assets/icon/linkArrow.svg"
-import Img from "gatsby-image"
-import Video from "../components/video"
 
 export default function Frontpages() {
   return (
@@ -32,7 +31,7 @@ export default function Frontpages() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Video src={useAsset("onionhero.mp4")} bgColor="#029254" />
+          <Video src={useAsset("frontpages/hero.mp4")} bgColor="#029254" />
           <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
             powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}

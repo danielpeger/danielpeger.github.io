@@ -2,12 +2,13 @@ import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import Carousel from "../components/Carousel"
+import Img from "gatsby-image"
 import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
   ProjectAside,
+  useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
 
@@ -28,7 +29,7 @@ export default function CCBP() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="ccbp" loopVideo color="#195EB0"></Carousel>
+          <Img fluid={useAsset("ccbp/hero.jpg")} />
           <p>
             Creative Code Budapest is a local community of artists, techies and
             tinkerers. We organize{" "}

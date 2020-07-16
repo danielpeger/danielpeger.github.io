@@ -4,12 +4,14 @@ import media from "../utils/media"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import Carousel from "../components/Carousel"
+import Img from "gatsby-image"
+import Video from "../components/video"
 import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
   ProjectAside,
+  useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
 import FourplusStarts from "../assets/indexhu/fourplusStarts.svg"
@@ -47,7 +49,7 @@ export default function Indexhu() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Carousel assetFolder="indexhu" color="#FC6900"></Carousel>
+          <Video src={useAsset("indexhu/hero.mp4")} bgColor="#FC6900" />
           <p>
             <a href="https://index.hu/">Index.hu</a> is the highest-traffic
             online news outlet in Hungary. I spent 2 years at Index, working on
