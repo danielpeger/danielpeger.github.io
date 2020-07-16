@@ -2,7 +2,7 @@ import React, { useState, useRef } from "react"
 import styled, { keyframes, css } from "styled-components"
 import media from "../utils/media"
 import Button from "../components/Button"
-import ReplayIcon from "../../static/icon/replay.svg"
+import ReplayIcon from "../assets/icon/replay.svg"
 
 const Container = styled.div`
   position: relative;

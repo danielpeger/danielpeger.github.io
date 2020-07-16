@@ -3,7 +3,7 @@ import styled, { css } from "styled-components"
 import media from "../utils/media"
 import { Link } from "gatsby"
 import Section from "./Section"
-import ArrowLeft from "../../static/icon/arrowLeft.svg"
+import ArrowLeft from "../assets/icon/arrowLeft.svg"
 
 const NavElement = styled(Section)`
   ${props =>

@@ -9,9 +9,9 @@ import {
   ProjectMain,
   ProjectAside,
   useAsset,
-} from "../components/ProjectCommon"
+} from "../utils/projectCommon"
 import Mark from "../components/Mark"
-import LinkArrow from "../../static/icon/linkArrow.svg"
+import LinkArrow from "../assets/icon/linkArrow.svg"
 import Img from "gatsby-image"
 import Video from "../components/video"
 

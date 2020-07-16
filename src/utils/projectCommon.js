@@ -1,6 +1,6 @@
 import styled from "styled-components"
-import media from "../utils/media"
-import Section from "./Section"
+import media from "./media"
+import Section from "../components/Section"
 import { useStaticQuery, graphql } from "gatsby"
 
 export const ProjectSection = styled(Section)`

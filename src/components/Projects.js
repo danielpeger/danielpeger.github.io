@@ -10,7 +10,7 @@ import IndexhuMobile from "../assets/indexhu/iconMobile.svg"
 import KdsMobile from "../assets/kds/iconMobile.svg"
 import CCBPMobile from "../assets/ccbp/iconMobile.svg"
 import FrontpagesMobile from "../assets/frontpages/iconMobile.svg"
-import { useAsset } from "../components/ProjectCommon"
+import { useAsset } from "../utils/projectCommon"
 
 const ProjectsSection = styled(Section)`
   ${media.smallDown`

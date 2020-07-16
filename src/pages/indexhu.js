@@ -10,10 +10,10 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectAside,
-} from "../components/ProjectCommon"
-import LinkArrow from "../../static/icon/linkArrow.svg"
-import FourplusStarts from "../../static/fourplusStarts.svg"
-import ThreeplusStarts from "../../static/threeplusStarts.svg"
+} from "../utils/projectCommon"
+import LinkArrow from "../assets/icon/linkArrow.svg"
+import FourplusStarts from "../assets/indexhu/fourplusStarts.svg"
+import ThreeplusStarts from "../assets/indexhu/threeplusStarts.svg"
 
 const Rating = styled.strong`
   display: inline-block;

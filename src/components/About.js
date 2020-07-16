@@ -5,10 +5,10 @@ import media, { breakpoints } from "../utils/media"
 import Img from "gatsby-image"
 import Section from "./Section"
 import Mark from "../components/Mark"
-import Mail from "../../static/icon/mail.svg"
-import Github from "../../static/icon/github.svg"
-import Codepen from "../../static/icon/codepen.svg"
-import Linkedin from "../../static/icon/linkedin.svg"
+import Mail from "../assets/icon/mail.svg"
+import Github from "../assets/icon/github.svg"
+import Codepen from "../assets/icon/codepen.svg"
+import Linkedin from "../assets/icon/linkedin.svg"
 
 const AboutSection = styled(Section)`
   grid-auto-flow: dense;

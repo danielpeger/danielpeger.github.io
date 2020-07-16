@@ -4,7 +4,7 @@ import styled, { css } from "styled-components"
 import media from "../utils/media"
 import Img from "gatsby-image"
 import Video from "../components/video"
-import ArrowLeft from "../../static/icon/arrowLeft.svg"
+import ArrowLeft from "../assets/icon/arrowLeft.svg"
 import { useSupportsSmoothScroll, smoothScroll } from "../utils/smoothScroll"
 import { debounce } from "lodash"
 
