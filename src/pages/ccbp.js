@@ -110,22 +110,3 @@ export default function CCBP() {
     </Root>
   )
 }
-
-export const query = graphql`
-  query {
-    allFile(
-      filter: { relativeDirectory: { eq: "onion" } }
-      sort: { fields: childImageSharp___fluid___originalName }
-    ) {
-      edges {
-        node {
-          childImageSharp {
-            fluid(maxWidth: 2000) {
-              ...GatsbyImageSharpFluid
-            }
-          }
-        }
-      }
-    }
-  }
-`

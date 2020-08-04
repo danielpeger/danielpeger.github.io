@@ -104,12 +104,19 @@ export default function Kinja() {
             </p>
           </section>
           <section>
+            <h3>Year</h3>
+            <p>2018-</p>
+          </section>
+          <section>
             <h3>Scope</h3>
             <p>Design system</p>
           </section>
           <section>
             <h3>Role</h3>
-            <p>Maintainer</p>
+            <ul>
+              <li>Designer</li>
+              <li>Developer</li>
+            </ul>
           </section>
           <section>
             <h3>Tools</h3>

@@ -422,6 +422,10 @@ export default function Frontpages() {
             </p>
           </section>
           <section>
+            <h3>Year</h3>
+            <p>2019-</p>
+          </section>
+          <section>
             <h3>Scope</h3>
             <ul>
               <li>Page redesign</li>

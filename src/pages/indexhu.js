@@ -99,6 +99,10 @@ export default function Indexhu() {
             </p>
           </section>
           <section>
+            <h3>Year</h3>
+            <p>2017</p>
+          </section>
+          <section>
             <h3>Scope</h3>
             <p>Native iOS app redesign</p>
           </section>
