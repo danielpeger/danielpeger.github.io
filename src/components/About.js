@@ -93,9 +93,9 @@ export default function About() {
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
           <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
-          the people who inspire me the most. I work to see human potentials
-          actualized, envisioning a world where technology expands our minds
-          instead of slowing us down.
+          the people who inspire me the most. I work to see personal and
+          collective human potential actualized, envisioning a world where
+          technology expands our minds instead of slowing us down.
         </p>
         <p>
           I live in Budapest, Hungary. I studied business here and in Dublin,
