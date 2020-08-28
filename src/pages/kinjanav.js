@@ -146,7 +146,7 @@ export default function KinjaNav() {
               <td>21</td>
             </tr>
           </table>
-          <h3>Ideation</h3>
+          <h3>First round of ideation</h3>
           <p>
             Then we did a bit of competitor analysis, and had a design
             sprint-style whiteboarding session: we skecthed out a couple of
@@ -158,15 +158,89 @@ export default function KinjaNav() {
             ribbon-style networtk nav.
           </p>
           {/* Illustration: initial prototypes */}
-          <h3>testing</h3>
+          <h3>First round of testing</h3>
           <p>
-            This project was a watershed for us in qualitative testing. We knew
-            we needed to talk to people and understand our readers to find out
-            what works in the designs. We went on a search for tools and built
-            out a new, robust recruitment and testing process that we reused on
-            several future projects.
+            This project was a watershed for us in qualitative testing. The
+            foundations we laid out were reused on several future projects.
+            Together with my teammates we agreed on guidelines, wrote a test and
+            analysis plan, perfected our interview skills with friends, wrote a
+            recruitment screener and a questionaire.
           </p>
-          <p>We used a rectruitmemnt platform, wrote a screener and </p>
+          {/* Illustration: guidelines, screener, questionaire */}
+          <p>
+            I found and managed the platform we used for recruitment, wrote the
+            actual task scenarios, and put together the scoring sheet where we
+            processed data.
+          </p>
+          {/* Illustration: pingpong, tasks, scoring */}
+          <h4>Findings on the first round, grouped by user goals</h4>
+          <table>
+            <tr>
+              <th>"Find what I'm looking for"</th>
+            </tr>
+            <tr>
+              <td>
+                Familiar beats bespoke when it comes to organization and icons.
+              </td>
+              <td>
+                {/* Illustration: familiar vs bespoke*/}- "Three lines means
+                more..." - x% search task completion rate
+                {/* Illustration: bespoke */}- "The explore button is really
+                ambigous." - "I think the grid icpon would take me to more
+                articles." - y% tesk completion rate
+              </td>
+            </tr>
+            <tr>
+              <th>"Know where I am"</th>
+            </tr>
+            <tr>
+              <td>Taglines help a lot</td>
+              <td>
+                {/* Illustration: tagline next to logo, tegline next to menu item */}{" "}
+                x out of 10 people referenced tagline when we asked them to
+                describe the site or section.
+              </td>
+            </tr>
+            <tr>
+              <td>A tab-bar like section nav helps establish hierarchy</td>
+              <td>
+                {/* Illustration: subnav */} "These are sections of the main
+                site"
+              </td>
+            </tr>
+            <tr>
+              <td>Our solutions to section branding don't work</td>
+              <td>
+                {/* Illustration: section banner */} When asked to describe the
+                page almost all participant thought the full-bleed section
+                header was an ad.
+                {/* Illustration: section logo next to site logo */} "Oh I
+                didn't notice the 'G'." "I thought Paleofuture was another
+                blog."
+              </td>
+            </tr>
+          </table>
+          <h3>2nd round of ideation</h3>
+          <p>
+            With the learnings in our hand we did an other round of wireframing,
+            we merged the elements of prevous designs that worked and threw out
+            the ones that didn't.
+          </p>
+          <ul>
+            <li>Mostly based on kibbon</li>
+            <li>Top logo doesn't change when you navigate</li>
+            <li>
+              Keep strong section headers since this is an editorial need, but
+              make them look more integrated
+            </li>
+            <li>
+              Add network tiles to the bottom of hamburger menu to boost network
+              recognition
+            </li>
+          </ul>
+          <h3>Second round of testing</h3>
+          <h4>Findings of second round of testing</h4>
+          <h2>Implementation and Outcomes</h2>
           <p>
             Turns out many people find the black network bar useful. A/B
             Experiment with removing the black network navigation bar: a drop in
@@ -175,7 +249,6 @@ export default function KinjaNav() {
             because the dropdown isn't the experience we want to give for
             browsing our sites.
           </p>
-          <h2>Outcomes</h2>
           <p>
             A/B test: "the new nav performed better or the same as what we have"
             "Moving the search and profile menu out of the black network
