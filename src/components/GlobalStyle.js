@@ -112,7 +112,10 @@ const GlobalStyle = createGlobalStyle`
 	p,
 	ul,
 	ol,
-	li {
+	li,
+	table,
+	th,
+	td {
 		line-height: var(--xl);
 		font-size: var(--m);
 		margin: 0;
@@ -198,6 +201,13 @@ const GlobalStyle = createGlobalStyle`
 				fill: var(--lightgray);
 			}
 		}
+	}
+
+	table {
+		margin: 0;
+    border: none;
+    border-collapse: collapse;
+    width: 100%;
 	}
 
 	@media print {

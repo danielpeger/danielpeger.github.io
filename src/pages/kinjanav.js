@@ -1,4 +1,5 @@
 import React from "react"
+import styled from "styled-components"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
@@ -11,6 +12,34 @@ import {
   useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
+
+const UserGoalHeading = styled.tr`
+  th {
+    text-align: left;
+    font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
+  }
+
+  &:not(:first-child) th {
+    padding-top: var(--xxs);
+  }
+`
+
+const UserGoalRow = styled.tr`
+  background-color: rgba(247, 223, 99, ${props => (props.value - 8) / 13});
+
+  td {
+    opacity: ${props => props.value / 21};
+  }
+`
+
+const UserGoalTable = styled.table`
+  th,
+  td {
+    font-size: var(--xs);
+    line-height: var(--m);
+    padding: var(--4xs);
+  }
+`
 
 export default function KinjaNav() {
   return (
@@ -134,18 +163,93 @@ export default function KinjaNav() {
             than section navs, especially on homepages.
           </p>
           <p>
-            We then moved on and listed assumed user goals, ranked in order of
-            importance:
+            We continued by listing user goals and ranking them in order of
+            assumed importance - basing our assumptions on click data and
+            previous qualitative research.
           </p>
-          <table>
-            <tr>
-              <td>As a user I want to...</td>
-            </tr>
-            <tr>
+          <UserGoalTable>
+            <UserGoalHeading>
+              <th colspan="2">As a user I want to...</th>
+            </UserGoalHeading>
+            <UserGoalRow value="21">
               <td>Know where I am</td>
               <td>21</td>
-            </tr>
-          </table>
+            </UserGoalRow>
+            <UserGoalRow value="21">
+              <td>Go back to the front page, find more content</td>
+              <td>21</td>
+            </UserGoalRow>
+            <UserGoalRow value="18">
+              <td>
+                Quickly go to a section of the site I like
+                (topic/tag/author/format/etc.)
+              </td>
+              <td>18</td>
+            </UserGoalRow>
+            <UserGoalRow value="17">
+              <td>Find out what this site is about</td>
+              <td>17</td>
+            </UserGoalRow>
+            <UserGoalRow value="15">
+              <td>
+                Access stuff in my profile: posts/comments I wrote/saved, change
+                my pic
+              </td>
+              <td>16</td>
+            </UserGoalRow>
+            <UserGoalRow value="14">
+              <td>Know when someone replies to a comment I made</td>
+              <td>14</td>
+            </UserGoalRow>
+            <UserGoalRow value="10">
+              <td>Find a specific post I read earlier </td>
+              <td>10</td>
+            </UserGoalRow>
+            <UserGoalRow value="8">
+              <td>
+                Log out, because I'm either on a shared computer, or I have
+                multiple accounts
+              </td>
+              <td>8</td>
+            </UserGoalRow>
+            <UserGoalHeading>
+              <th colspan="2">As an author I want to...</th>
+            </UserGoalHeading>
+            <UserGoalRow value="17">
+              <td>Write a new post</td>
+              <td>17</td>
+            </UserGoalRow>
+            <UserGoalRow value="17">
+              <td>Resume writing a post</td>
+              <td>17</td>
+            </UserGoalRow>
+            <UserGoalRow value="12">
+              <td>Find and manage posts others wrote</td>
+              <td>12</td>
+            </UserGoalRow>
+            <UserGoalRow value="12">
+              <td>Know if someone comments on my post</td>
+              <td>12</td>
+            </UserGoalRow>
+            <UserGoalHeading>
+              <th colspan="2">As an advertiser I want to...</th>
+            </UserGoalHeading>
+            <UserGoalRow value="14">
+              <td>Check on my sponsored site</td>
+              <td>14</td>
+            </UserGoalRow>
+            <UserGoalRow value="13">
+              <td>Check on my sponsored section</td>
+              <td>13</td>
+            </UserGoalRow>
+            <UserGoalRow value="13">
+              <td>Check on my sponsored post</td>
+              <td>13</td>
+            </UserGoalRow>
+            <UserGoalHeading>
+              <th colspan="2">...using the kinja nav.</th>
+            </UserGoalHeading>
+          </UserGoalTable>
           <h3>First round of ideation</h3>
           <p>
             Then we did a bit of competitor analysis, and had a design
