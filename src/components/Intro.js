@@ -28,11 +28,11 @@ const DesktopHeadshot = styled(Img)`
     display: none;
   `}
   ${media.smallOnly`
-    grid-column: 1 / 3;
+    grid-column: 2 / 4;
     margin-bottom: var(--s);
   `}
   ${media.mediumUp`
-    grid-column: 1 / 5;
+    grid-column: 2 / 6;
     grid-row: 1;
   `}
 `
@@ -41,19 +41,19 @@ const IntroText = styled.div`
     grid-column: 1 / -1;
   `}
   ${media.mediumOnly`
-    grid-column: 4 / -1;
+    grid-column: 5 / -1;
     grid-row: 1;
     z-index: 2;
     background: var(--white);
-    border-radius: var(--xxs) 0 0 0;
+    border-radius: var(--s) 0 0 0;
     padding: var(--m) var(--l) 0 var(--l);
   `}
   ${media.largeUp`
-    grid-column: 4 / 12;
+    grid-column: 5 / 12;
     grid-row: 1;
     z-index: 2;
     background: var(--white);
-    border-radius: var(--xs) 0 0 0;
+    border-radius: var(--l) 0 0 0;
     padding: var(--l) var(--xl) 0 var(--xl);
   `}
 `

@@ -13,12 +13,11 @@ import {
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
 
-const UserGoalHeading = styled.tr`
-  th {
-    text-align: left;
-    font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
-  }
+const ClickData = styled.table`
+  background-color: var(--lightgray);
+`
 
+const UserGoalHeading = styled.tr`
   &:not(:first-child) th {
     padding-top: var(--xs);
   }
@@ -37,6 +36,9 @@ const UserGoalTable = styled.table`
   td {
     font-size: var(--xs);
     line-height: var(--m);
+  }
+
+  td {
     padding: var(--4xs);
   }
 `
@@ -45,7 +47,7 @@ export default function KinjaNav() {
   return (
     <Root>
       <SEO
-        title={`Redesigning Kinja Navigation - Daniel PÃ©ger`}
+        title={`Making Kinja Navigation Coherent - Daniel PÃ©ger`}
         pathname={"kinjanav"}
         image={"/ccbpMetaImage.jpg"}
       />
@@ -54,11 +56,23 @@ export default function KinjaNav() {
       <ProjectSection project>
         <ProjectTitle>
           <a href="https://www.kinja.com/">
-            Redesigning Kinja Navigation <LinkArrow />
+            Making Kinja Navigation Coherent <LinkArrow />
           </a>
         </ProjectTitle>
         <ProjectMain>
           <Img fluid={useAsset("ccbp/hero.jpg")} />
+          <h2>Abstract</h2>
+          <p>
+            By 2018 Kinja had become a full-fledged publishing platform with
+            rich discovery and presentation features, but navigation lagged
+            behind. <mark>People could easily get lost</mark>: click on a story
+            on the home page and not find a link back, or have parts of the nav
+            or even the entire nav disappear on some sections. There was no
+            sense of a stable context that'd follow you around. The design team
+            set out to fix this. While at it we also reworked the nav to
+            highlight most-used features and better take advantage of the
+            cross-site network effect our platform generated.
+          </p>
           <h2>Overview</h2>
           <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
@@ -70,7 +84,7 @@ export default function KinjaNav() {
             sites. Together Kinja brands reach around{" "}
             <em>100 million unique readers a month.</em>
           </p>
-          <h2>Problem</h2>
+          <h2>Problem and goals</h2>
           <p>
             Kinja in 2018 had many story formats and categorization options but
             navigation lagged behind. There was no consinstent component that'd
@@ -119,45 +133,43 @@ export default function KinjaNav() {
           <h2>Process</h2>
           <h3>Data and Assumptions</h3>
           <p>Google Analytics click events</p>
-          <div>
-            <h4>
-              Sessions with navigation clicks as a proportion of all sessions
-            </h4>
-            <div>
-              <span>Homepages</span>
-              <div>
-                <div>
-                  <span>Network nav</span>
-                  <progress value="445" max="1000">
-                    4.45%
-                  </progress>
-                </div>
-                <div>
-                  <span>Section nav</span>
-                  <progress value="185" max="1000">
-                    1.85%
-                  </progress>
-                </div>
-              </div>
-            </div>
-            <div>
-              <span>Article pages</span>
-              <div>
-                <div>
-                  <span>Network nav</span>
-                  <progress value="118" max="1000">
-                    1.18%
-                  </progress>
-                </div>
-                <div>
-                  <span>Section nav</span>
-                  <progress value="101" max="1000">
-                    1.01%
-                  </progress>
-                </div>
-              </div>
-            </div>
-          </div>
+          <ClickData>
+            <tr>
+              <th>
+                Sessions with navigation clicks as a proportion of all sessions
+              </th>
+            </tr>
+            <tr>
+              <td rowspan="2">Homepages</td>
+              <td>Network nav</td>
+              <td>
+                <progress value="445" max="1000"></progress>
+              </td>
+              <td>4.45%</td>
+            </tr>
+            <tr>
+              <td>Section nav</td>
+              <td>
+                <progress value="185" max="1000"></progress>
+              </td>
+              <td>1.85%</td>
+            </tr>
+            <tr>
+              <td rowspan="2">Article pages</td>
+              <td>Network nav</td>
+              <td>
+                <progress value="118" max="1000"></progress>
+              </td>
+              <td>1.18%</td>
+            </tr>
+            <tr>
+              <td>Section nav</td>
+              <td>
+                <progress value="101" max="1000"></progress>
+              </td>
+              <td>1.01%</td>
+            </tr>
+          </ClickData>
           <p>
             We were surprised to learn that the network nav has higher usage
             than section navs, especially on homepages.
@@ -284,9 +296,7 @@ export default function KinjaNav() {
               <th>"Find what I'm looking for"</th>
             </tr>
             <tr>
-              <td>
-                Familiar beats bespoke when it comes to organization and icons.
-              </td>
+              <td>Familiar beats bespoke when it comes to icons.</td>
               <td>
                 {/* Illustration: familiar vs bespoke*/}- "Three lines means
                 more..." - x% search task completion rate
@@ -296,21 +306,24 @@ export default function KinjaNav() {
               </td>
             </tr>
             <tr>
-              <th>"Know where I am"</th>
-            </tr>
-            <tr>
-              <td>Taglines help a lot</td>
-              <td>
-                {/* Illustration: tagline next to logo, tegline next to menu item */}{" "}
-                x out of 10 people referenced tagline when we asked them to
-                describe the site or section.
-              </td>
+              <th>"know where I am"</th>
             </tr>
             <tr>
               <td>A tab-bar like section nav helps establish hierarchy</td>
               <td>
                 {/* Illustration: subnav */} "These are sections of the main
                 site"
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <small>User goal: "find out what this site is about"</small>
+                <span>Taglines help a lot</span>
+              </td>
+              <td>
+                {/* Illustration: tagline next to logo, tegline next to menu item */}{" "}
+                x out of 10 people referenced tagline when we asked them to
+                describe the site or section.
               </td>
             </tr>
             <tr>

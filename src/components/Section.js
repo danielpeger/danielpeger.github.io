@@ -52,13 +52,13 @@ const Section = styled.section`
       grid-column: 1 / 8;
     `}
     ${media.largeUp`
-      grid-column: 1 / 9;
+      grid-column: 2 / 10;
     `}
   }
 
   > aside {
     ${media.largeUp`
-      grid-column: 9 / 13;
+      grid-column: 10 / 13;
       margin-left: var(--5xl);
     `}
     ${media.mediumOnly`

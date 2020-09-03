@@ -69,7 +69,10 @@ const GlobalStyle = createGlobalStyle`
 		-webkit-tap-highlight-color: transparent;
 	}
 
-	strong, h1, h2 {
+	strong,
+	h1,
+	h2,
+	th {
 		font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
 	}
 	
@@ -209,6 +212,10 @@ const GlobalStyle = createGlobalStyle`
     border-collapse: collapse;
     width: 100%;
 	}
+
+	th {
+    text-align: left;
+  }
 
 	@media print {
 		body * {

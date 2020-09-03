@@ -84,9 +84,8 @@ export default function About() {
       <AboutMain>
         <h2>About Me</h2>
         <p>
-          <Mark background={"/highlight/about.svg"}>I'm a generalist</Mark>. I
-          love building useful and fun things, explaining ideas, making sense of
-          complexity.{" "}
+          I'm a generalist. I love building useful and fun things, explaining
+          ideas, making sense of complexity.{" "}
           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
@@ -99,9 +98,9 @@ export default function About() {
         </p>
         <p>
           I live in Budapest, Hungary. I studied business here and in Dublin,
-          then went on to learn to code at a software startup. Since 2016 I've
-          been in the media industry desigining, prototyping and testing tools
-          and experiences that enhance journalists' relationships with their
+          then learned to code at a software startup. Since 2016 I've been in
+          the media industry desigining, prototyping and testing tools and
+          experiences that enhance journalists' relationships with their
           readers.
         </p>
         <p>

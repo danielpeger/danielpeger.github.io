@@ -37,7 +37,7 @@ const List = styled.div`
 `
 
 const Heading = styled.h2`
-  grid-column: 1 / -1;
+  grid-column: 2 / -2;
   ${media.smallUp`
     margin-bottom: var(--s) !important;
   `}
@@ -58,6 +58,9 @@ const Card = styled(Link)`
 
   ${media.smallUp`
     grid-column: span 2;
+    &:first-child {
+      grid-column: 2 / 4;
+    }
 	`}
 
   ${media.xSmallOnly`
@@ -140,10 +143,10 @@ export default function Projects() {
     <ProjectsSection>
       <Heading>Projects I'm Most Proud Of</Heading>
       <List>
-        <Card to="/frontpages">
+        <Card to="/kinjanav">
           <Frontpages />
           <FrontpagesMobile className="mobile" />
-          <h3>Making Kinja Front Pages Modular</h3>
+          <h3>Making Kinja Navigation Coherent</h3>
         </Card>
         <Card to="/kds">
           <Kds />
