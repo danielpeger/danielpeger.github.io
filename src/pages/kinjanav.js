@@ -13,9 +13,61 @@ import {
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
 
-const ClickData = styled.table`
-  background-color: var(--lightgray);
+const ForkCenter = styled.div`
+  grid-row: span 2;
+  display: flex;
+  align-items: center;
+
+  &::after {
+    content: "";
+    height: 0;
+    width: 100%;
+    border-top: 1px solid var(--black);
+  }
 `
+
+const ForkTop = styled.div`
+  display: flex;
+  align-items: flex-end;
+
+  &::after {
+    content: "";
+    height: calc(var(--m) / 2);
+    width: 100%;
+    border-top: 1px solid var(--black);
+    border-left: 1px solid var(--black);
+  }
+`
+
+const ForkBottom = styled.div`
+  display: flex;
+  align-items: flex-start;
+
+  &::after {
+    content: "";
+    height: calc(var(--m) / 2);
+    width: 100%;
+    border-bottom: 1px solid var(--black);
+    border-left: 1px solid var(--black);
+  }
+`
+
+const ClickDataGrid = styled.div`
+  display: grid;
+  grid-template-columns: max-content 10px 10px max-content auto max-content;
+  font-size: var(--xs);
+  line-height: var(--m);
+`
+
+const Progress = styled.progress`
+  width: 100%;
+`
+const Category = styled.div`
+  grid-row: span 2;
+  display: flex;
+  align-items: center;
+`
+const SubCategory = styled.div``
 
 const UserGoalHeading = styled.tr`
   &:not(:first-child) th {
@@ -133,43 +185,31 @@ export default function KinjaNav() {
           <h2>Process</h2>
           <h3>Data and Assumptions</h3>
           <p>Google Analytics click events</p>
-          <ClickData>
-            <tr>
-              <th>
-                Sessions with navigation clicks as a proportion of all sessions
-              </th>
-            </tr>
-            <tr>
-              <td rowspan="2">Homepages</td>
-              <td>Network nav</td>
-              <td>
-                <progress value="445" max="1000"></progress>
-              </td>
-              <td>4.45%</td>
-            </tr>
-            <tr>
-              <td>Section nav</td>
-              <td>
-                <progress value="185" max="1000"></progress>
-              </td>
-              <td>1.85%</td>
-            </tr>
-            <tr>
-              <td rowspan="2">Article pages</td>
-              <td>Network nav</td>
-              <td>
-                <progress value="118" max="1000"></progress>
-              </td>
-              <td>1.18%</td>
-            </tr>
-            <tr>
-              <td>Section nav</td>
-              <td>
-                <progress value="101" max="1000"></progress>
-              </td>
-              <td>1.01%</td>
-            </tr>
-          </ClickData>
+          <div>
+            <h4>Network and section navigation click through rates</h4>
+            <ClickDataGrid>
+              <Category>Homepages</Category>
+              <ForkCenter />
+              <ForkTop />
+              <SubCategory>Network nav</SubCategory>
+              <Progress value="445" max="1000" />
+              <div>4.45%</div>
+              <ForkBottom />
+              <SubCategory>Section nav</SubCategory>
+              <Progress value="185" max="1000" />
+              <div>1.85%</div>
+              <Category>Article pages</Category>
+              <ForkCenter />
+              <ForkTop />
+              <SubCategory>Network nav</SubCategory>
+              <Progress value="118" max="1000" />
+              <div>1.18%</div>
+              <ForkBottom />
+              <SubCategory>Section nav</SubCategory>
+              <Progress value="101" max="1000" />
+              <div>1.01%</div>
+            </ClickDataGrid>
+          </div>
           <p>
             We were surprised to learn that the network nav has higher usage
             than section navs, especially on homepages.
