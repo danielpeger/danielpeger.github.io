@@ -1,0 +1,113 @@
+import React from "react"
+import styled from "styled-components"
+
+const UserGoalHeading = styled.tr`
+  &:not(:first-child) th {
+    padding-top: var(--xs);
+  }
+`
+
+const UserGoalRow = styled.tr`
+  background-color: rgba(247, 223, 99, ${props => (props.value - 8) / 13});
+
+  td {
+    color: rgba(0, 0, 0, ${props => props.value / 21});
+  }
+`
+
+const Table = styled.table`
+  th,
+  td {
+    font-size: var(--xs);
+    line-height: var(--m);
+  }
+
+  td {
+    padding: var(--4xs);
+  }
+`
+
+export default function UserGoalTable() {
+  return (
+    <Table>
+      <UserGoalHeading>
+        <th colspan="2">As a user I want to ... using the kinja nav.</th>
+      </UserGoalHeading>
+      <UserGoalRow value="21">
+        <td>know where I am</td>
+        <td>21</td>
+      </UserGoalRow>
+      <UserGoalRow value="21">
+        <td>go back to the front page, find more content</td>
+        <td>21</td>
+      </UserGoalRow>
+      <UserGoalRow value="18">
+        <td>
+          quickly go to a section of the site I like
+          (topic/tag/author/format/etc.)
+        </td>
+        <td>18</td>
+      </UserGoalRow>
+      <UserGoalRow value="17">
+        <td>find out what this site is about</td>
+        <td>17</td>
+      </UserGoalRow>
+      <UserGoalRow value="15">
+        <td>
+          access stuff in my profile: posts/comments I wrote/saved, change my
+          pic
+        </td>
+        <td>16</td>
+      </UserGoalRow>
+      <UserGoalRow value="14">
+        <td>know when someone replies to a comment I made</td>
+        <td>14</td>
+      </UserGoalRow>
+      <UserGoalRow value="10">
+        <td>find a specific post I read earlier </td>
+        <td>10</td>
+      </UserGoalRow>
+      <UserGoalRow value="8">
+        <td>
+          log out, because I'm either on a shared computer, or I have multiple
+          accounts
+        </td>
+        <td>8</td>
+      </UserGoalRow>
+      <UserGoalHeading>
+        <th colspan="2">As an author I want to ... using the kinja nav.</th>
+      </UserGoalHeading>
+      <UserGoalRow value="17">
+        <td>write a new post</td>
+        <td>17</td>
+      </UserGoalRow>
+      <UserGoalRow value="17">
+        <td>resume writing a post</td>
+        <td>17</td>
+      </UserGoalRow>
+      <UserGoalRow value="12">
+        <td>find and manage posts others wrote</td>
+        <td>12</td>
+      </UserGoalRow>
+      <UserGoalRow value="12">
+        <td>know if someone comments on my post</td>
+        <td>12</td>
+      </UserGoalRow>
+      <UserGoalHeading>
+        <th colspan="2">As an advertiser I want to ... using the kinja nav.</th>
+      </UserGoalHeading>
+      <UserGoalRow value="14">
+        <td>check on my sponsored site</td>
+        <td>14</td>
+      </UserGoalRow>
+      <UserGoalRow value="13">
+        <td>check on my sponsored section</td>
+        <td>13</td>
+      </UserGoalRow>
+      <UserGoalRow value="13">
+        <td>check on my sponsored post</td>
+        <td>13</td>
+      </UserGoalRow>
+    </Table>
+  )
+}

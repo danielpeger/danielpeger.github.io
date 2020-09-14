@@ -12,88 +12,8 @@ import {
   useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../assets/icon/linkArrow.svg"
-
-const ForkCenter = styled.div`
-  grid-row: span 2;
-  display: flex;
-  align-items: center;
-
-  &::after {
-    content: "";
-    height: 0;
-    width: 100%;
-    border-top: 1px solid var(--black);
-  }
-`
-
-const ForkTop = styled.div`
-  display: flex;
-  align-items: flex-end;
-
-  &::after {
-    content: "";
-    height: calc(var(--m) / 2);
-    width: 100%;
-    border-top: 1px solid var(--black);
-    border-left: 1px solid var(--black);
-  }
-`
-
-const ForkBottom = styled.div`
-  display: flex;
-  align-items: flex-start;
-
-  &::after {
-    content: "";
-    height: calc(var(--m) / 2);
-    width: 100%;
-    border-bottom: 1px solid var(--black);
-    border-left: 1px solid var(--black);
-  }
-`
-
-const ClickDataGrid = styled.div`
-  display: grid;
-  grid-template-columns: max-content 10px 10px max-content auto max-content;
-  font-size: var(--xs);
-  line-height: var(--m);
-`
-
-const Progress = styled.progress`
-  width: 100%;
-`
-const Category = styled.div`
-  grid-row: span 2;
-  display: flex;
-  align-items: center;
-`
-const SubCategory = styled.div``
-
-const UserGoalHeading = styled.tr`
-  &:not(:first-child) th {
-    padding-top: var(--xs);
-  }
-`
-
-const UserGoalRow = styled.tr`
-  background-color: rgba(247, 223, 99, ${props => (props.value - 8) / 13});
-
-  td {
-    color: rgba(0, 0, 0, ${props => props.value / 21});
-  }
-`
-
-const UserGoalTable = styled.table`
-  th,
-  td {
-    font-size: var(--xs);
-    line-height: var(--m);
-  }
-
-  td {
-    padding: var(--4xs);
-  }
-`
+import ClickData from "../components/ClickData"
+import UserGoalTable from "../components/UserGoalTable"
 
 export default function KinjaNav() {
   return (
@@ -113,7 +33,7 @@ export default function KinjaNav() {
         </ProjectTitle>
         <ProjectMain>
           <Img fluid={useAsset("ccbp/hero.jpg")} />
-          <h2>Abstract</h2>
+          <h2>In a nutshell</h2>
           <p>
             By 2018 Kinja had become a full-fledged publishing platform with
             rich discovery and presentation features, but navigation lagged
@@ -185,124 +105,18 @@ export default function KinjaNav() {
           <h2>Process</h2>
           <h3>Data and Assumptions</h3>
           <p>Google Analytics click events</p>
-          <div>
-            <h4>Network and section navigation click through rates</h4>
-            <ClickDataGrid>
-              <Category>Homepages</Category>
-              <ForkCenter />
-              <ForkTop />
-              <SubCategory>Network nav</SubCategory>
-              <Progress value="445" max="1000" />
-              <div>4.45%</div>
-              <ForkBottom />
-              <SubCategory>Section nav</SubCategory>
-              <Progress value="185" max="1000" />
-              <div>1.85%</div>
-              <Category>Article pages</Category>
-              <ForkCenter />
-              <ForkTop />
-              <SubCategory>Network nav</SubCategory>
-              <Progress value="118" max="1000" />
-              <div>1.18%</div>
-              <ForkBottom />
-              <SubCategory>Section nav</SubCategory>
-              <Progress value="101" max="1000" />
-              <div>1.01%</div>
-            </ClickDataGrid>
-          </div>
+          <ClickData />
           <p>
             We were surprised to learn that the network nav has higher usage
-            than section navs, especially on homepages.
+            than section navs, especially on homepages and given that the
+            network nav was hidden on small screens.
           </p>
           <p>
             We continued by listing user goals and ranking them in order of
             assumed importance - basing our assumptions on click data and
             previous qualitative research.
           </p>
-          <UserGoalTable>
-            <UserGoalHeading>
-              <th colspan="2">As a user I want to ... using the kinja nav.</th>
-            </UserGoalHeading>
-            <UserGoalRow value="21">
-              <td>know where I am</td>
-              <td>21</td>
-            </UserGoalRow>
-            <UserGoalRow value="21">
-              <td>go back to the front page, find more content</td>
-              <td>21</td>
-            </UserGoalRow>
-            <UserGoalRow value="18">
-              <td>
-                quickly go to a section of the site I like
-                (topic/tag/author/format/etc.)
-              </td>
-              <td>18</td>
-            </UserGoalRow>
-            <UserGoalRow value="17">
-              <td>find out what this site is about</td>
-              <td>17</td>
-            </UserGoalRow>
-            <UserGoalRow value="15">
-              <td>
-                access stuff in my profile: posts/comments I wrote/saved, change
-                my pic
-              </td>
-              <td>16</td>
-            </UserGoalRow>
-            <UserGoalRow value="14">
-              <td>know when someone replies to a comment I made</td>
-              <td>14</td>
-            </UserGoalRow>
-            <UserGoalRow value="10">
-              <td>find a specific post I read earlier </td>
-              <td>10</td>
-            </UserGoalRow>
-            <UserGoalRow value="8">
-              <td>
-                log out, because I'm either on a shared computer, or I have
-                multiple accounts
-              </td>
-              <td>8</td>
-            </UserGoalRow>
-            <UserGoalHeading>
-              <th colspan="2">
-                As an author I want to ... using the kinja nav.
-              </th>
-            </UserGoalHeading>
-            <UserGoalRow value="17">
-              <td>write a new post</td>
-              <td>17</td>
-            </UserGoalRow>
-            <UserGoalRow value="17">
-              <td>resume writing a post</td>
-              <td>17</td>
-            </UserGoalRow>
-            <UserGoalRow value="12">
-              <td>find and manage posts others wrote</td>
-              <td>12</td>
-            </UserGoalRow>
-            <UserGoalRow value="12">
-              <td>know if someone comments on my post</td>
-              <td>12</td>
-            </UserGoalRow>
-            <UserGoalHeading>
-              <th colspan="2">
-                As an advertiser I want to ... using the kinja nav.
-              </th>
-            </UserGoalHeading>
-            <UserGoalRow value="14">
-              <td>check on my sponsored site</td>
-              <td>14</td>
-            </UserGoalRow>
-            <UserGoalRow value="13">
-              <td>check on my sponsored section</td>
-              <td>13</td>
-            </UserGoalRow>
-            <UserGoalRow value="13">
-              <td>check on my sponsored post</td>
-              <td>13</td>
-            </UserGoalRow>
-          </UserGoalTable>
+          <UserGoalTable />
           <h3>First round of ideation</h3>
           <p>
             Then we did a bit of competitor analysis, and had a design
@@ -430,10 +244,11 @@ export default function KinjaNav() {
             <p>Navigation redesign</p>
           </section>
           <section>
-            <h3>Role</h3>
+            <h3>My role</h3>
             <ul>
-              <li>User testing</li>
+              <li>UX design</li>
               <li>Visual design</li>
+              <li>User testing</li>
             </ul>
           </section>
           <section>

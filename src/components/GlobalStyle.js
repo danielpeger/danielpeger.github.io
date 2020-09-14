@@ -7,10 +7,12 @@ const scale = 1.16
 export const Root = styled.main`
 	/* Colors */
 	--black: #000;
-	--darkgray: #48453C;
-	--gray: #626058;
-	--lightgray: #E6E4E1;
-	--white: #fff;
+	--darkgray: #48453C; /* hover */
+	--gray: #626058; /* secondary text */
+	--midgray: #A6A29D; /* tertiary text */
+	--lightgray: #E0DDD8; /* border */
+	--whitesmoke: #F5F4F0; /* background */
+	--white: #FFF;
 	--highlight: #F7DF63;
 
 	/* Typography */
@@ -47,9 +49,11 @@ export const Root = styled.main`
 
 const GlobalStyle = createGlobalStyle`
 	@font-face {
+		font-display: fallback;
 		font-family: Konsole;
 		src: url(${Konsole}) format("truetype-variations");
-		font-weight: 1 900;
+		font-weight: 1 999;
+		font-style: normal;
 	}
 
 	html {
@@ -112,6 +116,7 @@ const GlobalStyle = createGlobalStyle`
 		margin-bottom: var(--xs);
 	}
 
+	h4,
 	p,
 	ul,
 	ol,
@@ -122,8 +127,17 @@ const GlobalStyle = createGlobalStyle`
 		line-height: var(--xl);
 		font-size: var(--m);
 		margin: 0;
-		&:not(:last-child) {
-			margin-bottom: var(--s);
+	}
+
+	main {
+		> h4,
+		> p,
+		> ul,
+		> ol,
+		> table {
+			&:not(:last-child) {
+				margin-bottom: var(--s);
+			}
 		}
 	}
 
