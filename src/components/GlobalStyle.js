@@ -49,7 +49,6 @@ export const Root = styled.main`
 
 const GlobalStyle = createGlobalStyle`
 	@font-face {
-		font-display: fallback;
 		font-family: Konsole;
 		src: url(${Konsole}) format("truetype-variations");
 		font-weight: 1 999;

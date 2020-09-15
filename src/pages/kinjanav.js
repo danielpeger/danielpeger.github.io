@@ -14,6 +14,7 @@ import {
 import LinkArrow from "../assets/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
+import ImageSlider from "../components/ImageSlider"
 
 export default function KinjaNav() {
   return (
@@ -32,7 +33,10 @@ export default function KinjaNav() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Img fluid={useAsset("ccbp/hero.jpg")} />
+          <ImageSlider
+            firstImagePath="kinjanav/vertical-after.jpg"
+            secondImagePath="kinjanav/vertical-before.jpg"
+          />
           <h2>In a nutshell</h2>
           <p>
             By 2018 Kinja had become a full-fledged publishing platform with
@@ -118,6 +122,7 @@ export default function KinjaNav() {
           </p>
           <UserGoalTable />
           <h3>First round of ideation</h3>
+          <Img fluid={useAsset("kinjanav/sketches.jpg")} />
           <p>
             Then we did a bit of competitor analysis, and had a design
             sprint-style whiteboarding session: we skecthed out a couple of
@@ -144,6 +149,7 @@ export default function KinjaNav() {
             processed data.
           </p>
           {/* Illustration: pingpong, tasks, scoring */}
+          <Img fluid={useAsset("kinjanav/scoring.png")} />
           <h4>Findings on the first round, grouped by user goals</h4>
           <table>
             <tr>
@@ -211,7 +217,7 @@ export default function KinjaNav() {
             </li>
           </ul>
           <h3>Second round of testing</h3>
-          <h4>Findings of second round of testing</h4>
+          <h4>Findings from second round of testing</h4>
           <h2>Implementation and Outcomes</h2>
           <p>
             Turns out many people find the black network bar useful. A/B
