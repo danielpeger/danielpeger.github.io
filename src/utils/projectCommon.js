@@ -76,11 +76,12 @@ export const ProjectTitle = styled.h1`
     `}
   }
 `
-export const useAsset = path => {
+
+export const useAsset = (path, returnPublicUrl = false) => {
   const file = useStaticQuery(query).allFile.edges.find(edge =>
     edge.node.relativePath.includes(path)
   )
-  if (file.node.childImageSharp) {
+  if (file.node.childImageSharp && !returnPublicUrl) {
     return file.node.childImageSharp.fluid
   } else {
     return file.node.publicURL

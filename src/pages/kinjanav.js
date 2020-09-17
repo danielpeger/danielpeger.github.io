@@ -14,7 +14,19 @@ import {
 import LinkArrow from "../assets/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
-import ImageSlider from "../components/ImageSlider"
+import ReactCompareImage from "react-compare-image"
+
+const StyledReactCompareImage = styled.div`
+  > div {
+    cursor: col-resize;
+    user-select: none;
+    touch-action: pan-x;
+
+    div div {
+      box-shadow: none !important;
+    }
+  }
+`
 
 export default function KinjaNav() {
   return (
@@ -33,10 +45,16 @@ export default function KinjaNav() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <ImageSlider
-            firstImagePath="kinjanav/vertical-after.jpg"
-            secondImagePath="kinjanav/vertical-before.jpg"
-          />
+          <StyledReactCompareImage>
+            <ReactCompareImage
+              leftImage={useAsset("kinjanav/vertical-after.webp", true)}
+              rightImage={useAsset("kinjanav/vertical-before.webp", true)}
+              hover={true}
+              handle={<React.Fragment />}
+              sliderLineWidth={4}
+              sliderLineColor="var(--highlight)"
+            />
+          </StyledReactCompareImage>
           <h2>In a nutshell</h2>
           <p>
             By 2018 Kinja had become a full-fledged publishing platform with
