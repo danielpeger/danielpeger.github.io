@@ -33,10 +33,6 @@ export default function KinjaNav() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <CompareImages
-            leftSrc="kinjanav/vertical-after.jpg"
-            rightSrc="kinjanav/vertical-before.jpg"
-          />
           <h2>In a nutshell</h2>
           <p>
             By 2018 Kinja had become a full-fledged publishing platform with
@@ -122,7 +118,10 @@ export default function KinjaNav() {
           </p>
           <UserGoalTable />
           <h3>First round of ideation</h3>
-          <Img fluid={useAsset("kinjanav/sketches.jpg")} />
+          <figure>
+            <Img fluid={useAsset("kinjanav/sketches.jpg")} />
+            <figcaption>Some of our initial sketches</figcaption>
+          </figure>
           <p>
             Then we did a bit of competitor analysis, and had a design
             sprint-style whiteboarding session: we skecthed out a couple of
@@ -149,7 +148,10 @@ export default function KinjaNav() {
             processed data.
           </p>
           {/* Illustration: pingpong, tasks, scoring */}
-          <Img fluid={useAsset("kinjanav/scoring.png")} />
+          <figure>
+            <Img fluid={useAsset("kinjanav/scoring.png")} />
+            <figcaption>Task scoring</figcaption>
+          </figure>
           <h4>Findings on the first round, grouped by user goals</h4>
           <table>
             <tr>
@@ -218,7 +220,7 @@ export default function KinjaNav() {
           </ul>
           <h3>Second round of testing</h3>
           <h4>Findings from second round of testing</h4>
-          <h2>Implementation and Outcomes</h2>
+          <h2>Implementation</h2>
           <p>
             Turns out many people find the black network bar useful. A/B
             Experiment with removing the black network navigation bar: a drop in
@@ -233,6 +235,18 @@ export default function KinjaNav() {
             navigation bar improved CTR" "Nav CTR improved or stayed the same on
             the frontpage and permalink."
           </p>
+          <figure>
+            <CompareImages
+              leftSrc="kinjanav/vertical-after.jpg"
+              rightSrc="kinjanav/vertical-before.jpg"
+            />
+            <figcaption>
+              <a href="https://earther.gizmodo.com/">Earther</a> before (right)
+              and after (left). Slide to compare.
+            </figcaption>
+          </figure>
+
+          <h2>Outcomes</h2>
         </ProjectMain>
         <ProjectAside>
           <section>

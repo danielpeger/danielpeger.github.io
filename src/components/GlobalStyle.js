@@ -133,7 +133,8 @@ const GlobalStyle = createGlobalStyle`
 		> p,
 		> ul,
 		> ol,
-		> table {
+		> table,
+		> figure {
 			&:not(:last-child) {
 				margin-bottom: var(--s);
 			}
@@ -229,6 +230,18 @@ const GlobalStyle = createGlobalStyle`
 	th {
     text-align: left;
   }
+
+	figure {
+		margin: 0;
+		padding: 0;
+	}
+
+	figcaption {
+		margin-top: var(--3xs);
+		color: var(--gray);
+		line-height: var(--s);
+		font-size: var(--xxs);
+	}
 
 	@media print {
 		body * {

@@ -15,7 +15,7 @@ const StyledReactCompareImage = styled.div`
   }
 `
 
-export default function CompareImages(leftSrc, rightSrc) {
+export default function CompareImages({ leftSrc, rightSrc }) {
   return (
     <StyledReactCompareImage>
       <ReactCompareImage
