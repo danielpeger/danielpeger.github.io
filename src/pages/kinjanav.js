@@ -11,7 +11,7 @@ import {
   ProjectAside,
   useAsset,
 } from "../utils/projectCommon"
-import LinkArrow from "../assets/icon/linkArrow.svg"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
@@ -22,7 +22,7 @@ export default function KinjaNav() {
       <SEO
         title={`Making Kinja Navigation Coherent - Daniel PÃ©ger`}
         pathname={"kinjanav"}
-        image={"/ccbpMetaImage.jpg"}
+        image={"/ccbp/meta.jpg"}
       />
       <GlobalStyle />
       <Nav />
@@ -282,7 +282,7 @@ export default function KinjaNav() {
           </section>
         </ProjectAside>
       </ProjectSection>
-      <Nav prev="/indexhu" />
+      <Nav next="/kds" />
     </Root>
   )
 }

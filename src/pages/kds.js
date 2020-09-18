@@ -11,15 +11,15 @@ import {
   ProjectAside,
   useAsset,
 } from "../utils/projectCommon"
-import LinkArrow from "../assets/icon/linkArrow.svg"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 
 export default function Kinja() {
   return (
     <Root>
       <SEO
         title={`Shaping Kinja’s Product Language - Daniel Péger`}
-        pathname={"kinja"}
-        image={"/kinjaMetaImage.jpg"}
+        pathname={"kds"}
+        image={"/kds/meta.jpg"}
       />
       <GlobalStyle />
       <Nav />
@@ -128,7 +128,7 @@ export default function Kinja() {
           </section>
         </ProjectAside>
       </ProjectSection>
-      <Nav prev="/frontpages" next="/indexhu" />
+      <Nav prev="/kinjanav" next="/indexhu" />
     </Root>
   )
 }

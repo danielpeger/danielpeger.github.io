@@ -13,9 +13,9 @@ import {
   ProjectAside,
   useAsset,
 } from "../utils/projectCommon"
-import LinkArrow from "../assets/icon/linkArrow.svg"
-import FourplusStarts from "../assets/indexhu/fourplusStarts.svg"
-import ThreeplusStarts from "../assets/indexhu/threeplusStarts.svg"
+import LinkArrow from "../../static/icon/linkArrow.svg"
+import FourplusStarts from "../../static/indexhu/fourplusStarts.svg"
+import ThreeplusStarts from "../../static/indexhu/threeplusStarts.svg"
 
 const Rating = styled.strong`
   display: inline-block;
@@ -38,7 +38,7 @@ export default function Indexhu() {
       <SEO
         title={`Refreshing Index for iOS - Daniel Péger`}
         pathname={"indexhu"}
-        image={"/indexhuMetaImage.jpg"}
+        image={"/indexhu/metas.jpg"}
       />
       <GlobalStyle />
       <Nav />

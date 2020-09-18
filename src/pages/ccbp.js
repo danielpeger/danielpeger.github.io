@@ -10,7 +10,7 @@ import {
   ProjectAside,
   useAsset,
 } from "../utils/projectCommon"
-import LinkArrow from "../assets/icon/linkArrow.svg"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 
 export default function CCBP() {
   return (
@@ -18,7 +18,7 @@ export default function CCBP() {
       <SEO
         title={`Organizing Creative Code Budapest - Daniel Péger`}
         pathname={"ccbp"}
-        image={"/ccbpMetaImage.jpg"}
+        image={"/ccbp/meta.jpg"}
       />
       <GlobalStyle />
       <Nav />

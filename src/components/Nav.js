@@ -3,7 +3,7 @@ import styled, { css } from "styled-components"
 import media from "../utils/media"
 import { Link } from "gatsby"
 import Section from "./Section"
-import ArrowLeft from "../assets/icon/arrowLeft.svg"
+import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 const NavElement = styled(Section)`
   ${props =>
@@ -29,12 +29,18 @@ const NavElement = styled(Section)`
 `
 
 const H3 = styled.h3`
-  grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
   margin: 0;
   font-variation-settings: "wght" calc(var(--regular) + 100),
     "wdth" var(--narrow);
+
+  ${media.mediumDown`
+    grid-column: 1 / -1;
+  `}
+  ${media.largeUp`
+    grid-column: 2 / -2;
+  `}
 `
 
 const NavLink = styled(Link)`

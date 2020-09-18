@@ -3,7 +3,7 @@ import { Link } from "gatsby"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import ArrowLeft from "../assets/icon/arrowLeft.svg"
+import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 export default function FourOFour() {
   return (

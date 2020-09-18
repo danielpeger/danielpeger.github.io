@@ -4,7 +4,7 @@ module.exports = {
     description:
       "Dani is a product designer and developer from Budapest, currently working on kinja, previously index.hu and battlejungle.",
     url: "https://danielpeger.github.io",
-    image: "/indexMetaImage.jpg",
+    image: "/indexMeta.jpg",
   },
   plugins: [
     {
@@ -20,20 +20,20 @@ module.exports = {
     {
       resolve: `gatsby-plugin-sharp`,
       options: {
-        defaultQuality: 75,
+        defaultQuality: 100,
       },
     },
     {
       resolve: `gatsby-transformer-sharp`,
       options: {
-        defaultQuality: 75,
+        defaultQuality: 100,
       },
     },
     {
       resolve: `gatsby-source-filesystem`,
       options: {
-        name: `assets`,
-        path: `${__dirname}/src/assets/`,
+        name: `static`,
+        path: `${__dirname}/static`,
       },
     },
     {

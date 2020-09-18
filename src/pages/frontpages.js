@@ -12,15 +12,15 @@ import {
   useAsset,
 } from "../utils/projectCommon"
 import Mark from "../components/Mark"
-import LinkArrow from "../assets/icon/linkArrow.svg"
+import LinkArrow from "../../static/icon/linkArrow.svg"
 
 export default function Frontpages() {
   return (
     <Root>
       <SEO
         title={`Making Kinja Front Pages Modular - Daniel Péger`}
-        pathname={"onion"}
-        image={"/onionMetaImage.jpg"}
+        pathname={"frontpages"}
+        image={"/frontpages/meta.jpg"}
       />
       <GlobalStyle />
       <Nav />
