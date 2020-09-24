@@ -15,6 +15,50 @@ import LinkArrow from "../../static/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
+import Yep from "../../static/icon/yep.svg"
+import Nope from "../../static/icon/nope.svg"
+
+const LearningsTable = styled.table`
+  tr {
+    vertical-align: top;
+  }
+
+  td {
+    line-height: var(--l);
+    font-size: var(--s);
+
+    div {
+      margin-bottom: var(--4xs);
+    }
+  }
+
+  tr:not(:first-child) td {
+    padding-top: var(--m);
+  }
+
+  tr:not(:last-child) td:not(:first-child) {
+    padding-bottom: var(--m);
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  td:not(:last-child) {
+    padding-right: var(--3xs);
+  }
+
+  td:nth-child(2) {
+    width: 33%;
+  }
+`
+
+const Allcaps = styled.strong`
+  text-transform: uppercase;
+  line-height: var(--s);
+  font-size: var(--xxs);
+
+  &:not(:last-child) {
+    padding-right: var(--xxs);
+  }
+`
 
 export default function KinjaNav() {
   return (
@@ -132,7 +176,7 @@ export default function KinjaNav() {
             ourt current nav. I designed Kibbon, a concept based on a
             ribbon-style networtk nav.
           </p>
-          {/* Illustration: initial prototypes */}
+          {/* Illustration: prototypes (interactive?) */}
           <h3>First round of testing</h3>
           <p>
             This project was a watershed for us in qualitative testing. The
@@ -148,58 +192,157 @@ export default function KinjaNav() {
             processed data.
           </p>
           {/* Illustration: pingpong, tasks, scoring */}
+          <p>
+            We interviewed 3-4 people per concept, 14 people in total. Mobile
+            and desktop prototypes were shown to equal number of people. We
+            asked interviewees to perform 5 tasks and rated prototypes on a
+            3-step scale (success/mixed/fail). The tasks were the following:
+          </p>
+          <ul>
+            <li>“What site are you on?”</li>
+            <li>“How'd you go about finding out more about this site?”</li>
+            <li>
+              “How'd you go about finding an article you read here a few days
+              ago?”
+            </li>
+            <li>“How'd you change your profile picture?”</li>
+            <li>"How'd you check if there's a new video up?”</li>
+          </ul>
           <figure>
             <Img fluid={useAsset("kinjanav/scoring.png")} />
-            <figcaption>Task scoring</figcaption>
+            <figcaption>Task scoring sheet</figcaption>
           </figure>
-          <h4>Findings on the first round, grouped by user goals</h4>
-          <table>
+          <p>
+            We also asked a couple of qualitative and attitudinal questions
+            during debriefing:
+          </p>
+          <ul>
+            <li>“How would you describe Gizmodo to a friend?”</li>
+            <li>“How would you describe Paleofuture to a friend?”</li>
+            <li>
+              “What do you think the relationship between Gizmodo and
+              Paleofuture is?”
+            </li>
+            <li>“What other sites is Gizmodo affiliated with?”</li>
+            <li>
+              "How does this site compare to the ones you read? What do you like
+              and dislike about it?”
+            </li>
+          </ul>
+          <h4>Findings on the first round</h4>
+          <LearningsTable>
             <tr>
-              <th>"Find what I'm looking for"</th>
-            </tr>
-            <tr>
-              <td>Familiar beats bespoke when it comes to icons.</td>
               <td>
-                {/* Illustration: familiar vs bespoke*/}- "Three lines means
-                more..." - x% search task completion rate
-                {/* Illustration: bespoke */}- "The explore button is really
-                ambigous." - "I think the grid icpon would take me to more
-                articles." - y% tesk completion rate
+                <Yep />
+              </td>
+              <td>
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>Know where I am</Allcaps>{" "}
+                  <Allcaps>go back to the front page</Allcaps>
+                </div>
+                Keeping the site logo at consistent place across pages helps
+                orient people.
               </td>
             </tr>
             <tr>
-              <th>"know where I am"</th>
-            </tr>
-            <tr>
-              <td>A tab-bar like section nav helps establish hierarchy</td>
               <td>
-                {/* Illustration: subnav */} "These are sections of the main
-                site"
+                <Nope />
+              </td>
+              <td>
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>Know where I am</Allcaps>
+                </div>
+                Section logo next to the site logo confused people when we asked
+                them what site they're on.
               </td>
             </tr>
             <tr>
               <td>
-                <small>User goal: "find out what this site is about"</small>
-                <span>Taglines help a lot</span>
+                <Nope />
               </td>
               <td>
-                {/* Illustration: tagline next to logo, tegline next to menu item */}{" "}
-                x out of 10 people referenced tagline when we asked them to
-                describe the site or section.
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>Know where I am</Allcaps>
+                </div>
+                Sections header were repeatedly confused for an ad.
               </td>
             </tr>
             <tr>
-              <td>Our solutions to section branding don't work</td>
               <td>
-                {/* Illustration: section banner */} When asked to describe the
-                page almost all participant thought the full-bleed section
-                header was an ad.
-                {/* Illustration: section logo next to site logo */} "Oh I
-                didn't notice the 'G'." "I thought Paleofuture was another
-                blog."
+                <Yep />
+              </td>
+              <td>
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>Know where I am</Allcaps>
+                  <Allcaps>quickly go to a section</Allcaps>
+                </div>
+                A tab-bar like section nav with exactly one active item helps
+                orient people and establish hierarchy. "These are sections of
+                the main site"
               </td>
             </tr>
-          </table>
+            <tr>
+              <td>
+                <Nope />
+              </td>
+              <td>
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>find articles</Allcaps>
+                  <Allcaps>access profile features</Allcaps>
+                </div>
+                Our bespoke icon ideas confused people when trying to navigate.
+                "The explore button is really ambigous." "I think the grid icon
+                would take me to more articles."
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <Yep />
+              </td>
+              <td>
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>find articles</Allcaps>
+                  <Allcaps>access profile features</Allcaps>
+                </div>
+                Prototypes with familiar icons had 100% completion rate on taks
+                #3 and #4.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <Yep />
+              </td>
+              <td>
+                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
+              </td>
+              <td>
+                <div>
+                  <Allcaps>find out what this site is about</Allcaps>
+                </div>
+                On prototypes where a tagline was presented next to the logo,
+                almost all participants referenced it when asked to describe the
+                site.
+              </td>
+            </tr>
+          </LearningsTable>
           <h3>2nd round of ideation</h3>
           <p>
             With the learnings in our hand we did an other round of wireframing,
