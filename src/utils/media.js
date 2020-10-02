@@ -1,9 +1,10 @@
 import { css } from "styled-components"
 
 const small = 600 //mobile
-const medium = 900 //tablet
-const large = 1300 //laptop
-const xLarge = 1800 //desktop
+const medium = 800 //tablet
+const large = 1000 //tablet
+const xlarge = 1300 //laptop
+const xxlarge = 1800 //desktop
 
 export const breakpoints = {
   xSmallMax: small - 1,
@@ -12,8 +13,10 @@ export const breakpoints = {
   mediumMin: medium,
   mediumMax: large - 1,
   largeMin: large,
-  largeMax: xLarge - 1,
-  xLargeMin: xLarge,
+  largeMax: xlarge - 1,
+  xlargeMin: xlarge,
+  xlargeMax: xxlarge - 1,
+  xxlargeMin: xxlarge,
 }
 
 export default {
@@ -67,8 +70,23 @@ export default {
       ${css(...args)}
     }
   `,
-  xLargeOnly: (...args) => css`
-    @media only screen and (min-width: ${breakpoints.xLargeMin}px) {
+  xlargeOnly: (...args) => css`
+    @media only screen and (min-width: ${breakpoints.xlargeMin}px) and (max-width: ${breakpoints.xlargeMax}px) {
+      ${css(...args)}
+    }
+  `,
+  xlargeDown: (...args) => css`
+    @media only screen and (max-width: ${breakpoints.xlargeMax}px) {
+      ${css(...args)}
+    }
+  `,
+  xlargeUp: (...args) => css`
+    @media only screen and (min-width: ${breakpoints.xlargeMin}px) {
+      ${css(...args)}
+    }
+  `,
+  xxlargeOnly: (...args) => css`
+    @media only screen and (min-width: ${breakpoints.xxlargeMin}px) {
       ${css(...args)}
     }
   `,

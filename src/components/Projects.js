@@ -29,7 +29,7 @@ const List = styled.div`
   `}
   ${media.mediumOnly`
     display: flex;
-    grid-column: span 7;
+    grid-column: span 8;
   `}
   ${media.largeUp`
     display: contents;
@@ -37,12 +37,18 @@ const List = styled.div`
 `
 
 const Heading = styled.h2`
-  grid-column: 2 / -2;
+  
   ${media.smallUp`
     margin-bottom: var(--s) !important;
   `}
   ${media.xSmallOnly`
     margin-bottom: var(--l) !important;
+  `}
+  ${media.mediumDown`
+    grid-column: 1 / -1;
+  `}
+  ${media.largeUp`
+    grid-column: 2 / -2;
   `}
 `
 
@@ -58,9 +64,11 @@ const Card = styled(Link)`
 
   ${media.smallUp`
     grid-column: span 2;
-    &:first-child {
-      grid-column: 2 / 4;
-    }
+    ${media.largeUp`
+      &:first-child {
+        grid-column: 2 / 4;
+      }
+    `}
 	`}
 
   ${media.xSmallOnly`

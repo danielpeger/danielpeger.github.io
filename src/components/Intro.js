@@ -28,10 +28,18 @@ const DesktopHeadshot = styled(Img)`
     display: none;
   `}
   ${media.smallOnly`
-    grid-column: 2 / 4;
+    grid-column: 1 / 4;
     margin-bottom: var(--s);
   `}
-  ${media.mediumUp`
+  ${media.mediumOnly`
+    grid-column: 1 / 5;
+    grid-row: 1;
+  `}
+  ${media.largeOnly`
+    grid-column: 2 / 6;
+    grid-row: 1;
+  `}
+  ${media.xlargeUp`
     grid-column: 2 / 6;
     grid-row: 1;
   `}
@@ -41,7 +49,7 @@ const IntroText = styled.div`
     grid-column: 1 / -1;
   `}
   ${media.mediumOnly`
-    grid-column: 5 / -1;
+    grid-column: 4 / -1;
     grid-row: 1;
     z-index: 2;
     background: var(--white);

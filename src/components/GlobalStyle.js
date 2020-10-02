@@ -29,10 +29,11 @@ export const Root = styled.main`
 
 	/* Sizes */
 	${media.xSmallOnly`--m: 16px;`}
-	${media.smallOnly`--m: 17px;`}
-	${media.mediumOnly`--m: 18px;`}
-	${media.largeOnly`--m: 19px;`}
-	${media.xLargeOnly`--m: 20px;`}
+	${media.smallOnly`--m: 16px;`}
+	${media.mediumOnly`--m: 17px;`}
+	${media.largeOnly`--m: 18px;`}
+	${media.xlargeOnly`--m: 19px;`}
+	${media.xxlargeOnly`--m: 20px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});

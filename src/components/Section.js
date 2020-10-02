@@ -29,10 +29,10 @@ const Section = styled.section`
     grid-column-gap: var(--xs);
   `}
   ${media.largeOnly`
-    max-width: calc(${breakpoints.largeMin}px - (2 * var(--6xl)));
-  `}
-  ${media.xLargeOnly`
     max-width: calc(${breakpoints.largeMin}px - (2 * var(--l)));
+  `}
+  ${media.xlargeUp`
+    max-width: calc(${breakpoints.xlargeMin}px - (2 * var(--6xl)));
   `}
 
   > main {
