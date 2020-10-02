@@ -1,5 +1,4 @@
 import React from "react"
-import styled from "styled-components"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
@@ -15,50 +14,8 @@ import LinkArrow from "../../static/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
-import Yep from "../../static/icon/yep.svg"
-import Nope from "../../static/icon/nope.svg"
-
-const LearningsTable = styled.table`
-  tr {
-    vertical-align: top;
-  }
-
-  td {
-    line-height: var(--l);
-    font-size: var(--s);
-
-    div {
-      margin-bottom: var(--4xs);
-    }
-  }
-
-  tr:not(:first-child) td {
-    padding-top: var(--m);
-  }
-
-  tr:not(:last-child) td:not(:first-child) {
-    padding-bottom: var(--m);
-    border-bottom: 1px solid var(--lightgray);
-  }
-
-  td:not(:last-child) {
-    padding-right: var(--3xs);
-  }
-
-  td:nth-child(2) {
-    width: 33%;
-  }
-`
-
-const Allcaps = styled.strong`
-  text-transform: uppercase;
-  line-height: var(--s);
-  font-size: var(--xxs);
-
-  &:not(:last-child) {
-    padding-right: var(--xxs);
-  }
-`
+import LearningsTable from "../components/LearningsTable"
+import Video from "../components/Video"
 
 export default function KinjaNav() {
   return (
@@ -108,6 +65,14 @@ export default function KinjaNav() {
             have the top logo and navigation links change or even disappear
             completely.
           </p>
+          <figure>
+            <Video src={useAsset("kinjanav/problem.mp4")} loop />
+            <figcaption>
+              Clicking on a Muse story on the Jezebel home page. Notice how the
+              nav collapses on the story page.
+            </figcaption>
+          </figure>
+
           <p>We set out 3 business goals</p>
           <ul>
             <li>
@@ -162,10 +127,6 @@ export default function KinjaNav() {
           </p>
           <UserGoalTable />
           <h3>First round of ideation</h3>
-          <figure>
-            <Img fluid={useAsset("kinjanav/sketches.jpg")} />
-            <figcaption>Some of our initial sketches</figcaption>
-          </figure>
           <p>
             Then we did a bit of competitor analysis, and had a design
             sprint-style whiteboarding session: we skecthed out a couple of
@@ -230,125 +191,17 @@ export default function KinjaNav() {
             </li>
           </ul>
           <h4>Findings on the first round</h4>
-          <LearningsTable>
-            <tr>
-              <td>
-                <Yep />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>Know where I am</Allcaps>{" "}
-                  <Allcaps>go back to the front page</Allcaps>
-                </div>
-                Keeping the site logo at consistent place across pages helps
-                orient people.
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <Nope />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>Know where I am</Allcaps>
-                </div>
-                Section logo next to the site logo confused people when we asked
-                them what site they're on.
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <Nope />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>Know where I am</Allcaps>
-                </div>
-                Sections header were repeatedly confused for an ad.
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <Yep />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>Know where I am</Allcaps>
-                  <Allcaps>quickly go to a section</Allcaps>
-                </div>
-                A tab-bar like section nav with exactly one active item helps
-                orient people and establish hierarchy. "These are sections of
-                the main site"
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <Nope />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>find articles</Allcaps>
-                  <Allcaps>access profile features</Allcaps>
-                </div>
-                Our bespoke icon ideas confused people when trying to navigate.
-                "The explore button is really ambigous." "I think the grid icon
-                would take me to more articles."
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <Yep />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>find articles</Allcaps>
-                  <Allcaps>access profile features</Allcaps>
-                </div>
-                Prototypes with familiar icons had 100% completion rate on taks
-                #3 and #4.
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <Yep />
-              </td>
-              <td>
-                <Img fluid={useAsset("kinjanav/logoattop.jpg")} />
-              </td>
-              <td>
-                <div>
-                  <Allcaps>find out what this site is about</Allcaps>
-                </div>
-                On prototypes where a tagline was presented next to the logo,
-                almost all participants referenced it when asked to describe the
-                site.
-              </td>
-            </tr>
-          </LearningsTable>
+          <LearningsTable />
           <h3>2nd round of ideation</h3>
           <p>
             With the learnings in our hand we did an other round of wireframing,
             we merged the elements of prevous designs that worked and threw out
             the ones that didn't.
           </p>
+          <figure>
+            <Img fluid={useAsset("kinjanav/sketches.jpg")} />
+            <figcaption>Some of our sketches from the second round</figcaption>
+          </figure>
           <ul>
             <li>Mostly based on kibbon</li>
             <li>Top logo doesn't change when you navigate</li>
@@ -372,24 +225,47 @@ export default function KinjaNav() {
             because the dropdown isn't the experience we want to give for
             browsing our sites.
           </p>
-          <p>
-            A/B test: "the new nav performed better or the same as what we have"
-            "Moving the search and profile menu out of the black network
-            navigation bar improved CTR" "Nav CTR improved or stayed the same on
-            the frontpage and permalink."
-          </p>
           <figure>
             <CompareImages
               leftSrc="kinjanav/vertical-after.jpg"
               rightSrc="kinjanav/vertical-before.jpg"
             />
             <figcaption>
-              <a href="https://earther.gizmodo.com/">Earther</a> before (right)
+              <a href="https://jezebel.com/">Site home page</a> before (right)
               and after (left). Slide to compare.
             </figcaption>
           </figure>
-
+          <figure>
+            <CompareImages
+              leftSrc="kinjanav/vertical-after.jpg"
+              rightSrc="kinjanav/vertical-before.jpg"
+            />
+            <figcaption>
+              <a href="https://earther.gizmodo.com/">Section home page</a>{" "}
+              before (right) and after (left). Slide to compare.
+            </figcaption>
+          </figure>
+          <figure>
+            <CompareImages
+              leftSrc="kinjanav/vertical-after.jpg"
+              rightSrc="kinjanav/vertical-before.jpg"
+            />
+            <figcaption>
+              <a href="https://jezebel.com/">Mobile story page</a> before
+              (right) and after (left). Slide to compare.
+            </figcaption>
+          </figure>
+          <figure>
+            <Img fluid={useAsset("kinjanav/sketches.jpg")} />
+            <figcaption>The new network navigation.</figcaption>
+          </figure>
           <h2>Outcomes</h2>
+          <p>
+            A/B test: "the new nav performed better or the same as what we have"
+            "Moving the search and profile menu out of the black network
+            navigation bar improved CTR" "Nav CTR improved or stayed the same on
+            the frontpage and permalink."
+          </p>
         </ProjectMain>
         <ProjectAside>
           <section>

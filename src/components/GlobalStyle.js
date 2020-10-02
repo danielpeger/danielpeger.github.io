@@ -134,12 +134,16 @@ const GlobalStyle = createGlobalStyle`
 		> h4,
 		> p,
 		> ul,
-		> ol,
-		> table,
-		> figure {
+		> ol {
 			&:not(:last-child) {
 				margin-bottom: var(--s);
 			}
+		}
+
+		> table,
+		> figure {
+			margin-top: var(--5xl);
+			margin-bottom: var(--5xl);
 		}
 	}
 

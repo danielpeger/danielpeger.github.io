@@ -124,7 +124,7 @@ const Value = styled.div`
 
 export default function ClickData() {
   return (
-    <div>
+    <figure>
       <ChartHeader>
         <ChartTitle>Navigation click-through rates</ChartTitle>
         <ChartNote>based on Google Analytics click events</ChartNote>
@@ -152,6 +152,6 @@ export default function ClickData() {
         <Bar value="101" />
         <Value>1.01%</Value>
       </ClickDataGrid>
-    </div>
+    </figure>
   )
 }
