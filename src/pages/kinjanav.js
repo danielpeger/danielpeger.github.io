@@ -46,7 +46,7 @@ export default function KinjaNav() {
             highlight most-used features and better take advantage of the
             cross-site network effect our platform generated.
           </p>
-          <h2>Overview</h2>
+          <h2>About the project</h2>
           <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
             powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
@@ -57,7 +57,7 @@ export default function KinjaNav() {
             sites. Together Kinja brands reach around{" "}
             <em>100 million unique readers a month.</em>
           </p>
-          <h2>Problem and goals</h2>
+          <h3>Problem and goals</h3>
           <p>
             Kinja in 2018 had many story formats and categorization options but
             navigation lagged behind. There was no consinstent component that'd
@@ -97,7 +97,7 @@ export default function KinjaNav() {
             wanted to introduce improvements for editors and advertisers as
             well.
           </p>
-          <h2>Role, team</h2>
+          <h3>Role, team</h3>
           <p>
             The project was a team effort of 5 designers, we shared research,
             ideation, prototyping and testing tasks as much as possible.
@@ -106,7 +106,7 @@ export default function KinjaNav() {
             I interviewed 5 readers, designed one of the 3 concepts we tested,
             and helped polish the final product - both in visual design and CSS.
           </p>
-          <h2>Scope and constrainst</h2>
+          <h3>Scope and constrainst</h3>
           <p>
             We started working opn the project in November 2018 and released the
             new nav for 100% of our users in May 2019.
@@ -128,7 +128,7 @@ export default function KinjaNav() {
           <UserGoalTable />
           <h3>First round of ideation</h3>
           <p>
-            Then we did a bit of competitor analysis, and had a design
+            s Then we did a bit of competitor analysis, and had a design
             sprint-style whiteboarding session: we skecthed out a couple of
             concepts and dot-voted on them.
           </p>
@@ -137,7 +137,18 @@ export default function KinjaNav() {
             ourt current nav. I designed Kibbon, a concept based on a
             ribbon-style networtk nav.
           </p>
-          {/* Illustration: prototypes (interactive?) */}
+          <figure>
+            <Img fluid={useAsset("kinjanav/kibbon.jpg")} />
+            <figcaption>Kibbon</figcaption>
+          </figure>
+          <figure>
+            <Img fluid={useAsset("kinjanav/magiccards.jpg")} />
+            <figcaption>Magic cards</figcaption>
+          </figure>
+          <figure>
+            <Img fluid={useAsset("kinjanav/odc.jpg")} />
+            <figcaption>ODC</figcaption>
+          </figure>
           <h3>First round of testing</h3>
           <p>
             This project was a watershed for us in qualitative testing. The
@@ -190,7 +201,7 @@ export default function KinjaNav() {
               and dislike about it?”
             </li>
           </ul>
-          <h4>Findings on the first round</h4>
+          <h3>Findings on the first round</h3>
           <LearningsTable />
           <h3>2nd round of ideation</h3>
           <p>
@@ -215,7 +226,7 @@ export default function KinjaNav() {
             </li>
           </ul>
           <h3>Second round of testing</h3>
-          <h4>Findings from second round of testing</h4>
+          <h3>Findings from second round of testing</h3>
           <h2>Implementation</h2>
           <p>
             Turns out many people find the black network bar useful. A/B

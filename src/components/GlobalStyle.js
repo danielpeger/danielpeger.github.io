@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.16
+const scale = 1.17
 
 export const Root = styled.main`
 	/* Colors */
@@ -103,9 +103,15 @@ const GlobalStyle = createGlobalStyle`
 
 	h2 {
 		font-size: var(--l);
-		line-height: calc(var(--xxl) * 0.8);
-		margin-top: 0;
-		margin-bottom: var(--m);
+		line-height: var(--xxl);
+
+		&:first-child {
+			margin-top: 0;
+		}
+
+		&:not(:first-child) {
+			margin-top: var(--4xl);
+		}
 	}
 
 	h3 {
@@ -114,8 +120,14 @@ const GlobalStyle = createGlobalStyle`
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
 		letter-spacing: 0.6px;
-		margin-top: 0;
-		margin-bottom: var(--xs);
+
+		&:first-child {
+			margin-top: 0;
+		}
+
+		&:not(:first-child) {
+			margin-top: var(--4xl);
+		}
 	}
 
 	h4,
@@ -131,20 +143,14 @@ const GlobalStyle = createGlobalStyle`
 		margin: 0;
 	}
 
-	main {
-		> h4,
-		> p,
-		> ul,
-		> ol {
-			&:not(:last-child) {
-				margin-bottom: var(--s);
-			}
-		}
-
-		> table,
-		> figure {
-			margin-top: var(--5xl);
-			margin-bottom: var(--5xl);
+	h2,
+	h3,
+	h4,
+	p,
+	ul,
+	ol {
+		&:not(:last-child) {
+			margin-bottom: var(--s);
 		}
 	}
 
@@ -224,6 +230,14 @@ const GlobalStyle = createGlobalStyle`
 			svg {
 				fill: var(--lightgray);
 			}
+		}
+	}
+
+	main {
+		table,
+		figure {
+			margin-top: var(--4xl);
+			margin-bottom: var(--4xl);
 		}
 	}
 

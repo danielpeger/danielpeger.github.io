@@ -67,28 +67,18 @@ const IntroText = styled.div`
 `
 
 const IntoHeading = styled.h1`
+  font-size: calc(var(--4xl));
+  line-height: calc(var(--5xl));
+  margin: 0;
+  font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
   ${media.xSmallOnly`
-    font-size: calc(var(--4xl) * 1.18);
-    line-height: var(--5xl);
-    margin-bottom: var(--xxs);
     span {
       display: inline-block;
     }
   `}
   ${media.smallUp`
-    font-size: calc(var(--4xl) * 1.18);
-    line-height: calc(var(--5xl) * 1.18);
     white-space: nowrap;
   `}
-  ${media.mediumOnly`
-    font-size: calc(var(--4xl) * 1.07);
-    line-height: calc(var(--5xl) * 1.07);
-    white-space: nowrap;
-  `}
-  
-  margin: 0;
-  font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
-
 `
 
 const IntoParagraph = styled.p`
@@ -106,8 +96,8 @@ const IntoParagraph = styled.p`
     line-height: calc(var(--3xl) * 1.02);
   `}
   ${media.largeUp`
-    font-size: calc(var(--xl) * 1.1);
-    line-height: calc(var(--3xl) * 1.05);
+    font-size: calc(var(--xl));
+    line-height: calc(var(--3xl));
   `}
 `
 
