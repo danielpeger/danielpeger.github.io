@@ -5,7 +5,7 @@ import Img from "gatsby-image"
 import { Link } from "gatsby"
 import Section from "./Section"
 import Kds from "../../static/kds/icon.svg"
-import Frontpages from "../../static/frontpages/icon.svg"
+import Kinjanav from "../../static/kinjanav/icon.svg"
 import IndexhuMobile from "../../static/indexhu/iconMobile.svg"
 import KdsMobile from "../../static/kds/iconMobile.svg"
 import CCBPMobile from "../../static/ccbp/iconMobile.svg"
@@ -152,7 +152,7 @@ export default function Projects() {
       <Heading>Projects I'm Most Proud Of</Heading>
       <List>
         <Card to="/kinjanav">
-          <Frontpages />
+          <Kinjanav />
           <FrontpagesMobile className="mobile" />
           <h3>Making Kinja Navigation Coherent</h3>
         </Card>

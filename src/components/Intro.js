@@ -67,11 +67,13 @@ const IntroText = styled.div`
 `
 
 const IntoHeading = styled.h1`
-  font-size: calc(var(--4xl));
-  line-height: calc(var(--5xl));
+  font-size: var(--4xl);
+  line-height: var(--5xl);
   margin: 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
   ${media.xSmallOnly`
+    line-height: calc(var(--4xl) * 1.16);
+    margin-bottom: var(--3xs);
     span {
       display: inline-block;
     }
@@ -83,21 +85,15 @@ const IntoHeading = styled.h1`
 
 const IntoParagraph = styled.p`
   margin: 0;
+
   ${media.xSmallOnly`
     font-size: var(--l);
     line-height: var(--xxl);
   `}
-  ${media.smallOnly`
-    font-size: calc(var(--xl) * 1.04);
-    line-height: calc(var(--3xl) * 1.02);
-  `}
-  ${media.mediumOnly`
-    font-size: calc(var(--xl) * 1.04);
-    line-height: calc(var(--3xl) * 1.02);
-  `}
-  ${media.largeUp`
-    font-size: calc(var(--xl));
-    line-height: calc(var(--3xl));
+
+  ${media.smallUp`
+    font-size: var(--xl);
+    line-height: var(--3xl);
   `}
 `
 
