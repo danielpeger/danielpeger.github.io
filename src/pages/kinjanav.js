@@ -34,6 +34,9 @@ export default function KinjaNav() {
           </a>
         </ProjectTitle>
         <ProjectMain>
+          <figure>
+            <Video src={useAsset("kinjanav/hero.mp4")} />
+          </figure>
           <h2>In a nutshell</h2>
           <p>
             By 2018 Kinja had become a full-fledged publishing platform with
@@ -72,7 +75,6 @@ export default function KinjaNav() {
               nav collapses on the story page.
             </figcaption>
           </figure>
-
           <p>We set out 3 business goals</p>
           <ul>
             <li>
