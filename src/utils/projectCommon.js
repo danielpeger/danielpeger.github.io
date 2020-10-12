@@ -10,6 +10,11 @@ export const ProjectSection = styled(Section)`
   `}
 `
 
+export const Hero = styled.figure`
+  margin-top: 0;
+  margin-bottom: var(--xxl);
+`
+
 export const ProjectMain = styled.main`
   ${media.smallDown`
     margin-bottom: var(--4xl) !important;

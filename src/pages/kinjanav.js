@@ -4,6 +4,7 @@ import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
 import Img from "gatsby-image"
 import {
+  Hero,
   ProjectSection,
   ProjectTitle,
   ProjectMain,
@@ -34,9 +35,9 @@ export default function KinjaNav() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <figure>
+          <Hero>
             <Video src={useAsset("kinjanav/hero.mp4")} />
-          </figure>
+          </Hero>
           <h2>In a nutshell</h2>
           <p>
             By 2018 Kinja had become a full-fledged publishing platform with

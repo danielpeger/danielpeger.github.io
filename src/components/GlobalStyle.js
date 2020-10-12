@@ -105,12 +105,12 @@ const GlobalStyle = createGlobalStyle`
 		font-size: var(--l);
 		line-height: var(--xxl);
 
-		&:first-child {
+		&:first-of-type {
 			margin-top: 0;
 		}
 
-		&:not(:first-child) {
-			margin-top: var(--4xl);
+		&:not(:first-of-type) {
+			margin-top: var(--xxl);
 		}
 	}
 
@@ -150,7 +150,7 @@ const GlobalStyle = createGlobalStyle`
 	ul,
 	ol {
 		&:not(:last-child) {
-			margin-bottom: var(--s);
+			margin-bottom: var(--xxs);
 		}
 	}
 
@@ -236,8 +236,8 @@ const GlobalStyle = createGlobalStyle`
 	main {
 		table,
 		figure {
-			margin-top: var(--4xl);
-			margin-bottom: var(--4xl);
+			margin-top: var(--3xl);
+			margin-bottom: var(--3xl);
 		}
 	}
 
