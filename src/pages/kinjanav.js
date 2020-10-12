@@ -240,11 +240,11 @@ export default function KinjaNav() {
           </p>
           <figure>
             <CompareImages
-              leftSrc="kinjanav/vertical-after.jpg"
-              rightSrc="kinjanav/vertical-before.jpg"
+              leftSrc="kinjanav/homepage-after.jpg"
+              rightSrc="kinjanav/homepage-before.jpg"
             />
             <figcaption>
-              <a href="https://jezebel.com/">Site home page</a> before (right)
+              <a href="https://gizmodo.com/">Site home page</a> before (right)
               and after (left). Slide to compare.
             </figcaption>
           </figure>
@@ -260,8 +260,8 @@ export default function KinjaNav() {
           </figure>
           <figure>
             <CompareImages
-              leftSrc="kinjanav/vertical-after.jpg"
-              rightSrc="kinjanav/vertical-before.jpg"
+              leftSrc="kinjanav/article-after.jpg"
+              rightSrc="kinjanav/article-before.jpg"
             />
             <figcaption>
               <a href="https://jezebel.com/">Mobile story page</a> before
@@ -269,7 +269,7 @@ export default function KinjaNav() {
             </figcaption>
           </figure>
           <figure>
-            <Img fluid={useAsset("kinjanav/sketches.jpg")} />
+            <Img fluid={useAsset("kinjanav/explore.jpg")} />
             <figcaption>The new network navigation.</figcaption>
           </figure>
           <h2>Outcomes</h2>
