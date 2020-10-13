@@ -1,9 +1,16 @@
 import React from "react"
-import styled from "styled-components"
+import styled, { css } from "styled-components"
 import ReactCompareImage from "react-compare-image"
 import { useAsset } from "../utils/projectCommon"
 
 const StyledReactCompareImage = styled.div`
+  ${props =>
+    props.mask &&
+    css`
+      mask-image: url(${`/imagemasks/${props.mask}.png`});
+      mask-size: 100% 100%;
+    `}
+
   > div {
     cursor: col-resize;
     user-select: none;
@@ -15,9 +22,9 @@ const StyledReactCompareImage = styled.div`
   }
 `
 
-export default function CompareImages({ leftSrc, rightSrc }) {
+export default function CompareImages({ leftSrc, rightSrc, mask }) {
   return (
-    <StyledReactCompareImage>
+    <StyledReactCompareImage mask={mask}>
       <ReactCompareImage
         leftImage={useAsset(leftSrc, true)}
         rightImage={useAsset(rightSrc, true)}

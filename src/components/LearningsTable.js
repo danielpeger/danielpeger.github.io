@@ -3,7 +3,7 @@ import styled from "styled-components"
 import Yep from "../../static/icon/yep.svg"
 import Nope from "../../static/icon/nope.svg"
 import Img from "gatsby-image"
-import { useAsset } from "../utils/projectCommon"
+import { ProjectImage, useAsset } from "../utils/projectCommon"
 
 const LearningsTableElement = styled.table`
   tr {
@@ -49,7 +49,10 @@ export default function LearningsTable() {
           orient people.
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-logo.jpg")} />
+          <ProjectImage
+            mask={"1"}
+            fluid={useAsset("kinjanav/learnings-logo.jpg")}
+          />
         </td>
       </tr>
       <tr>
@@ -61,7 +64,10 @@ export default function LearningsTable() {
           all participants referenced it when asked to describe the site.
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-tagline.jpg")} />
+          <ProjectImage
+            mask={"2"}
+            fluid={useAsset("kinjanav/learnings-tagline.jpg")}
+          />
         </td>
       </tr>
       <tr>
@@ -73,7 +79,10 @@ export default function LearningsTable() {
           them what site they're on.
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-verticallogo.jpg")} />
+          <ProjectImage
+            mask={"3"}
+            fluid={useAsset("kinjanav/learnings-verticallogo.jpg")}
+          />
         </td>
       </tr>
       <tr>
@@ -86,7 +95,10 @@ export default function LearningsTable() {
           what they see on the screen.
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-verticalheaders.jpg")} />
+          <ProjectImage
+            mask={"4"}
+            fluid={useAsset("kinjanav/learnings-verticalheaders.jpg")}
+          />
         </td>
       </tr>
       <tr>
@@ -98,7 +110,10 @@ export default function LearningsTable() {
           people and establish hierarchy. "These are sections of the main site"
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-tabbar.jpg")} />
+          <ProjectImage
+            mask={"5"}
+            fluid={useAsset("kinjanav/learnings-tabbar.jpg")}
+          />
         </td>
       </tr>
       <tr>
@@ -111,7 +126,10 @@ export default function LearningsTable() {
           ambigous." "I think the grid icon would take me to more articles."
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-bespoke.jpg")} />
+          <ProjectImage
+            mask={"4"}
+            fluid={useAsset("kinjanav/learnings-bespoke.jpg")}
+          />
         </td>
       </tr>
       <tr>
@@ -123,7 +141,10 @@ export default function LearningsTable() {
           achieved 100% completion rate on taks #3 and #4.
         </td>
         <td>
-          <Img fluid={useAsset("kinjanav/learnings-familiar.jpg")} />
+          <ProjectImage
+            mask={"2"}
+            fluid={useAsset("kinjanav/learnings-familiar.jpg")}
+          />
         </td>
       </tr>
     </LearningsTableElement>

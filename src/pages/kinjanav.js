@@ -2,9 +2,9 @@ import React from "react"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import Img from "gatsby-image"
 import {
   Hero,
+  ProjectImage,
   ProjectSection,
   ProjectTitle,
   ProjectMain,
@@ -36,7 +36,7 @@ export default function KinjaNav() {
         </ProjectTitle>
         <ProjectMain>
           <Hero>
-            <Video src={useAsset("kinjanav/hero.mp4")} />
+            <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} />
           </Hero>
           <h2>In a nutshell</h2>
           <p>
@@ -70,7 +70,7 @@ export default function KinjaNav() {
             completely.
           </p>
           <figure>
-            <Video src={useAsset("kinjanav/problem.mp4")} loop />
+            <Video src={useAsset("kinjanav/problem.mp4")} loop mask={"1"} />
             <figcaption>
               Clicking on a Muse story on the Jezebel home page. Notice how the
               nav collapses on the story page.
@@ -141,15 +141,18 @@ export default function KinjaNav() {
             ribbon-style networtk nav.
           </p>
           <figure>
-            <Img fluid={useAsset("kinjanav/kibbon.jpg")} />
+            <ProjectImage fluid={useAsset("kinjanav/kibbon.jpg")} mask={"1"} />
             <figcaption>Kibbon</figcaption>
           </figure>
           <figure>
-            <Img fluid={useAsset("kinjanav/magiccards.jpg")} />
+            <ProjectImage
+              fluid={useAsset("kinjanav/magiccards.jpg")}
+              mask={"2"}
+            />
             <figcaption>Magic cards</figcaption>
           </figure>
           <figure>
-            <Img fluid={useAsset("kinjanav/odc.jpg")} />
+            <ProjectImage fluid={useAsset("kinjanav/odc.jpg")} mask={"4"} />
             <figcaption>ODC</figcaption>
           </figure>
           <h3>First round of testing</h3>
@@ -184,7 +187,7 @@ export default function KinjaNav() {
             <li>"How'd you check if there's a new video up?”</li>
           </ul>
           <figure>
-            <Img fluid={useAsset("kinjanav/scoring.png")} />
+            <ProjectImage fluid={useAsset("kinjanav/scoring.png")} mask={"5"} />
             <figcaption>Task scoring sheet</figcaption>
           </figure>
           <p>
@@ -213,7 +216,10 @@ export default function KinjaNav() {
             the ones that didn't.
           </p>
           <figure>
-            <Img fluid={useAsset("kinjanav/sketches.jpg")} />
+            <ProjectImage
+              fluid={useAsset("kinjanav/sketches.jpg")}
+              mask={"2"}
+            />
             <figcaption>Some of our sketches from the second round</figcaption>
           </figure>
           <ul>
@@ -243,6 +249,7 @@ export default function KinjaNav() {
             <CompareImages
               leftSrc="kinjanav/homepage-after.jpg"
               rightSrc="kinjanav/homepage-before.jpg"
+              mask={"1"}
             />
             <figcaption>
               <a href="https://gizmodo.com/">Site home page</a> before (right)
@@ -253,6 +260,7 @@ export default function KinjaNav() {
             <CompareImages
               leftSrc="kinjanav/vertical-after.jpg"
               rightSrc="kinjanav/vertical-before.jpg"
+              mask={"3"}
             />
             <figcaption>
               <a href="https://earther.gizmodo.com/">Section home page</a>{" "}
@@ -263,6 +271,7 @@ export default function KinjaNav() {
             <CompareImages
               leftSrc="kinjanav/article-after.jpg"
               rightSrc="kinjanav/article-before.jpg"
+              mask={"5"}
             />
             <figcaption>
               <a href="https://jezebel.com/">Mobile story page</a> before
@@ -270,7 +279,7 @@ export default function KinjaNav() {
             </figcaption>
           </figure>
           <figure>
-            <Img fluid={useAsset("kinjanav/explore.jpg")} />
+            <ProjectImage fluid={useAsset("kinjanav/explore.jpg")} mask={"4"} />
             <figcaption>The new network navigation.</figcaption>
           </figure>
           <h2>Outcomes</h2>

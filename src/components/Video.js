@@ -8,6 +8,13 @@ const Container = styled.div`
   position: relative;
 
   ${props =>
+    props.mask &&
+    css`
+      mask-image: url(${`/imagemasks/${props.mask}.png`});
+      mask-size: 100% 100%;
+    `}
+
+  ${props =>
     props.loading &&
     css`
       background: ${props => props.bgColor};
@@ -71,7 +78,7 @@ const ReplayButton = styled(Button)`
   `}
 `
 
-export default function Video({ src, loop = false, bgColor, className }) {
+export default function Video({ src, loop = false, bgColor, mask, className }) {
   const video = useRef(null)
   const [shopwReplay, setShowReplay] = useState(false)
   const [loading, setLoading] = useState(true)
@@ -97,7 +104,7 @@ export default function Video({ src, loop = false, bgColor, className }) {
   }
 
   return (
-    <Container loading={loading ? 1 : 0} bgColor={bgColor}>
+    <Container loading={loading ? 1 : 0} bgColor={bgColor} mask={mask}>
       <VideoElement
         ref={video}
         preload="auto"

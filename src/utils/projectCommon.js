@@ -1,7 +1,17 @@
-import styled from "styled-components"
+import styled, { css } from "styled-components"
 import media from "./media"
 import Section from "../components/Section"
 import { useStaticQuery, graphql } from "gatsby"
+import Img from "gatsby-image"
+
+export const ProjectImage = styled(Img)`
+  ${props =>
+    props.mask &&
+    css`
+      mask-image: url(${`/imagemasks/${props.mask}.png`});
+      mask-size: 100% 100%;
+    `}
+`
 
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`

@@ -1,55 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="Artboard" viewBox="0 0 177 177">
 	<defs>
-		<radialGradient id="artboard-b" cx="50%" cy="37.7%" r="51.1%" fx="50%" fy="37.7%">
-			<stop offset="0%" stop-color="#529DFF"/>
-			<stop offset="100%" stop-color="#ABCAFB"/>
+		<radialGradient id="icon-b" cx="50%" cy="50%" r="51.1%" fx="50%" fy="50%">
+			<stop offset="0%" stop-color="#4D94EF"/>
+			<stop offset="100%" stop-color="#B7D3FF"/>
 		</radialGradient>
-		<path id="artboard-a" d="M7.47.06L115.95 1h2.1l51.72-.87a7 7 0 0 1 7.11 7.11l-1.86 115.28-.02.96v.4l.04.96 1.68 44.83a7 7 0 0 1-7.06 7.27L79.04 176h-2.08l-69.77.9a7 7 0 0 1-7.09-7.1L1.98 36.9 2 35.88l-.01-.44-.06-1-1.51-27A7 7 0 0 1 7.47.07z"/>
-		<path id="artboard-d" d="M135.32 0a5 5 0 0 1 5 5v23h-7v1h7v132a5 5 0 0 1-5 5h-77v-18h-50v18h-3a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5h130zm-9 154h-63v1h63v-1zm6-5h-69v1h69v-1zm-40-13h-84v1h84v-1zm30-5h-114v1h114v-1zm10-5h-124v1h124v-1zm0-83h-124v79h124V43zm-98-18h-26v7h26v-7zm95 3h-20v1h20v-1zm-24 0h-20v1h20v-1zm-24 0h-20v1h20v-1zm-24 0h-20v1h20v-1zm1-20h-50v12h50V8zm55 0a6 6 0 1 0 0 12 6 6 0 0 0 0-12zm19 9h-9v1h9v-1zm0-4h-9v1h9v-1zm0-4h-9v1h9V9z"/>
-		<filter id="artboard-e" width="119.3%" height="116.3%" x="-9.6%" y="-6.3%" filterUnits="objectBoundingBox">
+		<path id="icon-a" d="M7.47.06L115.95 1h2.1l51.72-.87a7 7 0 0 1 7.11 7.11l-1.86 115.28-.02.96v.4l.04.96 1.68 44.83a7 7 0 0 1-7.06 7.27L79.04 176h-2.08l-69.77.9a7 7 0 0 1-7.09-7.1L1.98 36.9 2 35.88l-.01-.44-.06-1-1.51-27A7 7 0 0 1 7.47.07z"/>
+		<path id="icon-e" d="M140 0v28h-7v1h7v10H0V0h140zM34 25H8v7h26v-7zm95 3h-20v1h20v-1zm-24 0H85v1h20v-1zm-24 0H61v1h20v-1zm-24 0H37v1h20v-1zm1-21H8v12h50V7zm55 0a6 6 0 1 0 0 12 6 6 0 0 0 0-12zm19 9h-9v1h9v-1zm0-4h-9v1h9v-1zm0-4h-9v1h9V8z"/>
+		<filter id="icon-d" width="119.3%" height="169.2%" x="-9.6%" y="-26.9%" filterUnits="objectBoundingBox">
 			<feOffset dy="3" in="SourceAlpha" result="shadowOffsetOuter1"/>
 			<feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="4"/>
 			<feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0.317647059   0 0 0 0 0.482352941   0 0 0 0 0.709803922  0 0 0 0.5 0"/>
 		</filter>
-		<path id="artboard-g" d="M0 0h124v79H0z"/>
-		<path id="artboard-i" d="M0 0h50v12H0z"/>
-		<path id="artboard-k" d="M0 0h50v14H0z"/>
+		<path id="icon-f" d="M0 0h50v12H0z"/>
+		<path id="icon-h" d="M140 0v31h-12v1h12v6H0V0h140zm-16 31h-20v1h20v-1zm-24 0H80v1h20v-1zm-24 0H56v1h20v-1zm-24 0H32v1h20v-1zm-24 0H8v1h20v-1zM58.32 6h-50v12h50V6zm55 0a6 6 0 1 0 0 12 6 6 0 0 0 0-12zm19 9h-9v1h9v-1zm0-4h-9v1h9v-1zm0-4h-9v1h9V7z"/>
+		<filter id="icon-i" width="119.3%" height="171.1%" x="-9.6%" y="-27.6%" filterUnits="objectBoundingBox">
+			<feOffset dy="3" in="SourceAlpha" result="shadowOffsetOuter1"/>
+			<feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="4"/>
+			<feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0.317647059   0 0 0 0 0.482352941   0 0 0 0 0.709803922  0 0 0 0.5 0"/>
+		</filter>
+		<path id="icon-k" d="M0 0h50v12H0z"/>
+		<path id="icon-m" d="M140 0v30h-12v1h12v6H0V0h140zm-16 30h-20v1h20v-1zm-24 0H80v1h20v-1zm-24 0H56v1h20v-1zm-24 0H32v1h20v-1zm-24 0H8v1h20v-1zM20 6H8v12h12V6zm112 9h-9v1h9v-1zm0-4h-9v1h9v-1zm-65.68 0h-40v1h40v-1zM132 7h-9v1h9V7z"/>
+		<filter id="icon-n" width="119.3%" height="173%" x="-9.6%" y="-28.4%" filterUnits="objectBoundingBox">
+			<feOffset dy="3" in="SourceAlpha" result="shadowOffsetOuter1"/>
+			<feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="4"/>
+			<feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0.317647059   0 0 0 0 0.482352941   0 0 0 0 0.709803922  0 0 0 0.5 0"/>
+		</filter>
+		<path id="icon-p" d="M.7 0h12v12H.7z"/>
 	</defs>
 	<g fill="none" fill-rule="evenodd">
-		<mask id="artboard-c" fill="#fff">
-			<use xlink:href="#artboard-a"/>
+		<mask id="icon-c" fill="#fff">
+			<use xlink:href="#icon-a"/>
 		</mask>
-		<use fill="url(#artboard-b)" xlink:href="#artboard-a"/>
-		<g mask="url(#artboard-c)">
-			<g transform="translate(18 24)">
-				<mask id="artboard-f" fill="#fff">
-					<use xlink:href="#artboard-d"/>
+		<use fill="url(#icon-b)" xlink:href="#icon-a"/>
+		<g mask="url(#icon-c)">
+			<g transform="translate(19 21)">
+				<g transform="translate(0 96)">
+					<use fill="#000" filter="url(#icon-d)" xlink:href="#icon-e"/>
+					<use fill="#FFF" xlink:href="#icon-e"/>
+					<g transform="translate(8 7)">
+						<mask id="icon-g" fill="#fff">
+							<use xlink:href="#icon-f"/>
+						</mask>
+						<path stroke="#B8D4FF" d="M0 0l50 12" mask="url(#icon-g)"/>
+						<path stroke="#B8D4FF" d="M0 0l50 12" mask="url(#icon-g)" transform="matrix(-1 0 0 1 50 0)"/>
+					</g>
+					<path fill="#B8D4FF" d="M11 28h20v1H11z"/>
+				</g>
+				<g transform="translate(0 48)">
+					<mask id="icon-j" fill="#fff">
+						<use xlink:href="#icon-h"/>
+					</mask>
+					<use fill="#000" filter="url(#icon-i)" xlink:href="#icon-h"/>
+					<use fill="#13143D" xlink:href="#icon-h"/>
+					<path fill="#32518F" d="M0 24h140v1H0z" mask="url(#icon-j)"/>
+					<g transform="translate(8.3 6)">
+						<mask id="icon-l" fill="#fff">
+							<use xlink:href="#icon-k"/>
+						</mask>
+						<path stroke="#32518F" d="M0 0l50 12" mask="url(#icon-l)" opacity=".5"/>
+						<path stroke="#32518F" d="M0 0l50 12" mask="url(#icon-l)" opacity=".5" transform="matrix(-1 0 0 1 50 0)"/>
+					</g>
+				</g>
+				<mask id="icon-o" fill="#fff">
+					<use xlink:href="#icon-m"/>
 				</mask>
-				<use fill="#000" filter="url(#artboard-e)" xlink:href="#artboard-d"/>
-				<use fill="#FFF" xlink:href="#artboard-d"/>
-				<path fill="#E4EEFF" d="M8.3 142h124v1H8.3zm-9-105h142v1H-.7z" mask="url(#artboard-f)"/>
-				<g transform="translate(8.3 43)">
-					<mask id="artboard-h" fill="#fff">
-						<use xlink:href="#artboard-g"/>
+				<use fill="#000" filter="url(#icon-n)" xlink:href="#icon-m"/>
+				<use fill="#E8F7FF" xlink:href="#icon-m"/>
+				<path fill="#B8D4FF" d="M0 23h140v1H0z" mask="url(#icon-o)"/>
+				<g transform="translate(7.3 6)">
+					<mask id="icon-q" fill="#fff">
+						<use xlink:href="#icon-p"/>
 					</mask>
-					<path stroke="#B8D4FF" d="M0 0l124 79" mask="url(#artboard-h)"/>
-					<path stroke="#B8D4FF" d="M0 0l124 79" mask="url(#artboard-h)" transform="matrix(-1 0 0 1 124 0)"/>
+					<path stroke="#D8E7FF" d="M.7 0l12 12" mask="url(#icon-q)"/>
+					<path stroke="#D8E7FF" d="M.7 0l12 12" mask="url(#icon-q)" transform="matrix(-1 0 0 1 13.4 0)"/>
 				</g>
-				<g transform="translate(8.3 8)">
-					<mask id="artboard-j" fill="#fff">
-						<use xlink:href="#artboard-i"/>
-					</mask>
-					<path stroke="#B8D4FF" d="M0 0l50 12" mask="url(#artboard-j)"/>
-					<path stroke="#B8D4FF" d="M0 0l50 12" mask="url(#artboard-j)" transform="matrix(-1 0 0 1 50 0)"/>
-				</g>
-				<g transform="translate(8.3 148)">
-					<mask id="artboard-l" fill="#fff">
-						<use xlink:href="#artboard-k"/>
-					</mask>
-					<path stroke="#BED6FA" stroke-opacity=".6" d="M0 0l50 50" mask="url(#artboard-l)"/>
-					<path stroke="#BED6FA" stroke-opacity=".6" d="M0 0l50 50" mask="url(#artboard-l)" transform="matrix(-1 0 0 1 50 0)"/>
-				</g>
-				<path fill="#B8D4FF" d="M11.3 28h20v1h-20z"/>
 			</g>
 		</g>
 	</g>
