@@ -31,9 +31,13 @@ export const ProjectMain = styled.main`
   `}
 `
 
-export const ProjectAside = styled.aside`
+export const ProjectInfo = styled.aside`
   ${media.smallDown`
     margin-bottom: var(--4xl);
+  `}
+
+  ${media.mediumUp`
+    grid-row: 2;
   `}
 
   section {
@@ -93,6 +97,11 @@ export const ProjectTitle = styled.h1`
       width: var(--s);
     `}
   }
+`
+
+export const AsideBox = styled.div`
+  background: var(--whitesmoke);
+  border-top: 4py solid var(--lightgray);
 `
 
 export const useAsset = (path, returnPublicUrl = false) => {

@@ -3,6 +3,7 @@ import media, { breakpoints } from "../utils/media"
 
 const Section = styled.section`
   display: grid;
+  grid-auto-flow: dense;
 
   ${media.xSmallOnly`
     grid-template-columns: repeat(4, 1fr);

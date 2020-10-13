@@ -8,7 +8,8 @@ import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
-  ProjectAside,
+  ProjectInfo,
+  AsideBox,
   useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
@@ -51,16 +52,6 @@ export default function KinjaNav() {
             cross-site network effect our platform generated.
           </p>
           <h2>About the project</h2>
-          <p>
-            <a href="https://kinja.com/">Kinja</a> is the publishing platform
-            powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
-            <a href="https://www.theonion.com/">The Onion</a>,{" "}
-            <a href="https://jezebel.com/">Jezebel</a>,{" "}
-            <a href="https://kotaku.com/">Kotaku</a>,{" "}
-            <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
-            sites. Together Kinja brands reach around{" "}
-            <em>100 million unique readers a month.</em>
-          </p>
           <h3>Problem and goals</h3>
           <p>
             Kinja in 2018 had many story formats and categorization options but
@@ -91,6 +82,24 @@ export default function KinjaNav() {
               through a clear Navigation structure.
             </li>
           </ul>
+        </ProjectMain>
+        <aside>
+          <AsideBox>
+            <h2>About Kinja</h2>
+            <p>
+              {" "}
+              <a href="https://kinja.com/">Kinja</a> is the publishing platform
+              powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
+              <a href="https://www.theonion.com/">The Onion</a>,{" "}
+              <a href="https://jezebel.com/">Jezebel</a>,{" "}
+              <a href="https://kotaku.com/">Kotaku</a>,{" "}
+              <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
+              sites. Together Kinja brands reach around{" "}
+              <em>100 million unique readers a month.</em>
+            </p>
+          </AsideBox>
+        </aside>
+        <ProjectMain>
           <p>
             Another hypothesis of ours was most of our readers have little sense
             of hierarchy and struggle to distingush main sites from sections.
@@ -290,7 +299,7 @@ export default function KinjaNav() {
             the frontpage and permalink."
           </p>
         </ProjectMain>
-        <ProjectAside>
+        <ProjectInfo>
           <section>
             <h3>Client</h3>
             <p>
@@ -322,7 +331,7 @@ export default function KinjaNav() {
               <li>Invision</li>
             </ul>
           </section>
-        </ProjectAside>
+        </ProjectInfo>
       </ProjectSection>
       <Nav next="/kds" />
     </Root>

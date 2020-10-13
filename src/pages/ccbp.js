@@ -7,7 +7,7 @@ import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
-  ProjectAside,
+  ProjectInfo,
   useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
@@ -68,7 +68,7 @@ export default function CCBP() {
             .
           </p>
         </ProjectMain>
-        <ProjectAside>
+        <ProjectInfo>
           <section>
             <h3>Client</h3>
             <p>
@@ -104,7 +104,7 @@ export default function CCBP() {
               <li>Lightroom</li>
             </ul>
           </section>
-        </ProjectAside>
+        </ProjectInfo>
       </ProjectSection>
       <Nav prev="/indexhu" />
     </Root>

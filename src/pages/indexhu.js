@@ -10,7 +10,7 @@ import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
-  ProjectAside,
+  ProjectInfo,
   useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
@@ -91,7 +91,7 @@ export default function Indexhu() {
             </a>
           </p>
         </ProjectMain>
-        <ProjectAside>
+        <ProjectInfo>
           <section>
             <h3>Client</h3>
             <p>
@@ -122,7 +122,7 @@ export default function Indexhu() {
               <li>PaintCode</li>
             </ul>
           </section>
-        </ProjectAside>
+        </ProjectInfo>
       </ProjectSection>
       <Nav prev="/kds" next="/ccbp" />
     </Root>

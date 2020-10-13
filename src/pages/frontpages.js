@@ -8,7 +8,7 @@ import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
-  ProjectAside,
+  ProjectInfo,
   useAsset,
 } from "../utils/projectCommon"
 import Mark from "../components/Mark"
@@ -414,7 +414,7 @@ export default function Frontpages() {
             </a>
           </p>
         </ProjectMain>
-        <ProjectAside>
+        <ProjectInfo>
           <section>
             <h3>Client</h3>
             <p>
@@ -448,7 +448,7 @@ export default function Frontpages() {
               <li>Storybook</li>
             </ul>
           </section>
-        </ProjectAside>
+        </ProjectInfo>
       </ProjectSection>
       <Nav next="/kds" />
     </Root>

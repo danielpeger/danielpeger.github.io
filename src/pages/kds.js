@@ -8,7 +8,7 @@ import {
   ProjectSection,
   ProjectTitle,
   ProjectMain,
-  ProjectAside,
+  ProjectInfo,
   useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
@@ -96,7 +96,7 @@ export default function Kinja() {
             </a>
           </p>
         </ProjectMain>
-        <ProjectAside>
+        <ProjectInfo>
           <section>
             <h3>Client</h3>
             <p>
@@ -126,7 +126,7 @@ export default function Kinja() {
               <li>Sketch API</li>
             </ul>
           </section>
-        </ProjectAside>
+        </ProjectInfo>
       </ProjectSection>
       <Nav prev="/kinjanav" next="/indexhu" />
     </Root>
