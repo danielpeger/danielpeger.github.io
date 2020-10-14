@@ -72,8 +72,6 @@ const IntoHeading = styled.h1`
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 
   ${media.xSmallOnly`
-    font-size: var(--3xl);
-    margin-bottom: var(--3xs);
     span {
       display: inline-block;
     }

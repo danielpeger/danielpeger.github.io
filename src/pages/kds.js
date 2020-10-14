@@ -3,7 +3,7 @@ import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
 import Img from "gatsby-image"
-import Video from "../components/video"
+import Video from "../components/Video"
 import {
   Hero,
   ProjectSection,
@@ -32,7 +32,12 @@ export default function Kinja() {
         </ProjectTitle>
         <ProjectMain>
           <Hero>
-            <Video src={useAsset("kds/hero.mp4")} bgColor="#d6a2e9" loop mask={"4"}/>
+            <Video
+              src={useAsset("kds/hero.mp4")}
+              bgColor="#d6a2e9"
+              loop
+              mask={"4"}
+            />
           </Hero>
           <p>
             *Even though the offical name of our system is Kinja Design System,

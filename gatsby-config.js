@@ -48,5 +48,11 @@ module.exports = {
         display: `browser`,
       },
     },
+    {
+      resolve: "@mkitio/gatsby-theme-password-protect",
+      options: {
+        password: "Savanyuribizli",
+      },
+    },
   ],
 }

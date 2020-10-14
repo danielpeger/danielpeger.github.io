@@ -5,7 +5,7 @@ import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
 import Img from "gatsby-image"
-import Video from "../components/video"
+import Video from "../components/Video"
 import {
   Hero,
   ProjectSection,
@@ -51,7 +51,11 @@ export default function Indexhu() {
         </ProjectTitle>
         <ProjectMain>
           <Hero>
-            <Video src={useAsset("indexhu/hero.mp4")} bgColor="#FC6900" mask={"3"}/>
+            <Video
+              src={useAsset("indexhu/hero.mp4")}
+              bgColor="#FC6900"
+              mask={"3"}
+            />
           </Hero>
           <p>
             <a href="https://index.hu/">Index.hu</a> is the highest-traffic

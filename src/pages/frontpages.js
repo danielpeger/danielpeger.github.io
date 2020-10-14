@@ -3,7 +3,7 @@ import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
 import Img from "gatsby-image"
-import Video from "../components/video"
+import Video from "../components/Video"
 import {
   ProjectSection,
   ProjectTitle,
