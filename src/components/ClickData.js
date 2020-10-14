@@ -2,7 +2,7 @@ import React from "react"
 import styled from "styled-components"
 import media from "../utils/media"
 
-const ChartTitle = styled.h4`
+const ChartTitle = styled.h5`
   font-size: var(--s);
   line-height: var(--l);
   font-variation-settings: "wght" var(--bold), "wdth" var(--wide);

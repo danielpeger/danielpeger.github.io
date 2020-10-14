@@ -14,6 +14,8 @@ import FrontpagesMobile from "../../static/frontpages/iconMobile.svg"
 import { useAsset } from "../utils/projectCommon"
 
 const ProjectsSection = styled(Section)`
+  place-items: stretch;
+
   ${media.smallDown`
     margin-bottom: var(--6xl);
   `}
@@ -37,8 +39,7 @@ const List = styled.div`
   `}
 `
 
-const Heading = styled.h2`
-  
+const Heading = styled.h3`
   ${media.smallUp`
     margin-bottom: var(--s) !important;
   `}
@@ -88,7 +89,7 @@ const Card = styled(Link)`
     }
 	`}
 
-  h3 {
+  h4 {
     display: block;
     text-transform: none;
 
@@ -155,22 +156,22 @@ export default function Projects() {
         <Card to="/kinjanav">
           <Kinjanav />
           <KinjanavMobile className="mobile" />
-          <h3>Making Kinja Navigation Coherent</h3>
+          <h4>Making Kinja Navigation Coherent</h4>
         </Card>
         <Card to="/kds">
           <Kds />
           <KdsMobile className="mobile" />
-          <h3>Shaping Kinja’s Product Language</h3>
+          <h4>Shaping Kinja’s Product Language</h4>
         </Card>
         <Card to="/indexhu">
           <IconImg fluid={useAsset("indexhu/icon.png")} />
           <IndexhuMobile className="mobile" />
-          <h3>Refreshing Index for iOS</h3>
+          <h4>Refreshing Index for iOS</h4>
         </Card>
         <Card to="/ccbp">
           <IconImg fluid={useAsset("ccbp/icon.png")} />
           <CCBPMobile className="mobile" />
-          <h3>Organizing Creative Code Budapest</h3>
+          <h4>Organizing Creative Code Budapest</h4>
         </Card>
       </List>
     </ProjectsSection>

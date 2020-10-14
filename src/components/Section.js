@@ -4,6 +4,7 @@ import media, { breakpoints } from "../utils/media"
 const Section = styled.section`
   display: grid;
   grid-auto-flow: dense;
+  place-items: start;
 
   ${media.xSmallOnly`
     grid-template-columns: repeat(4, 1fr);
@@ -33,7 +34,7 @@ const Section = styled.section`
     max-width: calc(${breakpoints.largeMin}px - (2 * var(--l)));
   `}
   ${media.xlargeUp`
-    max-width: calc(${breakpoints.xlargeMin}px - (2 * var(--6xl)));
+    max-width: calc(${breakpoints.xlargeMin}px - (2 * var(--5xl)));
   `}
 
   > main {

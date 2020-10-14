@@ -16,13 +16,13 @@ export const ProjectImage = styled(Img)`
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`
     margin-top: var(--xl);
-    margin-bottom: var(--6xl);
+    margin-bottom: var(--5xl);
   `}
 `
 
 export const Hero = styled.figure`
   margin-top: 0;
-  margin-bottom: var(--xxl);
+  margin-bottom: var(--xl);
 `
 
 export const ProjectMain = styled.main`
@@ -47,7 +47,7 @@ export const ProjectInfo = styled.aside`
     `}
   }
 
-  h3 {
+  h4 {
     font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 
     ${media.smallDown`
@@ -78,13 +78,13 @@ export const ProjectInfo = styled.aside`
 
 export const ProjectTitle = styled.h1`
   font-variation-settings: "wght" calc(var(--bold) + 50), "wdth" var(--wide);
+  margin-bottom: var(--m);
 
   ${media.mediumDown`
     grid-column: 1 / -1;
   `}
   ${media.largeUp`
     grid-column: 2 / -2;
-    margin-bottom: var(--s) !important;
   `}
 
   a {
@@ -99,9 +99,27 @@ export const ProjectTitle = styled.h1`
   }
 `
 
-export const AsideBox = styled.div`
+export const AsideBox = styled.aside`
   background: var(--whitesmoke);
-  border-top: 4py solid var(--lightgray);
+  border-top: 4px solid var(--lightgray);
+  padding: var(--xs);
+
+  ${props =>
+    props.mask &&
+    css`
+      mask-image: url(${`/imagemasks/${props.mask}.png`});
+      mask-size: 100% 100%;
+    `}
+
+  p {
+    font-size: var(--s);
+    line-height: var(--l);
+  }
+
+  h4 {
+    margin-top: 0;
+    margin-bottom: var(--3xs);
+  }
 `
 
 export const useAsset = (path, returnPublicUrl = false) => {

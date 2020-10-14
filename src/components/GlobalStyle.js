@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.165
+const scale = 1.2
 
 export const Root = styled.main`
 	/* Colors */
@@ -33,7 +33,7 @@ export const Root = styled.main`
 	${media.mediumOnly`--m: 17px;`}
 	${media.largeOnly`--m: 18px;`}
 	${media.xlargeOnly`--m: 19px;`}
-	${media.xxlargeOnly`--m: 20px;`}
+	${media.xxlargeOnly`--m: 19px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
@@ -78,6 +78,7 @@ const GlobalStyle = createGlobalStyle`
 	strong,
 	h1,
 	h2,
+	h3,
 	th {
 		font-variation-settings: "wght" var(--bold), "wdth" var(--wide);
 	}
@@ -86,9 +87,8 @@ const GlobalStyle = createGlobalStyle`
 		background: #FFE04D;
 	}
 
-	h1 {
-		margin-top: 0;
-
+	h1,
+	h2 {
 		${media.xSmallOnly`
 			font-size: var(--xl);
 			line-height: var(--3xl);
@@ -101,36 +101,31 @@ const GlobalStyle = createGlobalStyle`
 		`}
 	}
 
+	h1 {
+		margin-top: 0;
+	}
+
 	h2 {
-		font-size: var(--l);
-		line-height: var(--xxl);
-
-		&:first-of-type {
-			margin-top: 0;
-		}
-
-		&:not(:first-of-type) {
-			margin-top: var(--xxl);
-		}
+		margin-top: var(--5xl);
 	}
 
 	h3 {
+		font-size: var(--l);
+		line-height: var(--xxl);
+		margin-top: var(--xl);
+		margin-bottom: var(--xxs);
+	}
+
+	h4 {
 		line-height: var(--l);
   	font-size: var(--s);
 		font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 		text-transform: uppercase;
 		letter-spacing: 0.6px;
-
-		&:first-child {
-			margin-top: 0;
-		}
-
-		&:not(:first-child) {
-			margin-top: var(--4xl);
-		}
+		margin-top: var(--xl);
 	}
 
-	h4,
+	h5,
 	p,
 	ul,
 	ol,
@@ -146,9 +141,7 @@ const GlobalStyle = createGlobalStyle`
 	h2,
 	h3,
 	h4,
-	p,
-	ul,
-	ol {
+	p {
 		&:not(:last-child) {
 			margin-bottom: var(--xxs);
 		}
@@ -162,8 +155,20 @@ const GlobalStyle = createGlobalStyle`
 
 	ul, ol {
 		padding: 0;
-		margin: 0;
+		margin: var(--s) 0;
 		list-style-type: none;
+	}
+
+	ul li {
+		display: flex;
+		&:not(:last-child) {
+			margin-bottom: var(--s);
+		}
+
+		&::before {
+			content: "\u00b7";
+			margin-right: var(--s);
+		}
 	}
 
 	ol li {

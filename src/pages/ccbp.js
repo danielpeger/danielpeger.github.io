@@ -4,6 +4,8 @@ import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
 import Img from "gatsby-image"
 import {
+  ProjectImage,
+  Hero,
   ProjectSection,
   ProjectTitle,
   ProjectMain,
@@ -29,7 +31,9 @@ export default function CCBP() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Img fluid={useAsset("ccbp/hero.jpg")} />
+          <Hero>
+            <ProjectImage fluid={useAsset("ccbp/hero.jpg")} mask={"5"}/>
+          </Hero>
           <p>
             Creative Code Budapest is a local community of artists, techies and
             tinkerers. We organize{" "}
@@ -43,15 +47,7 @@ export default function CCBP() {
             <a href="https://www.rita.cloud/">Rita Eperjesi</a>.
           </p>
           <p>
-            What I do to help is document and promote events, usually with
-            photos. I'm proud of{" "}
-            <a href="https://giphy.com/channel/creativecodebudapest?view=feed">
-              this GIF series I made about our first meetup
-            </a>{" "}
-            for example.
-          </p>
-          <p>
-            I also designed and built a gatsby site for the community: an online
+            I designed and built a <a href="https://www.creativecodebudapest.com/">gatsby site</a> for the community: an online
             backlog of meetups, speakers and photos. Zoli Szalay is responsible
             for the hero sketch, he does{" "}
             <a href="https://www.instagram.com/INSgraphizm/">
@@ -66,6 +62,14 @@ export default function CCBP() {
               on github
             </a>
             .
+          </p>
+          <p>
+            I also help documenting and promoting events, usually with
+            photos. I'm proud of{" "}
+            <a href="https://giphy.com/channel/creativecodebudapest?view=feed">
+              this GIF series I made about our first meetup
+            </a>{" "}
+            for example.
           </p>
         </ProjectMain>
         <ProjectInfo>

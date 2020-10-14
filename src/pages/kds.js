@@ -5,6 +5,7 @@ import Nav from "../components/Nav"
 import Img from "gatsby-image"
 import Video from "../components/video"
 import {
+  Hero,
   ProjectSection,
   ProjectTitle,
   ProjectMain,
@@ -30,7 +31,9 @@ export default function Kinja() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Video src={useAsset("kds/hero.mp4")} bgColor="#d6a2e9" loop />
+          <Hero>
+            <Video src={useAsset("kds/hero.mp4")} bgColor="#d6a2e9" loop mask={"4"}/>
+          </Hero>
           <p>
             *Even though the offical name of our system is Kinja Design System,
             I like to use the word <em>Product Language</em> beacause it's even

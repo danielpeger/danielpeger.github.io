@@ -13,7 +13,7 @@ const NavElement = styled(Section)`
       margin-bottom: var(--6xl);
     `}
           ${media.mediumUp`
-      margin-bottom: var(--xxl);
+      margin-bottom: var(--5xl);
     `}
         `
       : css`
@@ -22,14 +22,15 @@ const NavElement = styled(Section)`
       margin-bottom: var(--xl);
     `}
           ${media.smallUp`
-      margin-top: var(--4xl);
-      margin-bottom: var(--xxl);
+      margin-top: var(--5xl);
+      margin-bottom: var(--xl);
     `}
         `}
 `
 
-const H3 = styled.h3`
+const H4 = styled.h4`
   display: flex;
+  width: 100%;
   justify-content: space-between;
   margin: 0;
   font-variation-settings: "wght" calc(var(--regular) + 100),
@@ -60,7 +61,7 @@ const StyledArrowLeft = styled(ArrowLeft)`
 export default function Nav({ prev, next, className }) {
   return (
     <NavElement className={className} project={prev || next}>
-      <H3>
+      <H4>
         {prev || next ? (
           <>
             <NavLink to={prev} disabled={!prev}>
@@ -75,7 +76,7 @@ export default function Nav({ prev, next, className }) {
         ) : (
           <NavLink to="/">Daniel Péger</NavLink>
         )}
-      </H3>
+      </H4>
     </NavElement>
   )
 }

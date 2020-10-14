@@ -7,6 +7,7 @@ import Nav from "../components/Nav"
 import Img from "gatsby-image"
 import Video from "../components/video"
 import {
+  Hero,
   ProjectSection,
   ProjectTitle,
   ProjectMain,
@@ -49,7 +50,9 @@ export default function Indexhu() {
           </a>
         </ProjectTitle>
         <ProjectMain>
-          <Video src={useAsset("indexhu/hero.mp4")} bgColor="#FC6900" />
+          <Hero>
+            <Video src={useAsset("indexhu/hero.mp4")} bgColor="#FC6900" mask={"3"}/>
+          </Hero>
           <p>
             <a href="https://index.hu/">Index.hu</a> is the highest-traffic
             online news outlet in Hungary. I spent 2 years at Index, working on

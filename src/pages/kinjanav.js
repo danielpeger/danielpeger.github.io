@@ -39,67 +39,77 @@ export default function KinjaNav() {
           <Hero>
             <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} />
           </Hero>
-          <h2>In a nutshell</h2>
+          <h3>In a Nutshell</h3>
           <p>
-            By 2018 Kinja had become a full-fledged publishing platform with
-            rich discovery and presentation features, but navigation lagged
-            behind. <mark>People could easily get lost</mark>: click on a story
-            on the home page and not find a link back, or have parts of the nav
-            or even the entire nav disappear on some sections. There was no
-            sense of a stable context that'd follow you around. The design team
-            set out to fix this. While at it we also reworked the nav to
-            highlight most-used features and better take advantage of the
-            cross-site network effect our platform generated.
+            In 2018-19 I was part of a 5-person design team rethinking
+            navigation on the Kinja platform. The design team set out to fix
+            this. While at it we also reworked the nav to highlight most-used
+            features and better take advantage of the cross-site network effect
+            our platform generated.
           </p>
-          <h2>About the project</h2>
-          <h3>Problem and goals</h3>
+        </ProjectMain>
+        <AsideBox mask={"1"}>
+          <h4>About Kinja</h4>
           <p>
-            Kinja in 2018 had many story formats and categorization options but
-            navigation lagged behind. There was no consinstent component that'd
-            follow you where you went, you could easily click on an article and
-            have the top logo and navigation links change or even disappear
-            completely.
+            {" "}
+            <a href="https://kinja.com/">Kinja</a> is a fully-featured CMS and
+            publishing platform powering sites like{" "}
+            <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
+            <a href="https://www.theonion.com/">The Onion</a>,{" "}
+            <a href="https://jezebel.com/">Jezebel</a>,{" "}
+            <a href="https://kotaku.com/">Kotaku</a>,{" "}
+            <a href="https://www.avclub.com/">The A.V. Club</a> and more.
+            Together Kinja brands reach around{" "}
+            <em>100 million unique readers a month.</em>
+          </p>
+        </AsideBox>
+        <ProjectMain>
+          <h3>Problem and Goals</h3>
+          <p>
+            By 2018 Kinja had many page types, story formats and categorization
+            pages, but navigation lagged behind. There was no consinstent
+            navigation component that'd follow you around and indicate where you
+            are.{" "}
+            <mark>
+              The problem was people could easily get lost. Notice how
+              navigation collapses on the example below
+            </mark>
+            : the section menu disappears, the logo changes and now links to the
+            Muse front page. There's no immidiately apparent way to get back to
+            the Jezebel front page.
           </p>
           <figure>
             <Video src={useAsset("kinjanav/problem.mp4")} loop mask={"1"} />
             <figcaption>
-              Clicking on a Muse story on the Jezebel home page. Notice how the
-              nav collapses on the story page.
+              Clicking on a Muse story on the Jezebel home page.
             </figcaption>
           </figure>
-          <p>We set out 3 business goals</p>
+          <p>
+            We knew a lot of visitors bounce back and forth between front page
+            and articles, so we figured we could boost engagement metrics by
+            making their experience better. We set out 3 business goals:
+          </p>
           <ul>
             <li>
-              Increase User Engagement by allowing readers to seamlessly explore
-              content across site homepages, verticals, and permalinks.
+              <span>
+                Increase <strong>User Engagement</strong> by allowing readers to
+                seamlessly explore content across front pages, sections, and
+                article pages.
+              </span>
             </li>
             <li>
-              Expand individual Brand Voice for each site while maintaining
-              simplicity of a consistent Navigation UI.
+              <span>
+                Expand individual <strong>Brand Voice</strong> for each site
+                while maintaining simplicity of a consistent navigation UI.
+              </span>
             </li>
             <li>
-              Network Effect: Introduce users to sites across the network
-              through a clear Navigation structure.
+              <span>
+                <strong>Network Effect</strong>: Introduce users to sites across
+                the network through a clear navigation structure.
+              </span>
             </li>
           </ul>
-        </ProjectMain>
-        <aside>
-          <AsideBox>
-            <h2>About Kinja</h2>
-            <p>
-              {" "}
-              <a href="https://kinja.com/">Kinja</a> is the publishing platform
-              powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
-              <a href="https://www.theonion.com/">The Onion</a>,{" "}
-              <a href="https://jezebel.com/">Jezebel</a>,{" "}
-              <a href="https://kotaku.com/">Kotaku</a>,{" "}
-              <a href="https://www.avclub.com/">The A.V. Club</a> and 5 other
-              sites. Together Kinja brands reach around{" "}
-              <em>100 million unique readers a month.</em>
-            </p>
-          </AsideBox>
-        </aside>
-        <ProjectMain>
           <p>
             Another hypothesis of ours was most of our readers have little sense
             of hierarchy and struggle to distingush main sites from sections.
@@ -109,7 +119,7 @@ export default function KinjaNav() {
             wanted to introduce improvements for editors and advertisers as
             well.
           </p>
-          <h3>Role, team</h3>
+          <h4>Role, team</h4>
           <p>
             The project was a team effort of 5 designers, we shared research,
             ideation, prototyping and testing tasks as much as possible.
@@ -118,13 +128,13 @@ export default function KinjaNav() {
             I interviewed 5 readers, designed one of the 3 concepts we tested,
             and helped polish the final product - both in visual design and CSS.
           </p>
-          <h3>Scope and constrainst</h3>
+          <h4>Scope and constrainst</h4>
           <p>
             We started working opn the project in November 2018 and released the
             new nav for 100% of our users in May 2019.
           </p>
-          <h2>Process</h2>
-          <h3>Data and Assumptions</h3>
+          <h2>What We Actually Did</h2>
+          <h3>1. Understand and Emphatize</h3>
           <p>Google Analytics click events</p>
           <ClickData />
           <p>
@@ -138,7 +148,7 @@ export default function KinjaNav() {
             previous qualitative research.
           </p>
           <UserGoalTable />
-          <h3>First round of ideation</h3>
+          <h4>First round of ideation</h4>
           <p>
             s Then we did a bit of competitor analysis, and had a design
             sprint-style whiteboarding session: we skecthed out a couple of
@@ -164,7 +174,7 @@ export default function KinjaNav() {
             <ProjectImage fluid={useAsset("kinjanav/odc.jpg")} mask={"4"} />
             <figcaption>ODC</figcaption>
           </figure>
-          <h3>First round of testing</h3>
+          <h4>First round of testing</h4>
           <p>
             This project was a watershed for us in qualitative testing. The
             foundations we laid out were reused on several future projects.
@@ -216,9 +226,9 @@ export default function KinjaNav() {
               and dislike about it?”
             </li>
           </ul>
-          <h3>Findings on the first round</h3>
+          <h4>Findings on the first round</h4>
           <LearningsTable />
-          <h3>2nd round of ideation</h3>
+          <h4>2nd round of ideation</h4>
           <p>
             With the learnings in our hand we did an other round of wireframing,
             we merged the elements of prevous designs that worked and threw out
@@ -243,9 +253,9 @@ export default function KinjaNav() {
               recognition
             </li>
           </ul>
-          <h3>Second round of testing</h3>
-          <h3>Findings from second round of testing</h3>
-          <h2>Implementation</h2>
+          <h4>Second round of testing</h4>
+          <h4>Findings from second round of testing</h4>
+          <h3>Implementation</h3>
           <p>
             Turns out many people find the black network bar useful. A/B
             Experiment with removing the black network navigation bar: a drop in
@@ -301,21 +311,21 @@ export default function KinjaNav() {
         </ProjectMain>
         <ProjectInfo>
           <section>
-            <h3>Client</h3>
+            <h4>Client</h4>
             <p>
               <a href="https://www.kinja.com/">G/O Media</a>
             </p>
           </section>
           <section>
-            <h3>Year</h3>
+            <h4>Year</h4>
             <p>2018-19</p>
           </section>
           <section>
-            <h3>Scope</h3>
+            <h4>Scope</h4>
             <p>Navigation redesign</p>
           </section>
           <section>
-            <h3>My role</h3>
+            <h4>My role</h4>
             <ul>
               <li>UX design</li>
               <li>Visual design</li>
@@ -323,7 +333,7 @@ export default function KinjaNav() {
             </ul>
           </section>
           <section>
-            <h3>Tools</h3>
+            <h4>Tools</h4>
             <ul>
               <li>Design sprint</li>
               <li>Pingpong</li>

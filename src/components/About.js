@@ -82,7 +82,7 @@ export default function About() {
   return (
     <AboutSection>
       <AboutMain>
-        <h2>About Me</h2>
+        <h3>About Me</h3>
         <p>
           I'm a generalist. I love building useful and fun things, explaining
           ideas, making sense of complexity.{" "}
@@ -119,7 +119,7 @@ export default function About() {
           <Img fluid={headshotMobile.node.childImageSharp.fluid} />
         </MobileHeadshotContainer>
         <section>
-          <h3>Contact</h3>
+          <h4>Contact</h4>
           <ul>
             <li>
               <AnchorWithIcon href="mailto:pegerdaniel@gmail.com">
@@ -130,7 +130,7 @@ export default function About() {
           </ul>
         </section>
         <section>
-          <h3>On the web</h3>
+          <h4>On the web</h4>
           <ul>
             <li>
               <AnchorWithIcon href="https://github.com/danielpeger">
