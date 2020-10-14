@@ -22,7 +22,7 @@ const NavElement = styled(Section)`
       margin-bottom: var(--xl);
     `}
           ${media.smallUp`
-      margin-top: var(--5xl);
+      margin-top: var(--4xl);
       margin-bottom: var(--xl);
     `}
         `}

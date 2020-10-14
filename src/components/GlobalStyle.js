@@ -33,7 +33,7 @@ export const Root = styled.main`
 	${media.mediumOnly`--m: 17px;`}
 	${media.largeOnly`--m: 18px;`}
 	${media.xlargeOnly`--m: 19px;`}
-	${media.xxlargeOnly`--m: 19px;`}
+	${media.xxlargeOnly`--m: 20px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
 	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
@@ -87,11 +87,12 @@ const GlobalStyle = createGlobalStyle`
 		background: #FFE04D;
 	}
 
-	h1,
-	h2 {
+	h1 {
+		margin-top: 0;
+
 		${media.xSmallOnly`
-			font-size: var(--xl);
-			line-height: var(--3xl);
+			font-size: var(--xxl);
+			line-height: var(--4xl);
 			margin-bottom: var(--l);
 		`}
 		${media.smallUp`
@@ -101,12 +102,19 @@ const GlobalStyle = createGlobalStyle`
 		`}
 	}
 
-	h1 {
-		margin-top: 0;
-	}
-
 	h2 {
 		margin-top: var(--5xl);
+
+		${media.xSmallOnly`
+			font-size: var(--xl);
+			line-height: var(--3xl);
+			margin-bottom: var(--l);
+		`}
+		${media.smallUp`
+			font-size: var(--xxl);
+			line-height: var(--4xl);
+			margin-bottom: var(--xxl);
+		`}
 	}
 
 	h3 {

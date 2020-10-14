@@ -67,12 +67,12 @@ const IntroText = styled.div`
 `
 
 const IntoHeading = styled.h1`
-  font-size: var(--4xl);
-  line-height: var(--5xl);
-  margin: 0 0 var(--5xs) 0;
+  line-height: var(--4xl);
+  margin: 0 0 var(--4xs) 0;
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
+
   ${media.xSmallOnly`
-    line-height: calc(var(--4xl) * 1.16);
+    font-size: var(--3xl);
     margin-bottom: var(--3xs);
     span {
       display: inline-block;
@@ -85,16 +85,8 @@ const IntoHeading = styled.h1`
 
 const IntoParagraph = styled.p`
   margin: 0;
-
-  ${media.xSmallOnly`
-    font-size: var(--l);
-    line-height: var(--xxl);
-  `}
-
-  ${media.smallUp`
-    font-size: var(--xl);
-    line-height: var(--3xl);
-  `}
+  font-size: var(--xl);
+  line-height: calc(var(--3xl) / 1.1);
 `
 
 export default function Intro() {
