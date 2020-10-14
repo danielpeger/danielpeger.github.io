@@ -48,7 +48,8 @@ export const ProjectInfo = styled.aside`
   }
 
   h4 {
-    font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
+    margin-top: 0;
+    cfont-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 
     ${media.smallDown`
       width: 45px;

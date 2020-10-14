@@ -155,19 +155,19 @@ const GlobalStyle = createGlobalStyle`
 
 	ul, ol {
 		padding: 0;
-		margin: var(--s) 0;
+		margin: var(--xxs) 0;
 		list-style-type: none;
 	}
 
 	ul li {
 		display: flex;
 		&:not(:last-child) {
-			margin-bottom: var(--s);
+			margin-bottom: var(--xxs);
 		}
 
 		&::before {
-			content: "\u00b7";
-			margin-right: var(--s);
+			content: "●";
+			margin-right: var(--xxs);
 		}
 	}
 
@@ -265,8 +265,8 @@ const GlobalStyle = createGlobalStyle`
 	figcaption {
 		margin-top: var(--3xs);
 		color: var(--gray);
-		line-height: var(--s);
-		font-size: var(--xxs);
+		line-height: var(--m);
+		font-size: var(--xs);
 	}
 
 	@media print {
