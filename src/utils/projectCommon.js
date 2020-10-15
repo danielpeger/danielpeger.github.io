@@ -15,7 +15,6 @@ export const ProjectImage = styled(Img)`
 
 export const ProjectSection = styled(Section)`
   ${media.mediumUp`
-    margin-top: var(--xl);
     margin-bottom: var(--5xl);
   `}
 `
@@ -78,7 +77,6 @@ export const ProjectInfo = styled.aside`
 `
 
 export const ProjectTitle = styled.h1`
-  font-variation-settings: "wght" calc(var(--bold) + 50), "wdth" var(--wide);
   margin-bottom: var(--m);
 
   ${media.mediumDown`

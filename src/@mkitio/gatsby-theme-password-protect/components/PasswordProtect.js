@@ -60,6 +60,9 @@ export default function PasswordPage() {
   const inputRef = useRef(null)
 
   useEffect(() => {
+    inputRef.current.addEventListener("change", function(event) {
+      setPassword(event.target.value)
+    })
     inputRef.current.addEventListener("focus", function() {
       setFocused(true)
     })
@@ -74,8 +77,11 @@ export default function PasswordPage() {
       inputRef.current.removeEventListener("blur", function() {
         setFocused(false)
       })
+      inputRef.current.removeEventListener("change", function(event) {
+        setPassword(event.target.value)
+      })
     }
-  }, [inputRef, setFocused])
+  }, [inputRef, setFocused, setPassword])
 
   const onSubmit = event => {
     event.preventDefault()
@@ -91,14 +97,7 @@ export default function PasswordPage() {
           <p>Bip bup, password please</p>
           <Overlay>
             <FieldShape focused={focused ? 1 : 0}></FieldShape>
-            <Input
-              type="password"
-              name="password"
-              value={password}
-              onChange={event => setPassword(event.target.value)}
-              ref={inputRef}
-              autoFocus
-            />
+            <Input type="password" name="password" ref={inputRef} autoFocus />
           </Overlay>
         </form>
       </Center>

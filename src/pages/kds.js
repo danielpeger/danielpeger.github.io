@@ -106,28 +106,28 @@ export default function Kinja() {
         </ProjectMain>
         <ProjectInfo>
           <section>
-            <h3>Client</h3>
+            <h4>Client</h4>
             <p>
               <a href="https://kinja.com/">G/O Media</a>
             </p>
           </section>
           <section>
-            <h3>Year</h3>
+            <h4>Year</h4>
             <p>2018-</p>
           </section>
           <section>
-            <h3>Scope</h3>
+            <h4>Scope</h4>
             <p>Design system</p>
           </section>
           <section>
-            <h3>Role</h3>
+            <h4>Role</h4>
             <ul>
               <li>Designer</li>
               <li>Developer</li>
             </ul>
           </section>
           <section>
-            <h3>Tools</h3>
+            <h4>Tools</h4>
             <ul>
               <li>React</li>
               <li>Storybook</li>

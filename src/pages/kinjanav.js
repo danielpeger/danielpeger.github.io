@@ -1,4 +1,5 @@
 import React from "react"
+import { Link } from "gatsby"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
@@ -39,7 +40,7 @@ export default function KinjaNav() {
           <Hero>
             <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} />
           </Hero>
-          <h3>In a Nutshell</h3>
+          <h3>In a nutshell</h3>
           <p>
             In 2018-19 I was part of a 5-person design team rethinking
             navigation on the Kinja platform. The design team set out to fix
@@ -64,7 +65,7 @@ export default function KinjaNav() {
           </p>
         </AsideBox>
         <ProjectMain>
-          <h3>Problem and Goals</h3>
+          <h3>How it started</h3>
           <p>
             By 2018 Kinja had many page types, story formats and categorization
             pages, but navigation lagged behind. There was no consinstent
@@ -86,15 +87,24 @@ export default function KinjaNav() {
           </figure>
           <p>
             We knew a lot of visitors bounce back and forth between front page
-            and articles, so we figured we could boost engagement metrics by
-            making their experience better. We set out 3 business goals:
+            and articles. We had a strong inclination we could make their
+            experience better and also boost engagement metrics as a result.
+          </p>
+          <p>
+            Another hypothesis of ours was most of our readers have little sense
+            of the hierachy between our brands and struggle to distingush main
+            sites from sections (eg. The Muse is a branded section of Jezebel).
+            We wanted to fix that too.
+          </p>
+          <p>
+            We decided it's time for a redesign and set out 3 business goals:
           </p>
           <ul>
             <li>
               <span>
                 Increase <strong>User Engagement</strong> by allowing readers to
-                seamlessly explore content across front pages, sections, and
-                article pages.
+                explore content across front pages, sections, and article pages
+                with confidence.
               </span>
             </li>
             <li>
@@ -105,76 +115,88 @@ export default function KinjaNav() {
             </li>
             <li>
               <span>
-                <strong>Network Effect</strong>: Introduce users to sites across
+                <strong>Network Effect</strong>: introduce users to sites across
                 the network through a clear navigation structure.
               </span>
             </li>
           </ul>
-          <p>
-            Another hypothesis of ours was most of our readers have little sense
-            of hierarchy and struggle to distingush main sites from sections.
-          </p>
-          <p>
-            When we decided to redesign we primariliy targeted readers, but
-            wanted to introduce improvements for editors and advertisers as
-            well.
-          </p>
-          <h4>Role, team</h4>
+          <h3>The team, constraints</h3>
           <p>
             The project was a team effort of 5 designers, we shared research,
-            ideation, prototyping and testing tasks as much as possible.
+            ideation, prototyping and testing tasks as much as possible. I
+            designed one of the 3 concepts we tested, organized user tests,
+            interviewed 5 participants, fit the winner concept into{" "}
+            <Link to={"/kds"}>our design system</Link>, and implemented it in
+            CSS.
           </p>
           <p>
-            I interviewed 5 readers, designed one of the 3 concepts we tested,
-            and helped polish the final product - both in visual design and CSS.
-          </p>
-          <h4>Scope and constrainst</h4>
-          <p>
-            We started working opn the project in November 2018 and released the
+            We started working on the project in November 2018 and released the
             new nav for 100% of our users in May 2019.
           </p>
-          <h2>What We Actually Did</h2>
-          <h3>1. Understand and Emphatize</h3>
-          <p>Google Analytics click events</p>
+          <h2>What we actually did</h2>
+          <h3>1. Understand and emphatize</h3>
+          <p>
+            We looked at quantitative data from sources we already had. We were
+            surprised to learn that the network nav has higher usage than
+            section navs, especially on homepages, even though that the network
+            nav was hidden on small screens.
+          </p>
           <ClickData />
           <p>
-            We were surprised to learn that the network nav has higher usage
-            than section navs, especially on homepages and given that the
-            network nav was hidden on small screens.
-          </p>
-          <p>
-            We continued by listing user goals and ranking them in order of
-            assumed importance - basing our assumptions on click data and
-            previous qualitative research.
+            We primariliy targeted readers with this project, but wanted to
+            introduce improvements for editors and advertisers as well. We
+            continued by listing user goals and ranking them in order of assumed
+            importance - trying to base our assumptions on data and previous
+            qualitative research.
           </p>
           <UserGoalTable />
-          <h4>First round of ideation</h4>
+          <h3>2. Ideate</h3>
           <p>
-            s Then we did a bit of competitor analysis, and had a design
-            sprint-style whiteboarding session: we skecthed out a couple of
-            concepts and dot-voted on them.
+            Then we did a bit of competitor analysis, and shared our ideas in a
+            remote whiteboarding session. We skecthed out a couple of concepts
+            and dot-voted on them. We decided to create 3 prototypes and
+            user-test them against one another and our current nav as control.
           </p>
+          <h3>3. Prototype</h3>
           <p>
-            We ended up creating 3 high-fidelity prototypes to test them against
-            ourt current nav. I designed Kibbon, a concept based on a
-            ribbon-style networtk nav.
+            Next day I wrote the task scenarios the comparison would be based
+            upon, using the user goals we collected earlier. We designed
+            interactive proptotypes around these tasks.
+          </p>
+          <ul>
+            <li>What site are you on?</li>
+            <li>How'd you go about finding out more about this site?</li>
+            <li>
+              How'd you go about finding an article you read here a few days
+              ago?
+            </li>
+            <li>How'd you change your profile picture?</li>
+            <li>How'd you check if there's a new video up?</li>
+          </ul>
+          <p>
+            The ratio of mobile-desktop kinja users was around 50-50 at that
+            point, so we created both mobile and desktop versions of each
+            prototype.
           </p>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/kibbon.jpg")} mask={"1"} />
-            <figcaption>Kibbon</figcaption>
+            <figcaption>
+              "Kibbon", a concept based on a ribbon-like network nav. This is
+              the prototype I designed.
+            </figcaption>
           </figure>
           <figure>
             <ProjectImage
               fluid={useAsset("kinjanav/magiccards.jpg")}
               mask={"2"}
             />
-            <figcaption>Magic cards</figcaption>
+            <figcaption>"Magic cards" with colorful network tiles.</figcaption>
           </figure>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/odc.jpg")} mask={"4"} />
             <figcaption>ODC</figcaption>
           </figure>
-          <h4>First round of testing</h4>
+          <h3>3. Test</h3>
           <p>
             This project was a watershed for us in qualitative testing. The
             foundations we laid out were reused on several future projects.
@@ -195,16 +217,6 @@ export default function KinjaNav() {
             asked interviewees to perform 5 tasks and rated prototypes on a
             3-step scale (success/mixed/fail). The tasks were the following:
           </p>
-          <ul>
-            <li>“What site are you on?”</li>
-            <li>“How'd you go about finding out more about this site?”</li>
-            <li>
-              “How'd you go about finding an article you read here a few days
-              ago?”
-            </li>
-            <li>“How'd you change your profile picture?”</li>
-            <li>"How'd you check if there's a new video up?”</li>
-          </ul>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/scoring.png")} mask={"5"} />
             <figcaption>Task scoring sheet</figcaption>
@@ -226,9 +238,8 @@ export default function KinjaNav() {
               and dislike about it?”
             </li>
           </ul>
-          <h4>Findings on the first round</h4>
           <LearningsTable />
-          <h4>2nd round of ideation</h4>
+          <h3>4. Do it all over again</h3>
           <p>
             With the learnings in our hand we did an other round of wireframing,
             we merged the elements of prevous designs that worked and threw out
@@ -253,9 +264,7 @@ export default function KinjaNav() {
               recognition
             </li>
           </ul>
-          <h4>Second round of testing</h4>
-          <h4>Findings from second round of testing</h4>
-          <h3>Implementation</h3>
+          <h3>5. Implement</h3>
           <p>
             Turns out many people find the black network bar useful. A/B
             Experiment with removing the black network navigation bar: a drop in
@@ -328,8 +337,8 @@ export default function KinjaNav() {
             <h4>My role</h4>
             <ul>
               <li>UX design</li>
-              <li>Visual design</li>
               <li>User testing</li>
+              <li>Front-end development</li>
             </ul>
           </section>
           <section>

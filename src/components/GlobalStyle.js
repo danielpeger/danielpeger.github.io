@@ -56,6 +56,7 @@ const GlobalStyle = createGlobalStyle`
 		src: url(${Konsole}) format("truetype-variations");
 		font-weight: 1 999;
 		font-style: normal;
+		font-display: block;
 	}
 
 	html {
@@ -89,6 +90,7 @@ const GlobalStyle = createGlobalStyle`
 
 	h1 {
 		margin-top: 0;
+		font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 
 		${media.xSmallOnly`
 			font-size: var(--xxl);
@@ -104,15 +106,13 @@ const GlobalStyle = createGlobalStyle`
 
 	h2 {
 		margin-top: var(--5xl);
+		font-size: var(--xxl);
+		line-height: var(--3xl);
 
 		${media.xSmallOnly`
-			font-size: var(--xl);
-			line-height: var(--3xl);
 			margin-bottom: var(--l);
 		`}
 		${media.smallUp`
-			font-size: var(--xxl);
-			line-height: var(--4xl);
 			margin-bottom: var(--xxl);
 		`}
 	}
@@ -120,7 +120,7 @@ const GlobalStyle = createGlobalStyle`
 	h3 {
 		font-size: var(--l);
 		line-height: var(--xxl);
-		margin-top: var(--xl);
+		margin-top: var(--xxl);
 		margin-bottom: var(--xxs);
 	}
 
@@ -167,15 +167,20 @@ const GlobalStyle = createGlobalStyle`
 		list-style-type: none;
 	}
 
-	ul li {
+	li {
 		display: flex;
 		&:not(:last-child) {
 			margin-bottom: var(--xxs);
 		}
 
 		&::before {
-			content: "●";
 			margin-right: var(--xxs);
+		}
+	}
+
+	ul li {
+		&::before {
+			content: "→";
 		}
 	}
 
@@ -249,8 +254,8 @@ const GlobalStyle = createGlobalStyle`
 	main {
 		table,
 		figure {
-			margin-top: var(--3xl);
-			margin-bottom: var(--3xl);
+			margin-top: var(--xl);
+			margin-bottom: var(--xl);
 		}
 	}
 

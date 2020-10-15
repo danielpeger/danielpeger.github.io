@@ -69,7 +69,6 @@ const IntroText = styled.div`
 const IntoHeading = styled.h1`
   line-height: var(--4xl);
   margin: 0 0 var(--4xs) 0;
-  font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 
   ${media.xSmallOnly`
     span {

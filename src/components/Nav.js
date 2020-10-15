@@ -22,8 +22,8 @@ const NavElement = styled(Section)`
       margin-bottom: var(--xl);
     `}
           ${media.smallUp`
-      margin-top: var(--4xl);
-      margin-bottom: var(--xl);
+      margin-top: var(--5xl);
+      margin-bottom: var(--l);
     `}
         `}
 `
@@ -33,8 +33,7 @@ const H4 = styled.h4`
   width: 100%;
   justify-content: space-between;
   margin: 0;
-  font-variation-settings: "wght" calc(var(--regular) + 100),
-    "wdth" var(--narrow);
+  font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 
   ${media.mediumDown`
     grid-column: 1 / -1;
