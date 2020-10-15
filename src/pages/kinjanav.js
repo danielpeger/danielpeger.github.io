@@ -1,4 +1,5 @@
 import React from "react"
+import styled from "styled-components"
 import { Link } from "gatsby"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
@@ -19,6 +20,22 @@ import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
 import LearningsTable from "../components/LearningsTable"
 import Video from "../components/Video"
+
+const TestList = styled.ol`
+  padding: var(--m);
+  background: var(--whitesmoke);
+  mask-image: url(${`/imagemasks/3.png`});
+  mask-size: 100% 100%;
+
+  li:not(:last-child) {
+    border-bottom: 1px solid var(--lightgray);
+    padding-bottom: var(--xxs);
+  }
+
+  h4 {
+    margin: 0 0 var(--m) 0;
+  }
+`
 
 export default function KinjaNav() {
   return (
@@ -119,16 +136,16 @@ export default function KinjaNav() {
           </ul>
           <h3>The team, constraints</h3>
           <p>
-            The project was a team effort of 5 designers, we shared research,
-            ideation, prototyping and testing tasks as much as possible. I
-            designed one of the 3 concepts we tested, organized user tests,
-            interviewed 5 participants, fit the winner concept into{" "}
-            <Link to={"/kds"}>our design system</Link>, and implemented it in
-            CSS.
+            The project was a team effort of 5 designers and 1 engineer. We
+            shared research, ideation, prototyping and testing tasks as much as
+            possible. The team was split between Europe and US, so most of the
+            work was done asynchronously.
           </p>
           <p>
-            We started working on the project in November 2018 and released the
-            new nav for 100% of our users in May 2019.
+            I in particular designed one of the 3 candidate concepts, organized
+            user interviews, conducted 6 of them, analyzed another 6, fit the
+            winner concept into <Link to={"/kds"}>our design system</Link>, and
+            helped implement it in CSS.
           </p>
           <h2>What we actually did</h2>
           <h3>1. Understand and emphatize</h3>
@@ -151,16 +168,28 @@ export default function KinjaNav() {
           <p>
             Then we did a bit of competitor analysis, and shared our ideas in a
             remote whiteboarding session. We skecthed out a couple of concepts
-            and dot-voted on them. We decided to create 3 prototypes and
-            user-test them against one another and our current nav as control.
+            and dot-voted on them.
+          </p>
+          <figure>
+            <ProjectImage
+              fluid={useAsset("kinjanav/sketches-1.jpg")}
+              mask={"3"}
+            />
+            <figcaption>Some of our initial sketches</figcaption>
+          </figure>
+          <p>
+            We landed on not one but three concepts. We wanted to compare them
+            to each other and to our current navigation as control, to get the
+            best possible results. <mark>We needed qualitative testing</mark>,
+            because we wanted to get what goes on inside people's head when they
+            actually use the interfaces we created.
           </p>
           <h3>3. Prototype</h3>
           <p>
-            Next day I wrote the task scenarios the comparison would be based
-            upon, using the user goals we collected earlier. We designed
-            interactive proptotypes around the following tasks:
+            I was tasked to write the task scenarios the test would be based
+            upon:
           </p>
-          <ul>
+          <TestList>
             <li>What site are you on?</li>
             <li>How'd you go about finding out more about this site?</li>
             <li>
@@ -169,10 +198,12 @@ export default function KinjaNav() {
             </li>
             <li>How'd you change your profile picture?</li>
             <li>How'd you check if there's a new video up?</li>
-          </ul>
+          </TestList>
           <p>
-            The ratio of mobile-desktop kinja users was around 50-50 at that
-            point, so we created both mobile and desktop versions of each
+            We went on to convert our concepts into 3 interactive prototypes
+            designed to accomodate the task scenarios. The ratio of
+            mobile-desktop kinja users was around 50-50 at that point, so we
+            decided to created both mobile and desktop versions of each
             prototype.
           </p>
           <figure>
@@ -202,48 +233,44 @@ export default function KinjaNav() {
           </figure>
           <h3>3. Test</h3>
           <p>
-            This project was a watershed for us in qualitative testing. The
-            foundations we laid out were reused on several future projects.
-            Together with my teammates we agreed on guidelines, wrote a test and
-            analysis plan, perfected our interview skills with friends, wrote a
-            recruitment screener and a questionaire.
+            This was the first time we heavily utilized qualitative user testing
+            at Kinja. We had to lay out the foundations. We agreed on
+            guidelines, wrote a test and analysis plan, perfected our interview
+            skills with friends and wrote a recruitment screener.
           </p>
-          {/* Illustration: guidelines, screener, questionaire */}
           <p>
-            I found and managed the platform we used for recruitment, wrote the
-            actual task scenarios, and put together the scoring sheet where we
-            processed data.
-          </p>
-          {/* Illustration: pingpong, tasks, scoring */}
-          <p>
-            We interviewed 3-4 people per concept, 14 people in total. Mobile
-            and desktop prototypes were shown to equal number of people. We
-            asked interviewees to perform 5 tasks and rated prototypes on a
-            3-step scale (success/mixed/fail). The tasks were the following:
+            I found and managed the platform we used for recruitment, and put
+            together the scoring sheet we used to process data. Tasks were rated
+            on a 3-step scale (success/mixed/fail), like this:
           </p>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/scoring.png")} mask={"5"} />
             <figcaption>Task scoring sheet</figcaption>
           </figure>
           <p>
-            We also asked a couple of qualitative and attitudinal questions
-            during debriefing:
+            We interviewed 3-4 people per prototype, 14 people in total. Mobile
+            and desktop prototypes were shown to equal number of people.
           </p>
-          <ul>
-            <li>“How would you describe Gizmodo to a friend?”</li>
-            <li>“How would you describe Paleofuture to a friend?”</li>
-            <li>
-              “What do you think the relationship between Gizmodo and
-              Paleofuture is?”
-            </li>
-            <li>“What other sites is Gizmodo affiliated with?”</li>
-            <li>
-              "How does this site compare to the ones you read? What do you like
-              and dislike about it?”
-            </li>
-          </ul>
+          <figure>
+            <ProjectImage
+              fluid={useAsset("kinjanav/interviews.png")}
+              mask={"1"}
+            />
+            <figcaption>
+              Screen recordings from the first round of interviews
+            </figcaption>
+          </figure>
+          <h3>4. Analyze</h3>
+          <p>
+            We carefully watched back the recordings, rated tasks and took
+            notes. No interviewer analyzed their own interview. In the end we
+            had structured data (task completion rates) and a lot of
+            unstructured notes and quotes from participants thinking aloud. We
+            listed our conclusions and had a long meeting discussing what
+            wortked and what didn't.
+          </p>
           <LearningsTable />
-          <h3>4. Do it all over again</h3>
+          <h3>5. Do it again</h3>
           <p>
             With the learnings in our hand we did an other round of wireframing,
             we merged the elements of prevous designs that worked and threw out
@@ -320,6 +347,10 @@ export default function KinjaNav() {
             "Moving the search and profile menu out of the black network
             navigation bar improved CTR" "Nav CTR improved or stayed the same on
             the frontpage and permalink."
+          </p>
+          <p>
+            We started working on the project in November 2018 and released the
+            new nav for 100% of our users in May 2019.
           </p>
         </ProjectMain>
         <ProjectInfo>

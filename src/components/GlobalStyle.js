@@ -105,12 +105,11 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
-		font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 		margin-top: var(--5xl);
 		padding-bottom: var(--s);
 		font-size: var(--xxl);
 		line-height: var(--3xl);
-		border-bottom: 2px dashed var(--midgray);
+		border-bottom: 2px solid var(--lightgray);
 
 		${media.xSmallOnly`
 			margin-bottom: var(--l);

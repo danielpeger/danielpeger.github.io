@@ -18,14 +18,13 @@ const ChartTitle = styled.h4`
 const ChartNote = styled.span`
   color: var(--midgray);
   font-size: var(--xxs);
-  line-height: var(--s);
+  line-height: var(--l);
 `
 
 const ChartHeader = styled.header`
   display: flex;
   justify-content: space-between;
   align-align-items: center;
-  margin-bottom: var(--xxs);
 
   ${media.xSmallOnly`
     flex-direction: column;

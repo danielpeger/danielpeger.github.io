@@ -3,7 +3,7 @@ import styled from "styled-components"
 
 const UserGoalHeading = styled.tr`
   &:not(:first-child) th {
-    padding-top: var(--xs);
+    padding-top: var(--m);
   }
 `
 
@@ -16,14 +16,21 @@ const UserGoalRow = styled.tr`
 `
 
 const Table = styled.table`
+  mask-image: url(${`/imagemasks/4.png`});
+  mask-size: 100% 100%;
+
   th,
   td {
-    font-size: var(--xs);
-    line-height: var(--m);
+    font-size: var(--s);
+    line-height: var(--l);
   }
 
   td {
-    padding: var(--4xs);
+    padding: var(--3xs);
+  }
+
+  h4 {
+    margin: 0 0 var(--3xs) 0;
   }
 `
 
@@ -31,7 +38,9 @@ export default function UserGoalTable() {
   return (
     <Table>
       <UserGoalHeading>
-        <th colspan="2">As a user I want to ... using the kinja nav.</th>
+        <th colspan="2">
+          <h4>As a user I want to ... using the kinja nav.</h4>
+        </th>
       </UserGoalHeading>
       <UserGoalRow value="21">
         <td>know where I am</td>
@@ -75,7 +84,9 @@ export default function UserGoalTable() {
         <td>8</td>
       </UserGoalRow>
       <UserGoalHeading>
-        <th colspan="2">As an author I want to ... using the kinja nav.</th>
+        <th colspan="2">
+          <h4>As an author I want to ... using the kinja nav.</h4>
+        </th>
       </UserGoalHeading>
       <UserGoalRow value="17">
         <td>write a new post</td>
@@ -94,7 +105,9 @@ export default function UserGoalTable() {
         <td>12</td>
       </UserGoalRow>
       <UserGoalHeading>
-        <th colspan="2">As an advertiser I want to ... using the kinja nav.</th>
+        <th colspan="2">
+          <h4>As an advertiser I want to ... using the kinja nav.</h4>
+        </th>
       </UserGoalHeading>
       <UserGoalRow value="14">
         <td>check on my sponsored site</td>
