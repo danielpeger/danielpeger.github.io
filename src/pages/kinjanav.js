@@ -70,14 +70,11 @@ export default function KinjaNav() {
             By 2018 Kinja had many page types, story formats and categorization
             pages, but navigation lagged behind. There was no consinstent
             navigation component that'd follow you around and indicate where you
-            are.{" "}
-            <mark>
-              The problem was people could easily get lost. Notice how
-              navigation collapses on the example below
-            </mark>
-            : the section menu disappears, the logo changes and now links to the
-            Muse front page. There's no immidiately apparent way to get back to
-            the Jezebel front page.
+            are. <mark>The problem was people could easily get lost.</mark>{" "}
+            Notice how navigation collapses on the example below : the section
+            menu disappears, the logo changes and now links to the Muse front
+            page. There's no immidiately apparent way to get back to the Jezebel
+            front page.
           </p>
           <figure>
             <Video src={useAsset("kinjanav/problem.mp4")} loop mask={"1"} />
@@ -102,21 +99,21 @@ export default function KinjaNav() {
           <ul>
             <li>
               <span>
-                Increase <strong>User Engagement</strong> by allowing readers to
+                Increase <mark>User Engagement</mark> by allowing readers to
                 explore content across front pages, sections, and article pages
                 with confidence.
               </span>
             </li>
             <li>
               <span>
-                Expand individual <strong>Brand Voice</strong> for each site
-                while maintaining simplicity of a consistent navigation UI.
+                Expand individual <mark>Brand Voice</mark> for each site while
+                maintaining simplicity of a consistent navigation UI.
               </span>
             </li>
             <li>
               <span>
-                <strong>Network Effect</strong>: introduce users to sites across
-                the network through a clear navigation structure.
+                <mark>Network Effect</mark>: introduce users to sites across the
+                network through a clear navigation structure.
               </span>
             </li>
           </ul>
@@ -161,7 +158,7 @@ export default function KinjaNav() {
           <p>
             Next day I wrote the task scenarios the comparison would be based
             upon, using the user goals we collected earlier. We designed
-            interactive proptotypes around these tasks.
+            interactive proptotypes around the following tasks:
           </p>
           <ul>
             <li>What site are you on?</li>
@@ -181,8 +178,8 @@ export default function KinjaNav() {
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/kibbon.jpg")} mask={"1"} />
             <figcaption>
-              "Kibbon", a concept based on a ribbon-like network nav. This is
-              the prototype I designed.
+              "Kibbon" uses a ribbon-like network nav to visualize hierarchy.
+              This is the prototype I designed.
             </figcaption>
           </figure>
           <figure>
@@ -190,11 +187,18 @@ export default function KinjaNav() {
               fluid={useAsset("kinjanav/magiccards.jpg")}
               mask={"2"}
             />
-            <figcaption>"Magic cards" with colorful network tiles.</figcaption>
+            <figcaption>
+              "Magic cards", a concept centered around extended branding and a
+              full-page network nav with colorful tiles.
+            </figcaption>
           </figure>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/odc.jpg")} mask={"4"} />
-            <figcaption>ODC</figcaption>
+            <figcaption>
+              The "ODC" prototype was based on a previous collaboration with a
+              design agency. It treats the section nav as a tab-bar and the
+              network nav as a slide-over menu.
+            </figcaption>
           </figure>
           <h3>3. Test</h3>
           <p>

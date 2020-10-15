@@ -6,7 +6,7 @@ const scale = 1.2
 
 export const Root = styled.main`
 	/* Colors */
-	--black: #000;
+	--black: #141414;
 	--darkgray: #48453C; /* hover */
 	--gray: #626058; /* secondary text */
 	--midgray: #A6A29D; /* tertiary text */
@@ -18,7 +18,7 @@ export const Root = styled.main`
 	--red: #FF5A5A;
 
 	/* Typography */
-	--extrabold: 800;
+	--extrabold: 750;
 	${media.smallDown`--bold: 680;`}
 	${media.mediumUp`--bold: 630;`}
 	${media.smallDown`--regular: 450;`}
@@ -105,9 +105,12 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
+		font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 		margin-top: var(--5xl);
+		padding-bottom: var(--s);
 		font-size: var(--xxl);
 		line-height: var(--3xl);
+		border-bottom: 2px dashed var(--midgray);
 
 		${media.xSmallOnly`
 			margin-bottom: var(--l);
@@ -146,7 +149,6 @@ const GlobalStyle = createGlobalStyle`
 		margin: 0;
 	}
 
-	h2,
 	h3,
 	h4,
 	p {

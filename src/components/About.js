@@ -46,6 +46,11 @@ const AboutAside = styled.aside`
     margin-bottom: var(--xxs);
   }
 
+  li::before {
+    content: "";
+    margin: 0;
+  }
+
   li:not(:last-child) {
     margin-bottom: var(--3xs);
   }
