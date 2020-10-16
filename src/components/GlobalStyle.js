@@ -107,7 +107,7 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
-		margin-top: var(--5xl);
+		margin-top: var(--6xl);
 		padding-bottom: var(--s);
 		font-size: var(--xxl);
 		line-height: var(--3xl);
@@ -118,8 +118,8 @@ const GlobalStyle = createGlobalStyle`
 	h3 {
 		font-size: var(--l);
 		line-height: var(--xxl);
-		margin-top: var(--xxl);
-		margin-bottom: var(--xxs);
+		margin-top: var(--4xl);
+		margin-bottom: var(--s);
 	}
 
 	h4 {
@@ -148,7 +148,7 @@ const GlobalStyle = createGlobalStyle`
 	h4,
 	p {
 		&:not(:last-child) {
-			margin-bottom: var(--xxs);
+			margin-bottom: var(--s);
 		}
 	}
 
@@ -167,7 +167,7 @@ const GlobalStyle = createGlobalStyle`
 	li {
 		display: flex;
 		&:not(:last-child) {
-			margin-bottom: var(--xxs);
+			margin-bottom: var(--s);
 		}
 
 		&::before {
@@ -251,8 +251,8 @@ const GlobalStyle = createGlobalStyle`
 	main {
 		table,
 		figure {
-			margin-top: var(--xl);
-			margin-bottom: var(--xl);
+			margin-top: var(--xxl);
+			margin-bottom: var(--xxl);
 		}
 	}
 
