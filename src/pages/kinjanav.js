@@ -19,6 +19,7 @@ import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
 import LearningsTable from "../components/LearningsTable"
+import OutcomeChart from "../components/OutcomeChart"
 import Video from "../components/Video"
 
 const TestList = styled.ol`
@@ -296,12 +297,12 @@ export default function KinjaNav() {
           </p>
           <h3>7. Implement</h3>
           <p>
-            Turns out many people find the black network bar useful. A/B
-            Experiment with removing the black network navigation bar: a drop in
-            network navigation clicks, backlash from readers. V2: Keeping the
-            bar but removing the dropdown: smaller drop, decided it's worth it,
-            because the dropdown isn't the experience we want to give for
-            browsing our sites.
+            We broke development down to phases and I started working with our
+            engineer to build the the layout and styles of the new components.
+            We had the foundations of a design system in place, so we could use
+            color, spacing and typography tokens, our layout grid and SVG
+            components. Here's the Gizmodo homepage before and after the
+            redesign.
           </p>
           <figure>
             <CompareImages
@@ -315,11 +316,11 @@ export default function KinjaNav() {
             </figcaption>
           </figure>
           <p>
-            Here's the Gizmodo homepage before and after the redesign. We made
-            frequently used features more accessible, added a tagline for
-            first-time visitors, made the section nav work like a tab bar with a
-            clearly indicated active item. We also made the nav more compact and
-            moved content slightly higher up the page by shrinking the logo.
+            We made frequently used features more accessible, added a tagline
+            for first-time visitors, made the section nav work like a tab bar
+            with a clearly indicated active item. We also made the nav more
+            compact and moved content slightly higher up the page by shrinking
+            the logo.
           </p>
           <figure>
             <CompareImages
@@ -364,35 +365,36 @@ export default function KinjaNav() {
             <figcaption>The new Explore page.</figcaption>
           </figure>
           <p>
-            The hamburger icon leads to a brand new Explore page, where people
+            The hamburger button leads to a brand new Explore page, where people
             can can see all sections and network sites with descriptions.
           </p>
           <p>
             With the Explore page we weren't sure we need the black network bar
             at the top. Historically it received a lot of clicks, but the
-            Explore page might render it redundant. We decided to run an A/B
-            test and remove the network bar for a small percentage of users.
-            Feedback was overwhelming. It turns out avid cross-site readers are
-            quite attached to the network bar and use it frequently to jump
-            between sites. We decided to keep it.
+            Explore page might render it redundant. We ran an A/B test and
+            removed the network bar for a small percentage of users. Feedback
+            was overwhelming. It turns out avid cross-site readers are quite
+            attached to the network bar and use it frequently to jump between
+            sites. We decided to keep it.
           </p>
           <h2>Outcomes</h2>
           <p>
-            We knew the new navigation was an improvement in experience,
-            especially for newcomers. What we didn't yet know is how it affected
-            business metrics.
+            The new navigation was an improvement in experience, especially for
+            newcomers. What we didn't yet know is how it affected business
+            metrics.
           </p>
           <p>
-            Our data team A/B tested the new nav for 2 weeks. Metrics showed the
-            it performed better or the same as control. Moving the search and
-            profile menu out of the black network bar increased their CTR by 7%.
-            Section nav CTR improved sightly (by less than 1%) both on the front
-            page and article pages.
+            Our data team A/B tested the new nav for 2 weeks. Metrics showed it
+            performed better or the same as control. Moving the search and
+            profile menu out of the black network bar increased their CTR by 10%
+            and 17%. Section nav CTR improved slightly (by less than 1%) both on
+            the front page and article pages.
           </p>
           <p>
-            Most importantly, our network-wide metrics also showed some
-            improvement.
+            Most importantly, our overall engagement metrics showed some
+            improvement too.
           </p>
+          <OutcomeChart />
           <p>We released the new nav for 100% of our users in May 2019.</p>
         </ProjectMain>
         <ProjectInfo>
