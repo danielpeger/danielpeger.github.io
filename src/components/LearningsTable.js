@@ -185,6 +185,24 @@ export default function LearningsTable() {
           />
         </td>
       </tr>
+      <tr>
+        <td>
+          <Yep />
+        </td>
+        <td>
+          <strong>Network tiles work great for exploration</strong>
+          <Factor mask={"2"}>
+            "If you don't know what something is, you don't have to click on it
+            to figure it out, you see it right there.""
+          </Factor>
+        </td>
+        <td>
+          <ProjectImage
+            mask={"2"}
+            fluid={useAsset("kinjanav/learnings-magiccards.jpg")}
+          />
+        </td>
+      </tr>
     </LearningsTableElement>
   )
 }

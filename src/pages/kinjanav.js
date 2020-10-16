@@ -257,7 +257,8 @@ export default function KinjaNav() {
               mask={"1"}
             />
             <figcaption>
-              Screen recordings from the first round of interviews
+              Screen recordings from the first round of interviews (shared with
+              participants consent)
             </figcaption>
           </figure>
           <h3>4. Analyze</h3>
