@@ -98,7 +98,7 @@ export default function LearningsTable() {
           <Yep />
         </td>
         <td>
-          <strong>Taglines are helpful for newcomers</strong>
+          <strong>Taglines help newcomers</strong>
           <Factor mask={"4"}>
             People not familiar with Gizmodo or Paleofuture tended to reference
             the tagline when asked to describe the site.
@@ -155,7 +155,7 @@ export default function LearningsTable() {
         <td>
           <strong>Bespoke icons and labels</strong>
           <Factor mask={"3"} negative>
-            "The explore button is really ambigous."
+            "The explore button is really ambiguous."
           </Factor>
           <Factor mask={"4"} negative>
             "I think the grid icon would take me to more articles."
@@ -175,7 +175,7 @@ export default function LearningsTable() {
         <td>
           <strong>Familiar icons and labels</strong>
           <Factor mask={"5"}>
-            "Kibbon" achieved 100% completion rate on taks #3 and #4.
+            "Kibbon" achieved 100% completion rate on task #3 and #4.
           </Factor>
         </td>
         <td>

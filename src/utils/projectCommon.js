@@ -102,6 +102,7 @@ export const AsideBox = styled.aside`
   background: var(--whitesmoke);
   border-top: 4px solid var(--lightgray);
   padding: var(--xs);
+  margin-top: var(--3xl);
 
   ${props =>
     props.mask &&

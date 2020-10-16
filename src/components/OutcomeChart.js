@@ -3,6 +3,14 @@ import styled from "styled-components"
 import UpArrow1 from "../../static/kinjanav/upArrow1.svg"
 import UpArrow2 from "../../static/kinjanav/upArrow2.svg"
 
+const StyledUpArrow1 = styled(UpArrow1)`
+  height: var(--3xl);
+`
+
+const StyledUpArrow2 = styled(UpArrow2)`
+  height: var(--3xl);
+`
+
 const Wrapper = styled.figure`
   display: flex;
   align-items: center;
@@ -10,39 +18,28 @@ const Wrapper = styled.figure`
   font-size: var(--m);
 `
 
-const DataPoint = styled.div`
-  display: flex;
-  align-items: center;
-  margin-right: var(--xxl);
-`
-
 const Change = styled.div`
   font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
-  font-size: var(--xxl);
-  line-height: var(--3xl);
-`
-
-const Description = styled.div`
-  margin-left: var(--xxs);
+  font-size: var(--4xl);
+  line-height: var(--4xl);
+  color: var(--green);
 `
 
 export default function OutcomeChart() {
   return (
     <Wrapper>
-      <DataPoint>
-        <UpArrow1 />
-        <Description>
-          <Change>1.6%</Change>
-          <div>Average session length</div>
-        </Description>
-      </DataPoint>
-      <DataPoint>
-        <UpArrow2 />
-        <Description>
-          <Change>2.2%</Change>
-          <div>Pageviews per session</div>
-        </Description>
-      </DataPoint>
+      <div css="margin-right: var(--4xl);">
+        <Change>
+          <StyledUpArrow1 /> 1.6%
+        </Change>
+        <div css="color: var(--gray)">Average session length</div>
+      </div>
+      <div>
+        <Change>
+          <StyledUpArrow2 /> 2.2%
+        </Change>
+        <div css="color: var(--gray)">Page views per session</div>
+      </div>
     </Wrapper>
   )
 }

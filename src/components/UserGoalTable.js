@@ -65,8 +65,7 @@ export default function UserGoalTable() {
       </UserGoalRow>
       <UserGoalRow value="15">
         <td>
-          access stuff in my profile: posts/comments I wrote/saved, change my
-          pic
+          access profile functions: posts/comments I wrote/saved, change my pic
         </td>
         <td>16</td>
       </UserGoalRow>
