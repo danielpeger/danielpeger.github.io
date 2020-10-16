@@ -38,7 +38,7 @@ export const Root = styled.main`
 	${media.xxlargeOnly`--m: 20px;`}
 	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
 	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
-	--3xs: calc(var(--m) / ${Math.pow(scale, 5)});
+	--3xs: calc(var(--m) / ${Math.pow(scale, 6)});
 	--xxs: calc(var(--m) / ${Math.pow(scale, 3)}); 
 	--xs: calc(var(--m) / ${Math.pow(scale, 2)});
 	--s: calc(var(--m) / ${scale});
@@ -112,13 +112,7 @@ const GlobalStyle = createGlobalStyle`
 		font-size: var(--xxl);
 		line-height: var(--3xl);
 		border-bottom: 2px solid var(--lightgray);
-
-		${media.xSmallOnly`
-			margin-bottom: var(--l);
-		`}
-		${media.smallUp`
-			margin-bottom: var(--xxl);
-		`}
+		margin-bottom: var(--l);
 	}
 
 	h3 {

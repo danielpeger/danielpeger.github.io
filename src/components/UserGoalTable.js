@@ -21,8 +21,8 @@ const Table = styled.table`
 
   th,
   td {
-    font-size: var(--s);
-    line-height: var(--l);
+    font-size: var(--xs);
+    line-height: var(--m);
   }
 
   td {
@@ -30,7 +30,9 @@ const Table = styled.table`
   }
 
   h4 {
-    margin: 0 0 var(--3xs) 0;
+    margin: 0 0 var(--4xs) 0;
+    font-size: var(--xs);
+    line-height: var(--m);
   }
 `
 

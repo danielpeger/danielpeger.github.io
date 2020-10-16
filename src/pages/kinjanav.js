@@ -22,10 +22,16 @@ import LearningsTable from "../components/LearningsTable"
 import Video from "../components/Video"
 
 const TestList = styled.ol`
-  padding: var(--m);
+  padding: var(--s);
   background: var(--whitesmoke);
   mask-image: url(${`/imagemasks/3.png`});
   mask-size: 100% 100%;
+
+  li,
+  li::before {
+    font-size: var(--s);
+    line-height: var(--l);
+  }
 
   li:not(:last-child) {
     border-bottom: 1px solid var(--lightgray);
@@ -136,16 +142,18 @@ export default function KinjaNav() {
           </ul>
           <h3>The team, constraints</h3>
           <p>
-            The project was a team effort of 5 designers and 1 engineer. We
+            The project was a team effort of 5 designers, 1 project manager and
+            1 engineer. There were no strict roles inside the design team, we
             shared research, ideation, prototyping and testing tasks as much as
-            possible. The team was split between Europe and US, so most of the
+            possible. We were split between Europe and the US, so most of the
             work was done asynchronously.
           </p>
           <p>
-            I in particular designed one of the 3 candidate concepts, organized
-            user interviews, conducted 6 of them, analyzed another 6, fit the
-            winner concept into <Link to={"/kds"}>our design system</Link>, and
-            helped implement it in CSS.
+            I, in particular, designed one of our 3 candidate concepts,
+            organized user interviews, conducted 6 of them, analyzed another 6,
+            fit the winner concept into{" "}
+            <Link to={"/kds"}>our design system</Link>, and helped implement it
+            in CSS.
           </p>
           <h2>What we actually did</h2>
           <h3>1. Understand and emphatize</h3>
@@ -231,7 +239,7 @@ export default function KinjaNav() {
               network nav as a slide-over menu.
             </figcaption>
           </figure>
-          <h3>3. Test</h3>
+          <h3>4. Test</h3>
           <p>
             This was the first time we heavily utilized qualitative user testing
             at Kinja. We had to lay out the foundations. We agreed on
@@ -239,9 +247,9 @@ export default function KinjaNav() {
             skills with friends and wrote a recruitment screener.
           </p>
           <p>
-            I found and managed the platform we used for recruitment, and put
-            together the scoring sheet we used to process data. Tasks were rated
-            on a 3-step scale (success/mixed/fail), like this:
+            I managed the recruitment platform, and put together the scoring
+            sheet we used to process data. Tasks were rated on a 3-step scale
+            (success/mixed/fail), like this:
           </p>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/scoring.png")} mask={"5"} />
@@ -261,7 +269,7 @@ export default function KinjaNav() {
               participants consent)
             </figcaption>
           </figure>
-          <h3>4. Analyze</h3>
+          <h3>5. Analyze</h3>
           <p>
             We carefully watched back the recordings, rated tasks and took
             notes. No interviewer analyzed their own interview. In the end we
@@ -271,30 +279,30 @@ export default function KinjaNav() {
             and what didn't.
           </p>
           <LearningsTable />
-          <h3>5. Do it again</h3>
+          <h3>6. Do it again</h3>
           <p>
-            With the learnings in our hand we wanted to distill our work into a
-            single prototype and test it again. We merged the ideas that worked
+            With the learnings in our hand we wanted to distill things down to a
+            single prototype and test it. We sketched together again, choose a
+            winner idea and made the prototype.
           </p>
-          <figure>
-            <ProjectImage
-              fluid={useAsset("kinjanav/sketches.jpg")}
-              mask={"2"}
-            />
-            <figcaption>Sketches from the second round</figcaption>
-          </figure>
-          <ul>
-            <li>Mostly based on kibbon</li>
-            <li>Top logo doesn't change when you navigate</li>
-            <li>
-              Keep strong section headers since this is an editorial need, but
-              make them look more integrated
-            </li>
-            <li>
-              Add network tiles to the bottom of hamburger menu to boost network
-              recognition
-            </li>
-          </ul>
+          <p>
+            We recruited 10 new testers and went through the same questions and
+            tasks with them. The tests basically validated our designs this
+            time. The second round prototype achived a{" "}
+            <mark>
+              94.4 % task success rate, compared to a 72% avarage in round 1.
+            </mark>{" "}
+            We knew we have something we can implement with confidence.
+          </p>
+          <h3>7. Implement</h3>
+          <p>
+            Turns out many people find the black network bar useful. A/B
+            Experiment with removing the black network navigation bar: a drop in
+            network navigation clicks, backlash from readers. V2: Keeping the
+            bar but removing the dropdown: smaller drop, decided it's worth it,
+            because the dropdown isn't the experience we want to give for
+            browsing our sites.
+          </p>
           <figure>
             <CompareImages
               leftSrc="kinjanav/homepage-after.jpg"
@@ -306,6 +314,30 @@ export default function KinjaNav() {
               and after (left). Slide to compare.
             </figcaption>
           </figure>
+          <p>
+            Here's the Gizmodo homepage before and after the redesign. We made
+            frequently used features more accessible, added a tagline for
+            first-time visitors, made the section nav work like a tab bar with a
+            clearly indicated active item. We also made the nav more compact and
+            moved content slightly higher up the page by shrinking the logo.
+          </p>
+          <figure>
+            <CompareImages
+              leftSrc="kinjanav/article-after.jpg"
+              rightSrc="kinjanav/article-before.jpg"
+              mask={"5"}
+            />
+            <figcaption>
+              <a href="https://sports.theonion.com/mlb-hoping-to-boost-attendance-at-league-meetings-with-1830991212">
+                Mobile story page
+              </a>{" "}
+              before (right) and after (left). Slide to compare.
+            </figcaption>
+          </figure>
+          <p>
+            On mobile the section nav overflows the screen and can be scrolled
+            horizontally. The active item is always in view on page load.
+          </p>
           <figure>
             <CompareImages
               leftSrc="kinjanav/vertical-after.jpg"
@@ -317,41 +349,51 @@ export default function KinjaNav() {
               before (right) and after (left). Slide to compare.
             </figcaption>
           </figure>
-          <figure>
-            <CompareImages
-              leftSrc="kinjanav/article-after.jpg"
-              rightSrc="kinjanav/article-before.jpg"
-              mask={"5"}
-            />
-            <figcaption>
-              <a href="https://jezebel.com/">Mobile story page</a> before
-              (right) and after (left). Slide to compare.
-            </figcaption>
-          </figure>
+          <p>
+            Branding sections was a clear editorial need. We still liked the
+            idea of section headers, even though it performed poorly in round 1.
+            We tried overlaying content on it so it looks more part of the site
+            and less like an ad. It worked! In round 2{" "}
+            <mark>
+              all 10 test participants identified Gizmodo as the main site
+            </mark>
+            , and 9 understood Earther to be a section within Gizmodo.
+          </p>
           <figure>
             <ProjectImage fluid={useAsset("kinjanav/explore.jpg")} mask={"4"} />
-            <figcaption>The new network navigation.</figcaption>
+            <figcaption>The new Explore page.</figcaption>
           </figure>
-          <h3>5. Implement</h3>
           <p>
-            Turns out many people find the black network bar useful. A/B
-            Experiment with removing the black network navigation bar: a drop in
-            network navigation clicks, backlash from readers. V2: Keeping the
-            bar but removing the dropdown: smaller drop, decided it's worth it,
-            because the dropdown isn't the experience we want to give for
-            browsing our sites.
+            The hamburger icon leads to a brand new Explore page, where people
+            can can see all sections and network sites with descriptions.
+          </p>
+          <p>
+            With the Explore page we weren't sure we need the black network bar
+            at the top. Historically it received a lot of clicks, but the
+            Explore page might render it redundant. We decided to run an A/B
+            test and remove the network bar for a small percentage of users.
+            Feedback was overwhelming. It turns out avid cross-site readers are
+            quite attached to the network bar and use it frequently to jump
+            between sites. We decided to keep it.
           </p>
           <h2>Outcomes</h2>
           <p>
-            A/B test: "the new nav performed better or the same as what we have"
-            "Moving the search and profile menu out of the black network
-            navigation bar improved CTR" "Nav CTR improved or stayed the same on
-            the frontpage and permalink."
+            We knew the new navigation was an improvement in experience,
+            especially for newcomers. What we didn't yet know is how it affected
+            business metrics.
           </p>
           <p>
-            We started working on the project in November 2018 and released the
-            new nav for 100% of our users in May 2019.
+            Our data team A/B tested the new nav for 2 weeks. Metrics showed the
+            it performed better or the same as control. Moving the search and
+            profile menu out of the black network bar increased their CTR by 7%.
+            Section nav CTR improved sightly (by less than 1%) both on the front
+            page and article pages.
           </p>
+          <p>
+            Most importantly, our network-wide metrics also showed some
+            improvement.
+          </p>
+          <p>We released the new nav for 100% of our users in May 2019.</p>
         </ProjectMain>
         <ProjectInfo>
           <section>
