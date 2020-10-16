@@ -181,8 +181,8 @@ export default function KinjaNav() {
             We landed on not one but three concepts. We wanted to compare them
             to each other and to our current navigation as control, to get the
             best possible results. <mark>We needed qualitative testing</mark>,
-            because we wanted to get what goes on inside people's head when they
-            actually use the interfaces we created.
+            because we wanted to get what goes on inside people's heads when
+            they navigate.
           </p>
           <h3>3. Prototype</h3>
           <p>
@@ -210,7 +210,7 @@ export default function KinjaNav() {
             <ProjectImage fluid={useAsset("kinjanav/kibbon.jpg")} mask={"1"} />
             <figcaption>
               "Kibbon" uses a ribbon-like network nav to visualize hierarchy.
-              This is the prototype I designed.
+              This is the prototype I worked on.
             </figcaption>
           </figure>
           <figure>
@@ -266,22 +266,21 @@ export default function KinjaNav() {
             notes. No interviewer analyzed their own interview. In the end we
             had structured data (task completion rates) and a lot of
             unstructured notes and quotes from participants thinking aloud. We
-            listed our conclusions and had a long meeting discussing what
-            wortked and what didn't.
+            listed our conclusions and had a long meeting discussing what worked
+            and what didn't.
           </p>
           <LearningsTable />
           <h3>5. Do it again</h3>
           <p>
-            With the learnings in our hand we did an other round of wireframing,
-            we merged the elements of prevous designs that worked and threw out
-            the ones that didn't.
+            With the learnings in our hand we wanted to distill our work into a
+            single prototype and test it again. We merged the ideas that worked
           </p>
           <figure>
             <ProjectImage
               fluid={useAsset("kinjanav/sketches.jpg")}
               mask={"2"}
             />
-            <figcaption>Some of our sketches from the second round</figcaption>
+            <figcaption>Sketches from the second round</figcaption>
           </figure>
           <ul>
             <li>Mostly based on kibbon</li>
@@ -295,15 +294,6 @@ export default function KinjaNav() {
               recognition
             </li>
           </ul>
-          <h3>5. Implement</h3>
-          <p>
-            Turns out many people find the black network bar useful. A/B
-            Experiment with removing the black network navigation bar: a drop in
-            network navigation clicks, backlash from readers. V2: Keeping the
-            bar but removing the dropdown: smaller drop, decided it's worth it,
-            because the dropdown isn't the experience we want to give for
-            browsing our sites.
-          </p>
           <figure>
             <CompareImages
               leftSrc="kinjanav/homepage-after.jpg"
@@ -341,6 +331,15 @@ export default function KinjaNav() {
             <ProjectImage fluid={useAsset("kinjanav/explore.jpg")} mask={"4"} />
             <figcaption>The new network navigation.</figcaption>
           </figure>
+          <h3>5. Implement</h3>
+          <p>
+            Turns out many people find the black network bar useful. A/B
+            Experiment with removing the black network navigation bar: a drop in
+            network navigation clicks, backlash from readers. V2: Keeping the
+            bar but removing the dropdown: smaller drop, decided it's worth it,
+            because the dropdown isn't the experience we want to give for
+            browsing our sites.
+          </p>
           <h2>Outcomes</h2>
           <p>
             A/B test: "the new nav performed better or the same as what we have"

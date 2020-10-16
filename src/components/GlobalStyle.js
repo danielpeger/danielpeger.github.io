@@ -14,8 +14,10 @@ export const Root = styled.main`
 	--whitesmoke: #F5F4F0; /* background */
 	--white: #FFF;
 	--highlight: #F7DF63;
-	--green: #60E48C;
-	--red: #FF5A5A;
+	--green: #49D16A;
+	--palegreen: #F1FCF3;
+	--red: #EE5353;
+	--palered: #FEF2F2;
 
 	/* Typography */
 	--extrabold: 750;

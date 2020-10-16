@@ -1,5 +1,5 @@
 import React from "react"
-import styled from "styled-components"
+import styled, { css } from "styled-components"
 import Yep from "../../static/icon/yep.svg"
 import Nope from "../../static/icon/nope.svg"
 import Img from "gatsby-image"
@@ -11,25 +11,24 @@ const LearningsTableElement = styled.table`
   }
 
   td {
-    line-height: var(--l);
-    font-size: var(--s);
-
-    div {
-      margin-bottom: var(--4xs);
+    strong,
+    span {
+      display: block;
+      margin-bottom: var(--3xs);
     }
   }
 
   tr:not(:first-child) td {
-    padding-top: var(--s);
+    padding-top: var(--l);
   }
 
   tr:not(:last-child) td {
-    padding-bottom: var(--s);
+    padding-bottom: var(--l);
     border-bottom: 1px solid var(--lightgray);
   }
 
   td:not(:last-child) {
-    padding-right: var(--s);
+    padding-right: var(--xs);
   }
 
   td:last-child {
@@ -37,16 +36,55 @@ const LearningsTableElement = styled.table`
   }
 `
 
+const Factor = styled.span`
+  line-height: var(--l);
+  font-size: var(--s);
+  background: ${props =>
+    props.negative ? "var(--palered)" : "var(--palegreen)"};
+  padding: var(--3xs);
+
+  ${props =>
+    props.mask &&
+    css`
+      mask-image: url(${`/imagemasks/${props.mask}.png`});
+      mask-size: 100% 100%;
+    `}
+`
+
 export default function LearningsTable() {
   return (
     <LearningsTableElement>
       <tr>
         <td>
+          <Nope />
+        </td>
+        <td>
+          <strong>Mix site logos with section logos</strong>
+          <Factor negative mask={"1"}>
+            “I didn’t notice the G...I guess I thought it was connected to the
+            other logo.”
+          </Factor>
+          <Factor negative mask={"2"}>
+            “I thought Paleofuture was a new blog.”
+          </Factor>
+        </td>
+        <td>
+          <ProjectImage
+            mask={"3"}
+            fluid={useAsset("kinjanav/learnings-verticallogo.jpg")}
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
           <Yep />
         </td>
         <td>
-          Keeping the site logo at consistent place across all pages helped
-          orient people.
+          <strong>Keep site logo consistent across pages</strong>
+          <Factor mask={"3"}>
+            Most participant said they'd click the top logo to find out more
+            about the site.
+          </Factor>
         </td>
         <td>
           <ProjectImage
@@ -60,8 +98,11 @@ export default function LearningsTable() {
           <Yep />
         </td>
         <td>
-          On prototypes where a tagline was presented next to the logo, almost
-          all participants referenced it when asked to describe the site.
+          <strong>Taglines are helpful for newcomers</strong>
+          <Factor mask={"4"}>
+            People not familiar with Gizmodo or Paleofuture tended to reference
+            the tagline when asked to describe the site.
+          </Factor>
         </td>
         <td>
           <ProjectImage
@@ -75,24 +116,13 @@ export default function LearningsTable() {
           <Nope />
         </td>
         <td>
-          Section logos next to the site logos confused people when we asked
-          them what site they're on.
-        </td>
-        <td>
-          <ProjectImage
-            mask={"3"}
-            fluid={useAsset("kinjanav/learnings-verticallogo.jpg")}
-          />
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <Nope />
-        </td>
-        <td>
-          We also tried branding sections with custom headers, but they were
-          repeatedly confused for banner ads when we asked people to describe
-          what they see on the screen.
+          <strong>Branded section headers</strong>
+          <Factor mask={"1"} negative>
+            "This looks like an ad.”
+          </Factor>
+          <Factor mask={"5"} negative>
+            "If paleofuture is the name of the article?”
+          </Factor>
         </td>
         <td>
           <ProjectImage
@@ -106,8 +136,10 @@ export default function LearningsTable() {
           <Yep />
         </td>
         <td>
-          A tab-bar like section nav with exactly one active item helps orient
-          people and establish hierarchy. "These are sections of the main site"
+          <strong>
+            A tab-bar like section nav with strong accent on the active item
+          </strong>
+          <Factor mask={"2"}>"Paleofuture is a section of Gizmodo."</Factor>
         </td>
         <td>
           <ProjectImage
@@ -121,9 +153,13 @@ export default function LearningsTable() {
           <Nope />
         </td>
         <td>
-          Some of our bespoke icon and button label ideas confused people when
-          we asked they were asked to navigate. "The explore button is really
-          ambigous." "I think the grid icon would take me to more articles."
+          <strong>Bespoke icons and labels</strong>
+          <Factor mask={"3"} negative>
+            "The explore button is really ambigous."
+          </Factor>
+          <Factor mask={"4"} negative>
+            "I think the grid icon would take me to more articles."
+          </Factor>
         </td>
         <td>
           <ProjectImage
@@ -137,8 +173,10 @@ export default function LearningsTable() {
           <Yep />
         </td>
         <td>
-          However Kibbon, the prototype that only used familiar icons and labels
-          achieved 100% completion rate on taks #3 and #4.
+          <strong>Familiar icons and labels</strong>
+          <Factor mask={"5"}>
+            "Kibbon" achieved 100% completion rate on taks #3 and #4.
+          </Factor>
         </td>
         <td>
           <ProjectImage
