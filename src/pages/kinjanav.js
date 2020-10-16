@@ -71,6 +71,16 @@ export default function KinjaNav() {
             our content structure clearer, improve users' confidence navigating,
             and increase engagement metrics.
           </p>
+          <h3>How it started</h3>
+          <p>
+            By 2018 Kinja had many page types, story formats and categorization
+            pages, but navigation lagged behind. There was no consistent
+            navigation component that'd follow you around and indicate where you
+            are. <mark>The problem was people could easily get lost.</mark>{" "}
+            Notice how navigation collapses on the example below : the section
+            menu disappears, the logo changes and now links to the Muse front
+            page. There's no obvious way to get back to the Jezebel front page.
+          </p>
         </ProjectMain>
         <AsideBox mask={"1"}>
           <h4>About Kinja</h4>
@@ -88,16 +98,6 @@ export default function KinjaNav() {
           </p>
         </AsideBox>
         <ProjectMain>
-          <h3>How it started</h3>
-          <p>
-            By 2018 Kinja had many page types, story formats and categorization
-            pages, but navigation lagged behind. There was no consistent
-            navigation component that'd follow you around and indicate where you
-            are. <mark>The problem was people could easily get lost.</mark>{" "}
-            Notice how navigation collapses on the example below : the section
-            menu disappears, the logo changes and now links to the Muse front
-            page. There's no obvious way to get back to the Jezebel front page.
-          </p>
           <figure>
             <Video src={useAsset("kinjanav/problem.mp4")} loop mask={"1"} />
             <figcaption>
