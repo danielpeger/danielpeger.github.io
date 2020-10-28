@@ -40,11 +40,6 @@ export default function Kinja() {
             />
           </Hero>
           <p>
-            *Even though the offical name of our system is Kinja Design System,
-            I like to use the word <em>Product Language</em> beacause it's even
-            more descriptive. XY has a great talk on this.
-          </p>
-          <p>
             <a href="https://kinja.com/">Kinja</a> is the publishing platform
             powering <a href="https://gizmodo.com/">Gizmodo</a>,{" "}
             <a href="https://www.theonion.com/">The Onion</a>,{" "}
