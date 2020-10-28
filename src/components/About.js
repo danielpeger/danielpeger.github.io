@@ -97,16 +97,19 @@ export default function About() {
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
           <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
-          the people who inspire me the most. I work to see human potentials
+          the people who inspire me the most. I work to see human potential
           actualized, envisioning a world where technology expands our minds
           instead of slowing us down.
         </p>
         <p>
           I live in Budapest, Hungary. I studied business here and in Dublin,
-          then learned to code at a software startup. Since 2016 I've been in
-          the media industry desigining, prototyping and testing tools and
-          experiences that enhance journalists' relationships with their
-          readers.
+          then learned to code at{" "}
+          <a href="https://battlejungle.com/">Battlejungle</a>, a software
+          startup. Since 2016 I've been in the media industry (first{" "}
+          <a href="https://index.hu/">Index.hu</a>, now{" "}
+          <a href="https://kinja.com/">G/O Media</a>) desigining, prototyping
+          and testing tools and experiences that enhance journalists'
+          relationships with their readers.
         </p>
         <p>
           When not at my desk you'll most likely find me out in nature, in a
