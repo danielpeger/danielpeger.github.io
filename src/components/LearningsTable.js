@@ -3,7 +3,8 @@ import styled, { css } from "styled-components"
 import Yep from "../../static/icon/yep.svg"
 import Nope from "../../static/icon/nope.svg"
 import Img from "gatsby-image"
-import { ProjectImage, useAsset } from "../utils/projectCommon"
+import { ProjectImage } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 
 const LearningsTableElement = styled.table`
   tr {

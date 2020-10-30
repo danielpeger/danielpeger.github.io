@@ -10,9 +10,9 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectInfo,
-  useAsset,
 } from "../utils/projectCommon"
 import LinkArrow from "../../static/icon/linkArrow.svg"
+import useAsset from "../utils/useAsset"
 
 export default function Kinja() {
   return (

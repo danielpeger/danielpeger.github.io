@@ -10,8 +10,8 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectInfo,
-  useAsset,
 } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 
 export default function CCBP() {
@@ -32,7 +32,7 @@ export default function CCBP() {
         </ProjectTitle>
         <ProjectMain>
           <Hero>
-            <ProjectImage fluid={useAsset("ccbp/hero.jpg")} mask={"5"}/>
+            <ProjectImage fluid={useAsset("ccbp/hero.jpg")} mask={"5"} />
           </Hero>
           <p>
             Creative Code Budapest is a local community of artists, techies and
@@ -47,9 +47,10 @@ export default function CCBP() {
             <a href="https://www.rita.cloud/">Rita Eperjesi</a>.
           </p>
           <p>
-            I designed and built a <a href="https://www.creativecodebudapest.com/">gatsby site</a> for the community: an online
-            backlog of meetups, speakers and photos. Zoli Szalay is responsible
-            for the hero sketch, he does{" "}
+            I designed and built a{" "}
+            <a href="https://www.creativecodebudapest.com/">gatsby site</a> for
+            the community: an online backlog of meetups, speakers and photos.
+            Zoli Szalay is responsible for the hero sketch, he does{" "}
             <a href="https://www.instagram.com/INSgraphizm/">
               cool art in processing
             </a>
@@ -64,8 +65,8 @@ export default function CCBP() {
             .
           </p>
           <p>
-            I also help documenting and promoting events, usually with
-            photos. I'm proud of{" "}
+            I also help documenting and promoting events, usually with photos.
+            I'm proud of{" "}
             <a href="https://giphy.com/channel/creativecodebudapest?view=feed">
               this GIF series I made about our first meetup
             </a>{" "}

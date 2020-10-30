@@ -1,7 +1,7 @@
 import React from "react"
 import styled, { css } from "styled-components"
 import ReactCompareImage from "react-compare-image"
-import { useAsset } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 
 const StyledReactCompareImage = styled.div`
   ${props =>

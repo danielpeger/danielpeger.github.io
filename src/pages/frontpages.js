@@ -9,8 +9,8 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectInfo,
-  useAsset,
 } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 import Mark from "../components/Mark"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 

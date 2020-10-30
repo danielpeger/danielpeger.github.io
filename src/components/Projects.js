@@ -11,7 +11,7 @@ import IndexhuMobile from "../../static/indexhu/iconMobile.svg"
 import KdsMobile from "../../static/kds/iconMobile.svg"
 import CCBPMobile from "../../static/ccbp/iconMobile.svg"
 import FrontpagesMobile from "../../static/frontpages/iconMobile.svg"
-import { useAsset } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 
 const ProjectsSection = styled(Section)`
   place-items: stretch;

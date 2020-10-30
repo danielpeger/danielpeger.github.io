@@ -12,8 +12,8 @@ import {
   ProjectTitle,
   ProjectMain,
   ProjectInfo,
-  useAsset,
 } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 import FourplusStarts from "../../static/indexhu/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/indexhu/threeplusStarts.svg"

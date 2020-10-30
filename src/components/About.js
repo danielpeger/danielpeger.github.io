@@ -1,5 +1,4 @@
 import React from "react"
-import { useStaticQuery, graphql } from "gatsby"
 import styled from "styled-components"
 import media, { breakpoints } from "../utils/media"
 import Img from "gatsby-image"
@@ -9,6 +8,7 @@ import Mail from "../../static/icon/mail.svg"
 import Github from "../../static/icon/github.svg"
 import Codepen from "../../static/icon/codepen.svg"
 import Linkedin from "../../static/icon/linkedin.svg"
+import useAsset from "../utils/useAsset"
 
 const AboutSection = styled(Section)`
   grid-auto-flow: dense;
@@ -70,6 +70,7 @@ const AnchorWithIcon = styled.a`
 
 const MobileHeadshotContainer = styled.div`
   ${media.xSmallOnly`
+    width: 100%;
     padding-right: var(--s);
     grid-column: 3 / 5;
     grid-row: span 10;
@@ -80,10 +81,6 @@ const MobileHeadshotContainer = styled.div`
 `
 
 export default function About() {
-  const headshots = useStaticQuery(query)
-  const headshotMobile = headshots.allFile.edges.find(
-    headshot => headshot.node.name === "mobile"
-  )
   return (
     <AboutSection>
       <AboutMain>
@@ -124,7 +121,7 @@ export default function About() {
       </AboutMain>
       <AboutAside>
         <MobileHeadshotContainer>
-          <Img fluid={headshotMobile.node.childImageSharp.fluid} />
+          <Img fluid={useAsset("headshot/mobile.png")} />
         </MobileHeadshotContainer>
         <section>
           <h4>Contact</h4>
@@ -164,20 +161,3 @@ export default function About() {
     </AboutSection>
   )
 }
-
-const query = graphql`
-  query {
-    allFile(filter: { relativePath: { regex: "/headshot/" } }) {
-      edges {
-        node {
-          name
-          childImageSharp {
-            fluid(maxWidth: 350) {
-              ...GatsbyImageSharpFluid_withWebp
-            }
-          }
-        }
-      }
-    }
-  }
-`

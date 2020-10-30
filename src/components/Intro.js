@@ -1,10 +1,10 @@
 import React from "react"
 import styled from "styled-components"
 import Img from "gatsby-image"
-import { useStaticQuery, graphql } from "gatsby"
 import media, { breakpoints } from "../utils/media"
 import Section from "../components/Section"
 import Mark from "../components/Mark"
+import useAsset from "../utils/useAsset"
 
 export const IntroContainer = styled(Section)`
   box-sizing: border-box;
@@ -57,7 +57,7 @@ const IntroText = styled.div`
     padding: var(--m) var(--l) 0 var(--l);
   `}
   ${media.largeUp`
-    grid-column: 5 / 12;
+    grid-column: 5 / 11;
     grid-row: 1;
     z-index: 2;
     background: var(--white);
@@ -87,13 +87,9 @@ const IntoParagraph = styled.p`
 `
 
 export default function Intro() {
-  const headshots = useStaticQuery(query)
-  const headshotDesktop = headshots.allFile.edges.find(
-    headshot => headshot.node.name === "desktop"
-  )
   return (
     <IntroContainer>
-      <DesktopHeadshot fluid={headshotDesktop.node.childImageSharp.fluid} />
+      <DesktopHeadshot fluid={useAsset("headshot/desktop.png")} />
       <IntroText>
         <IntoHeading>
           <span>Hello friend,</span> <span>I'm Dani</span>
@@ -102,7 +98,7 @@ export default function Intro() {
           a
           <Mark background={"/highlight/intro.svg"}>
             {" "}
-            product designer and develope
+            designer and develope
           </Mark>
           r striving to improve human lives through software.
         </IntoParagraph>
@@ -110,20 +106,3 @@ export default function Intro() {
     </IntroContainer>
   )
 }
-
-const query = graphql`
-  query {
-    allFile(filter: { relativePath: { regex: "/headshot/" } }) {
-      edges {
-        node {
-          name
-          childImageSharp {
-            fluid(maxWidth: 350) {
-              ...GatsbyImageSharpFluid_withWebp
-            }
-          }
-        }
-      }
-    }
-  }
-`

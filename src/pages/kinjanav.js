@@ -12,8 +12,8 @@ import {
   ProjectMain,
   ProjectInfo,
   AsideBox,
-  useAsset,
 } from "../utils/projectCommon"
+import useAsset from "../utils/useAsset"
 import LinkArrow from "../../static/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"

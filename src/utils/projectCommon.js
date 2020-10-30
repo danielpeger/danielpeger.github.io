@@ -1,7 +1,6 @@
 import styled, { css } from "styled-components"
 import media from "./media"
 import Section from "../components/Section"
-import { useStaticQuery, graphql } from "gatsby"
 import Img from "gatsby-image"
 
 export const ProjectImage = styled(Img)`
@@ -119,34 +118,5 @@ export const AsideBox = styled.aside`
   h4 {
     margin-top: 0;
     margin-bottom: var(--3xs);
-  }
-`
-
-export const useAsset = (path, returnPublicUrl = false) => {
-  const file = useStaticQuery(query).allFile.edges.find(edge =>
-    edge.node.relativePath.includes(path)
-  )
-  if (file.node.childImageSharp && !returnPublicUrl) {
-    return file.node.childImageSharp.fluid
-  } else {
-    return file.node.publicURL
-  }
-}
-
-const query = graphql`
-  query {
-    allFile {
-      edges {
-        node {
-          relativePath
-          publicURL
-          childImageSharp {
-            fluid(maxWidth: 900) {
-              ...GatsbyImageSharpFluid_withWebp
-            }
-          }
-        }
-      }
-    }
   }
 `
