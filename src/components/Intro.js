@@ -60,8 +60,10 @@ const IntroText = styled.div`
     grid-column: 5 / 11;
     grid-row: 1;
     z-index: 2;
-    background: var(--white);
-    border-radius: var(--l) 0 0 0;
+    background: url('introBackground.svg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: top;
     padding: var(--l) var(--xl) 0 var(--xl);
   `}
 `
