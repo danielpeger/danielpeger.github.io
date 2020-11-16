@@ -25,7 +25,9 @@ export const Hero = styled.figure`
 
 export const ProjectMain = styled.main`
   ${media.smallDown`
-    margin-bottom: var(--4xl) !important;
+    &:last-of-type {
+      margin-bottom: var(--4xl) !important;
+    }
   `}
 `
 
@@ -47,7 +49,7 @@ export const ProjectInfo = styled.aside`
 
   h4 {
     margin-top: 0;
-    cfont-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
+    font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
 
     ${media.smallDown`
       width: 45px;
@@ -101,7 +103,10 @@ export const AsideBox = styled.aside`
   background: var(--whitesmoke);
   border-top: 4px solid var(--lightgray);
   padding: var(--xs);
-  margin-top: var(--3xl);
+
+  ${media.mediumUp`
+    margin-top: var(--3xl);
+  `}
 
   ${props =>
     props.mask &&

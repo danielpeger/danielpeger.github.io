@@ -100,21 +100,21 @@ export default function Indexhu() {
         </ProjectMain>
         <ProjectInfo>
           <section>
-            <h3>Client</h3>
+            <h4>Client</h4>
             <p>
               <a href="https://index.hu/">Index.hu</a>
             </p>
           </section>
           <section>
-            <h3>Year</h3>
+            <h4>Year</h4>
             <p>2017</p>
           </section>
           <section>
-            <h3>Scope</h3>
+            <h4>Scope</h4>
             <p>Native iOS app redesign</p>
           </section>
           <section>
-            <h3>Role</h3>
+            <h4>Role</h4>
             <ul>
               <li>UX Research</li>
               <li>Information architecture</li>
@@ -122,7 +122,7 @@ export default function Indexhu() {
             </ul>
           </section>
           <section>
-            <h3>Tools</h3>
+            <h4>Tools</h4>
             <ul>
               <li>Sketch</li>
               <li>Origami Studio</li>

@@ -75,7 +75,7 @@ export default function CCBP() {
         </ProjectMain>
         <ProjectInfo>
           <section>
-            <h3>Client</h3>
+            <h4>Client</h4>
             <p>
               <a href="https://www.creativecodebudapest.com/">
                 Creative Code Budapest
@@ -83,14 +83,14 @@ export default function CCBP() {
             </p>
           </section>
           <section>
-            <h3>Scope</h3>
+            <h4>Scope</h4>
             <ul>
               <li>Meetup</li>
               <li>Website</li>
             </ul>
           </section>
           <section>
-            <h3>Role</h3>
+            <h4>Role</h4>
             <ul>
               <li>
                 <span>Organizing events</span>
@@ -100,7 +100,7 @@ export default function CCBP() {
             </ul>
           </section>
           <section>
-            <h3>Tools</h3>
+            <h4>Tools</h4>
             <ul>
               <li>Sketch</li>
               <li>React</li>
