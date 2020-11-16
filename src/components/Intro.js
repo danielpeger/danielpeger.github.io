@@ -82,8 +82,8 @@ const IntoHeading = styled.h1`
 
 const IntoParagraph = styled.p`
   margin: 0;
-  font-size: var(--xl);
-  line-height: calc(var(--3xl) / 1.1);
+  font-size: calc(var(--xl) / 1.1);
+  line-height: var(--xxl);
 `
 
 export default function Intro() {

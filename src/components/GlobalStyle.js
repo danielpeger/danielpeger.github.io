@@ -2,7 +2,7 @@ import styled, { createGlobalStyle } from "styled-components"
 import media from "../utils/media"
 import Konsole from "../../static/Konsole0.5GX.ttf"
 
-const scale = 1.2
+const scale = 1.2;
 
 export const Root = styled.main`
 	@font-face {
@@ -44,21 +44,21 @@ export const Root = styled.main`
 	${media.largeOnly`--m: 18px;`}
 	${media.xlargeOnly`--m: 19px;`}
 	${media.xxlargeOnly`--m: 20px;`}
-	--5xs: calc(var(--m) / ${Math.pow(scale, 12)});
-	--4xs: calc(var(--m) / ${Math.pow(scale, 9)});
-	--3xs: calc(var(--m) / ${Math.pow(scale, 6)});
-	--xxs: calc(var(--m) / ${Math.pow(scale, 3)}); 
-	--xs: calc(var(--m) / ${Math.pow(scale, 2)});
+	--5xs: calc(var(--m) / ${scale ** 12});
+	--4xs: calc(var(--m) / ${scale ** 9});
+	--3xs: calc(var(--m) / ${scale ** 6});
+	--xxs: calc(var(--m) / ${scale ** 3}); 
+	--xs: calc(var(--m) / ${scale ** 2});
 	--s: calc(var(--m) / ${scale});
 	--l: calc(var(--m) * ${scale});
-	--xl: calc(var(--m) * ${Math.pow(scale, 2)});
-	--xxl: calc(var(--m) * ${Math.pow(scale, 3)});
-	--3xl: calc(var(--m) * ${Math.pow(scale, 4)});
-	--4xl: calc(var(--m) * ${Math.pow(scale, 5)});
-	--5xl: calc(var(--m) * ${Math.pow(scale, 7)});
-	--6xl: calc(var(--m) * ${Math.pow(scale, 9)});
-	--7xl: calc(var(--m) * ${Math.pow(scale, 12)});
-`
+	--xl: calc(var(--m) * ${scale ** 2});
+	--xxl: calc(var(--m) * ${scale ** 3});
+	--3xl: calc(var(--m) * ${scale ** 4});
+	--4xl: calc(var(--m) * ${scale ** 5});
+	--5xl: calc(var(--m) * ${scale ** 7});
+	--6xl: calc(var(--m) * ${scale ** 9});
+	--7xl: calc(var(--m) * ${scale ** 12});
+`;
 
 const GlobalStyle = createGlobalStyle`
 	html {
@@ -66,6 +66,7 @@ const GlobalStyle = createGlobalStyle`
 		-webkit-text-size-adjust: 100%;
 		text-rendering: geometricPrecision;
 		-webkit-font-feature-settings: "kern" 1;
+		font-feature-settings: "kern" 1;
 		-webkit-font-smoothing: subpixel-antialiased;
 	}
 	
