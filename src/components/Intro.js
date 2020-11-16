@@ -64,7 +64,7 @@ const IntroText = styled.div`
     background-repeat: no-repeat;
     background-size: 100%;
     background-position: top;
-    padding: var(--l) var(--xl) 0 var(--xl);
+    padding: var(--xl) var(--xl) 0 var(--xl);
   `}
 `
 

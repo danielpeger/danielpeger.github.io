@@ -9,8 +9,8 @@ import Kinjanav from "../../static/kinjanav/icon.svg"
 import KinjanavMobile from "../../static/kinjanav/iconMobile.svg"
 import IndexhuMobile from "../../static/indexhu/iconMobile.svg"
 import KdsMobile from "../../static/kds/iconMobile.svg"
+import CCBP from "../../static/ccbp/icon.svg"
 import CCBPMobile from "../../static/ccbp/iconMobile.svg"
-import FrontpagesMobile from "../../static/frontpages/iconMobile.svg"
 import useAsset from "../utils/useAsset"
 
 const ProjectsSection = styled(Section)`
@@ -169,7 +169,7 @@ export default function Projects() {
           <h4>Refreshing Index for iOS</h4>
         </Card>
         <Card to="/ccbp">
-          <IconImg fluid={useAsset("ccbp/icon.png")} />
+          <CCBP />
           <CCBPMobile className="mobile" />
           <h4>Organizing Creative Code Budapest</h4>
         </Card>
