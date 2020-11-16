@@ -5,6 +5,14 @@ import Konsole from "../../static/Konsole0.5GX.ttf"
 const scale = 1.2
 
 export const Root = styled.main`
+	@font-face {
+		font-family: Konsole;
+		src: url(${Konsole}) format("truetype-variations");
+		font-weight: 1 999;
+		font-style: normal;
+		font-display: block;
+	}
+
 	/* Colors */
 	--black: #141414;
 	--darkgray: #48453C; /* hover */
@@ -53,14 +61,6 @@ export const Root = styled.main`
 `
 
 const GlobalStyle = createGlobalStyle`
-	@font-face {
-		font-family: Konsole;
-		src: url(${Konsole}) format("truetype-variations");
-		font-weight: 1 999;
-		font-style: normal;
-		font-display: block;
-	}
-
 	html {
 		/* Prevent font scaling in landscape while allowing user zoom */
 		-webkit-text-size-adjust: 100%;
