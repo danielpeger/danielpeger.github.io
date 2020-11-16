@@ -101,7 +101,7 @@ export default function KinjaNav() {
           <figure>
             <Video src={useAsset("kinjanav/problem.mp4")} loop mask={"1"} />
             <figcaption>
-              Clicking on a Muse story on the Jezebel home page.
+              Problem: clicking on a Muse story on the Jezebel home page makes most of the nav disappear.
             </figcaption>
           </figure>
           <p>
