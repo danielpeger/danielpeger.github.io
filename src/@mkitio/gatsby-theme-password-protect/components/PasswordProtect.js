@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from "react"
 import styled from "styled-components"
+import SEO from "../../../components/SEO";
 import GlobalStyle, { Root } from "../../../components/GlobalStyle"
 import PasswordField from "../../../../static/passwordField.svg"
 import { setSessionPassword } from "@mkitio/gatsby-theme-password-protect/src/utils/utils"
@@ -92,6 +93,7 @@ export default function PasswordPage() {
 
   return (
     <Root>
+      <SEO />
       <GlobalStyle />
       <Center>
         <form onSubmit={onSubmit}>
