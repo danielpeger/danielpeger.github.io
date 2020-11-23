@@ -58,6 +58,11 @@ export default function KinjaNav() {
         <ProjectTitle>
           Making Kinja Navigation Coherent
         </ProjectTitle>
+      </ProjectSection>
+      <Hero mobile>
+        <Video src={useAsset("kinjanav/hero.mp4")} />
+      </Hero>
+      <ProjectSection project>
         <ProjectMain>
           <Hero>
             <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} />

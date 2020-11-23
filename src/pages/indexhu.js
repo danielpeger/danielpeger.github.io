@@ -45,10 +45,16 @@ export default function Indexhu() {
       <Nav />
       <ProjectSection project>
         <ProjectTitle>
-          <a href="https://apps.apple.com/hu/app/index-for-iphone/id480103271">
-            Refreshing Index for iOS <LinkArrow css="margin-bottom: 4px;" />
-          </a>
+          Refreshing Index for iOS
         </ProjectTitle>
+      </ProjectSection>
+      <Hero mobile>
+        <Video
+          src={useAsset("indexhu/hero.mp4")}
+          bgColor="#FC6900"
+        />
+      </Hero>
+      <ProjectSection project>
         <ProjectMain>
           <Hero>
             <Video

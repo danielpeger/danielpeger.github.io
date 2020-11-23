@@ -12,15 +12,19 @@ export const ProjectImage = styled(Img)`
     `}
 `
 
-export const ProjectSection = styled(Section)`
-  ${media.mediumUp`
-    margin-bottom: var(--5xl);
-  `}
-`
+export const ProjectSection = styled(Section)``
 
 export const Hero = styled.figure`
   margin-top: 0;
   margin-bottom: var(--xl);
+
+  ${media.smallDown`
+    display: ${props => props.mobile ? 'block' : 'none'};
+  `}
+
+  ${media.mediumUp`
+    display: ${props => props.mobile ? 'none' : 'block'};
+  `}
 `
 
 export const ProjectMain = styled.main`
@@ -43,7 +47,7 @@ export const ProjectInfo = styled.aside`
   `}
 
   ${media.mediumUp`
-    grid-row: 2;
+    grid-row: 1;
   `}
 
   section {

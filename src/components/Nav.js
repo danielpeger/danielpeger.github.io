@@ -14,6 +14,7 @@ const NavElement = styled(Section)`
     `}
           ${media.mediumUp`
       margin-bottom: var(--5xl);
+      margin-top: var(--5xl);
     `}
         `
       : css`

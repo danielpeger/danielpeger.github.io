@@ -26,10 +26,13 @@ export default function CCBP() {
       <Nav />
       <ProjectSection project>
         <ProjectTitle>
-          <a href="https://www.creativecodebudapest.com/">
-            Organizing Creative Code Budapest <LinkArrow />
-          </a>
+          Organizing Creative Code Budapest
         </ProjectTitle>
+      </ProjectSection>
+      <Hero mobile>
+        <ProjectImage fluid={useAsset("ccbp/hero.jpg")} />
+      </Hero>
+      <ProjectSection project>
         <ProjectMain>
           <Hero>
             <ProjectImage fluid={useAsset("ccbp/hero.jpg")} mask={"5"} />

@@ -24,11 +24,19 @@ export default function Kinja() {
       <GlobalStyle />
       <Nav />
       <ProjectSection project>
-        <ProjectTitle>
-          <a href="https://gawkermedia.github.io/kinja-components">
-            Shaping Kinja’s Product Language <LinkArrow />
-          </a>
+       <ProjectTitle>
+          Shaping Kinja’s Product Language
         </ProjectTitle>
+      </ProjectSection>
+      <Hero mobile>
+        <Video
+          src={useAsset("kds/hero.mp4")}
+          bgColor="#d6a2e9"
+          loop
+          mask={"4"}
+        />      
+      </Hero>
+      <ProjectSection project>
         <ProjectMain>
           <Hero>
             <Video
