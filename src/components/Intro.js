@@ -44,7 +44,7 @@ const DesktopHeadshot = styled(Img)`
     grid-row: 1;
   `}
 `
-const IntroText = styled.div`  
+const IntroText = styled.div` 
   ${media.smallDown`
     grid-column: 1 / -1;
   `}
@@ -53,20 +53,20 @@ const IntroText = styled.div`
     grid-column: 4 / -1;
     grid-row: 1;
     z-index: 2;
-    background: var(--white);
-    border-radius: var(--s) 0 0 0;
-    padding: var(--m) var(--l) 0 var(--l);
+  `}
+
+  ${media.mediumUp`
+    background: url('introBackground.svg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: top;
+    padding: var(--xl) var(--xl) 0 var(--xl);
   `}
 
   ${media.largeUp`
     grid-column: 5 / 11;
     grid-row: 1;
     z-index: 2;
-    background: url('introBackground.svg');
-    background-repeat: no-repeat;
-    background-size: 100%;
-    background-position: top;
-    padding: var(--xl) var(--xl) 0 var(--xl);
   `}
 `
 
