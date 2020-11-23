@@ -17,7 +17,7 @@ export const IntroContainer = styled(Section)`
   `}
   ${media.smallUp`
     min-height: calc(var(--4xl) * 5);
-    height: calc(100vh - var(--6xl) - var(--xl));
+    height: calc(100vh - var(--5xl) - var(--xl));
   `}
 `
 
@@ -44,7 +44,7 @@ const DesktopHeadshot = styled(Img)`
     grid-row: 1;
   `}
 `
-const IntroText = styled.div`
+const IntroText = styled.div`  
   ${media.smallDown`
     grid-column: 1 / -1;
   `}
@@ -72,10 +72,7 @@ const IntroText = styled.div`
 
 const IntoHeading = styled.h1`
   ${media.xSmallOnly`
-    font-size: calc(var(--3xl) * 1.15);
-    line-height: calc(var(--4xl) * 1.1);
     margin: 0 0 var(--xxs) 0;
-    font-variation-settings: "wght" 900, "wdth" var(--wide);
 
     span {
       display: inline-block;
@@ -85,7 +82,6 @@ const IntoHeading = styled.h1`
   ${media.smallUp`
     margin: 0 0 var(--4xs) 0;
     white-space: nowrap;
-    line-height: var(--4xl);
   `}
 `
 
@@ -93,7 +89,7 @@ const IntoParagraph = styled.p`
   margin: 0;
 
   ${media.xSmallOnly`
-  font-size: calc(var(--xl) / 1.1);
+    font-size: calc(var(--xl) / 1.1);
     line-height: var(--xxl);
   `}
 
@@ -103,13 +99,19 @@ const IntoParagraph = styled.p`
   `}
 `
 
+const Mobilebreak = styled.br`
+  ${media.smallUp`
+    display: none;
+  `}
+`;
+
 export default function Intro() {
   return (
     <IntroContainer>
       <DesktopHeadshot fluid={useAsset("headshot/desktop.png")} />
       <IntroText>
         <IntoHeading>
-          <span>Hello friend,</span> <span>I'm Dani</span>
+          Hello friend,<Mobilebreak/> I'm Dani
         </IntoHeading>
         <IntoParagraph>
           a

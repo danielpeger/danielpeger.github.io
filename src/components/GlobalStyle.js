@@ -19,7 +19,7 @@ export const Root = styled.main`
 	--palered: #FEF2F2;
 
 	/* Typography */
-	--extrabold: 750;
+	--extrabold: 800;
 	${media.smallDown`--bold: 680;`}
 	${media.mediumUp`--bold: 630;`}
 	${media.smallDown`--regular: 450;`}
@@ -87,13 +87,14 @@ const GlobalStyle = createGlobalStyle`
 		font-variation-settings: "wght" var(--extrabold), "wdth" var(--wide);
 
 		${media.xSmallOnly`
-			font-size: var(--xxl);
+			font-size: calc(var(--xxl) * 1.2);
 			line-height: var(--4xl);
 			margin-bottom: var(--l);
 		`}
+	
 		${media.smallUp`
-			font-size: var(--3xl);
-			line-height: var(--5xl);
+			font-size: calc(var(--4xl) / 1.05);
+			line-height: calc(var(--5xl) / 1.25);
 			margin-bottom: var(--xxl);
 		`}
 	}

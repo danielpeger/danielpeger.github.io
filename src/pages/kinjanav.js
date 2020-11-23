@@ -56,9 +56,7 @@ export default function KinjaNav() {
       <Nav />
       <ProjectSection project>
         <ProjectTitle>
-          <a href="https://www.kinja.com/">
-            Making Kinja Navigation Coherent <LinkArrow />
-          </a>
+          Making Kinja Navigation Coherent
         </ProjectTitle>
         <ProjectMain>
           <Hero>
