@@ -80,7 +80,9 @@ const IntoHeading = styled.h1`
   `}
 
   ${media.smallUp`
-    margin: 0 0 var(--4xs) 0;
+    font-size: var(--3xl);
+    line-height: calc(var(--4xl) / 1.2);
+    margin: 0 0 var(--3xs) 0;
     white-space: nowrap;
   `}
 `

@@ -40,6 +40,7 @@ const AboutAside = styled.aside`
   `}
 
   ${media.smallOnly`
+    width: 100%;
     display: flex;
     justify-content: space-between;
     section:last-of-type {
