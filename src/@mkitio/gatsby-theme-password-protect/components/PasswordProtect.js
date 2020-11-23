@@ -86,6 +86,7 @@ export default function PasswordPage() {
   const onSubmit = event => {
     event.preventDefault()
     setSessionPassword(password)
+    window.scrollTo(0, 0);
     window.location.reload() // eslint-disable-line
   }
 

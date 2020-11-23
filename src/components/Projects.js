@@ -17,7 +17,7 @@ const ProjectsSection = styled(Section)`
   place-items: stretch;
 
   ${media.smallDown`
-    margin-bottom: var(--6xl);
+    margin-bottom: var(--5xl);
   `}
   ${media.mediumUp`
     margin-bottom: var(--7xl);
@@ -40,6 +40,8 @@ const List = styled.div`
 `
 
 const Heading = styled.h3`
+  margin-top: 0;
+
   ${media.smallUp`
     margin-bottom: var(--s) !important;
   `}
@@ -85,7 +87,7 @@ const Card = styled(Link)`
 
     svg {
       width: var(--3xl) !important;
-      margin-right: var(--3xs);
+      margin-right: var(--xxs);
     }
 	`}
 
@@ -99,6 +101,7 @@ const Card = styled(Link)`
       margin-bottom: 0;
       letter-spacing: 0.3px;
     `}
+  
     ${media.xSmallOnly`
       line-height: var(--xl);
       font-size: var(--m);

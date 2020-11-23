@@ -29,6 +29,12 @@ export const ProjectMain = styled.main`
       margin-bottom: var(--4xl) !important;
     }
   `}
+
+  table,
+  figure {
+    margin-top: var(--xxl);
+    margin-bottom: var(--xxl);
+  }
 `
 
 export const ProjectInfo = styled.aside`

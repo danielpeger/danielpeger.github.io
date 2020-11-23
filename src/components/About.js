@@ -25,6 +25,10 @@ const AboutMain = styled.main`
     display: flex;
     flex-direction: column;
   `}
+
+  h3 {
+    margin-top: 0;
+  }
 `
 
 const AboutAside = styled.aside`
@@ -34,6 +38,7 @@ const AboutAside = styled.aside`
       grid-column: 1 / 3;
     }
   `}
+
   ${media.smallOnly`
     display: flex;
     justify-content: space-between;
@@ -41,10 +46,6 @@ const AboutAside = styled.aside`
       text-align: right;
     }
   `}
-
-  h3 {
-    margin-bottom: var(--xxs);
-  }
 
   li::before {
     content: "";

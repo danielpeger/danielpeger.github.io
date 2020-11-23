@@ -240,14 +240,6 @@ const GlobalStyle = createGlobalStyle`
 		}
 	}
 
-	main {
-		table,
-		figure {
-			margin-top: var(--xxl);
-			margin-bottom: var(--xxl);
-		}
-	}
-
 	table {
 		margin: 0;
     border: none;

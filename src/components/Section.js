@@ -41,7 +41,7 @@ const Section = styled.section`
     ${media.xSmallOnly`
 		  grid-column: 1 / -1;
       &:not(:last-child) {
-        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--6xl)")};
+        margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
       }
     `}
     ${media.smallOnly`
@@ -72,11 +72,11 @@ const Section = styled.section`
     `}
 
     > section:not(:last-child) {
+      ${media.smallDown`
+        margin-bottom: ${props => (props.project ? "var(--s)" : "var(--4xl)")};
+      `}
       ${media.mediumUp`
         margin-bottom: ${props => (props.project ? "var(--xl)" : "var(--5xl)")};
-      `}
-      ${media.smallDown`
-        margin-bottom: ${props => (props.project ? "var(--s)" : "var(--5xl)")};
       `}
     }
 
@@ -84,6 +84,10 @@ const Section = styled.section`
       list-style-type: none;
       margin: 0;
       padding: 0;
+    }
+
+    h4 {
+      margin-top: 0;
     }
   }
 `

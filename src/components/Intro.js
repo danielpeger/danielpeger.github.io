@@ -12,8 +12,8 @@ export const IntroContainer = styled(Section)`
   place-content: center;
 
   ${media.xSmallOnly`
-    margin-top: 40vh;
-    margin-bottom: var(--6xl);
+    margin-top: 38vh;
+    margin-bottom: var(--5xl);
   `}
   ${media.smallUp`
     min-height: calc(var(--4xl) * 5);
@@ -48,6 +48,7 @@ const IntroText = styled.div`
   ${media.smallDown`
     grid-column: 1 / -1;
   `}
+
   ${media.mediumOnly`
     grid-column: 4 / -1;
     grid-row: 1;
@@ -56,6 +57,7 @@ const IntroText = styled.div`
     border-radius: var(--s) 0 0 0;
     padding: var(--m) var(--l) 0 var(--l);
   `}
+
   ${media.largeUp`
     grid-column: 5 / 11;
     grid-row: 1;
@@ -69,23 +71,36 @@ const IntroText = styled.div`
 `
 
 const IntoHeading = styled.h1`
-  line-height: var(--4xl);
-  margin: 0 0 var(--4xs) 0;
-
   ${media.xSmallOnly`
+    font-size: calc(var(--3xl) * 1.15);
+    line-height: calc(var(--4xl) * 1.1);
+    margin: 0 0 var(--xxs) 0;
+    font-variation-settings: "wght" 900, "wdth" var(--wide);
+
     span {
       display: inline-block;
     }
   `}
+
   ${media.smallUp`
+    margin: 0 0 var(--4xs) 0;
     white-space: nowrap;
+    line-height: var(--4xl);
   `}
 `
 
 const IntoParagraph = styled.p`
   margin: 0;
+
+  ${media.xSmallOnly`
   font-size: calc(var(--xl) / 1.1);
-  line-height: var(--xxl);
+    line-height: var(--xxl);
+  `}
+
+  ${media.smallUp`
+    font-size: calc(var(--xl) / 1.1);
+    line-height: var(--xxl);
+  `}
 `
 
 export default function Intro() {
