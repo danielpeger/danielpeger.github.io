@@ -21,7 +21,7 @@ export const Root = styled.main`
 	/* Typography */
 	--extrabold: 750;
 	${media.smallDown`--bold: 680;`}
-	${media.mediumUp`--bold: 630;`}
+	${media.mediumUp`--bold: 600;`}
 	${media.smallDown`--regular: 450;`}
 	${media.mediumUp`--regular: 400;`}
 	--wide: 60;
@@ -100,8 +100,8 @@ const GlobalStyle = createGlobalStyle`
 	}
 
 	h2 {
-		margin-top: var(--6xl);
-		padding-bottom: var(--s);
+		margin-top: var(--5xl);
+		padding-bottom: var(--xxs);
 		font-size: var(--xxl);
 		line-height: var(--3xl);
 		border-bottom: 2px solid var(--lightgray);
@@ -111,7 +111,7 @@ const GlobalStyle = createGlobalStyle`
 	h3 {
 		font-size: var(--l);
 		line-height: var(--xxl);
-		margin-top: var(--4xl);
+		margin-top: var(--3xl);
 		margin-bottom: var(--s);
 	}
 

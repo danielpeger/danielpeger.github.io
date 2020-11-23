@@ -31,7 +31,7 @@ export const ProjectMain = styled.main`
   `}
 
   table,
-  figure {
+  figure:not(${Hero}) {
     margin-top: var(--xxl);
     margin-bottom: var(--xxl);
   }
@@ -84,7 +84,7 @@ export const ProjectInfo = styled.aside`
 `
 
 export const ProjectTitle = styled.h1`
-  margin-bottom: var(--m);
+  margin-bottom: var(--xl);
 
   ${media.mediumDown`
     grid-column: 1 / -1;
