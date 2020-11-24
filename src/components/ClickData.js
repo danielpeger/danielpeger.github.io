@@ -6,13 +6,7 @@ const ChartTitle = styled.h4`
   margin: 0;
   font-size: var(--s);
   line-height: var(--l);
-
-  ${media.xSmallOnly`
-    margin-bottom: 2px;
-  `}
-  ${media.smallUp`
-    margin-bottom: 0;
-  `}
+  margin-bottom: 0 !important;
 `
 
 const ChartNote = styled.span`
@@ -24,7 +18,7 @@ const ChartNote = styled.span`
 const ChartHeader = styled.header`
   display: flex;
   justify-content: space-between;
-  align-align-items: center;
+  margin-bottom: var(--xs);
 
   ${media.xSmallOnly`
     flex-direction: column;
