@@ -93,6 +93,7 @@ export const ProjectTitle = styled.h1`
   ${media.mediumDown`
     grid-column: 1 / -1;
   `}
+
   ${media.largeUp`
     grid-column: 2 / -2;
   `}

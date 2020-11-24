@@ -10,7 +10,6 @@ import {
   ProjectMain,
   ProjectInfo,
 } from "../utils/projectCommon"
-import LinkArrow from "../../static/icon/linkArrow.svg"
 import useAsset from "../utils/useAsset"
 
 export default function Kinja() {
@@ -22,7 +21,7 @@ export default function Kinja() {
         image={"/kds/meta.jpg"}
       />
       <GlobalStyle />
-      <Nav />
+      <Nav prev="/kinjanav" next="/indexhu" />
       <ProjectSection project>
        <ProjectTitle>
           Shaping Kinja’s Product Language

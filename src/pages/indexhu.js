@@ -4,7 +4,6 @@ import media from "../utils/media"
 import SEO from "../components/SEO"
 import GlobalStyle, { Root } from "../components/GlobalStyle"
 import Nav from "../components/Nav"
-import Img from "gatsby-image"
 import Video from "../components/Video"
 import {
   Hero,
@@ -14,7 +13,6 @@ import {
   ProjectInfo,
 } from "../utils/projectCommon"
 import useAsset from "../utils/useAsset"
-import LinkArrow from "../../static/icon/linkArrow.svg"
 import FourplusStarts from "../../static/indexhu/fourplusStarts.svg"
 import ThreeplusStarts from "../../static/indexhu/threeplusStarts.svg"
 
@@ -42,7 +40,7 @@ export default function Indexhu() {
         image={"/indexhu/metas.jpg"}
       />
       <GlobalStyle />
-      <Nav />
+      <Nav prev="/kds" next="/ccbp" />
       <ProjectSection project>
         <ProjectTitle>
           Refreshing Index for iOS

@@ -42,12 +42,6 @@ const List = styled.div`
 const Heading = styled.h3`
   margin-top: 0;
 
-  ${media.smallUp`
-    margin-bottom: var(--s) !important;
-  `}
-  ${media.xSmallOnly`
-    margin-bottom: var(--l) !important;
-  `}
   ${media.mediumDown`
     grid-column: 1 / -1;
   `}

@@ -6,50 +6,63 @@ import Section from "./Section"
 import ArrowLeft from "../../static/icon/arrowLeft.svg"
 
 const NavElement = styled(Section)`
-  ${props =>
-    props.project
-      ? css`
-          ${media.smallDown`
-      margin-bottom: var(--6xl);
-    `}
-          ${media.mediumUp`
-      margin-bottom: var(--5xl);
-      margin-top: var(--5xl);
-    `}
-        `
-      : css`
-          ${media.xSmallOnly`
+  ${media.smallDown`
+    &:not(:last-child) {
       margin-top: var(--3xl);
       margin-bottom: var(--xl);
-    `}
-          ${media.smallUp`
-      margin-top: var(--5xl);
-      margin-bottom: var(--xl);
-    `}
-        `}
+    }
+
+    &:last-child {
+      margin-top: 0;
+      margin-bottom: var(--5xl);
+    }  
+  `}
+
+  ${media.mediumUp`
+    margin-top: var(--5xl);
+
+    &:not(:last-child) {
+      margin-bottom: var(--3xl);
+    }
+
+    &:last-child {
+      margin-bottom: var(--5xl);
+    }
+  `}
 `
 
-const H4 = styled.h4`
+const Container = styled.div`
   display: flex;
   width: 100%;
   justify-content: space-between;
-  margin: 0;
-  line-height: var(--xl);
-  font-size: var(--m);
 
   ${media.mediumDown`
     grid-column: 1 / -1;
   `}
+
   ${media.largeUp`
     grid-column: 2 / -2;
   `}
 `
 
 const NavLink = styled(Link)`
+  user-select: none;
   text-decoration: none;
+  line-height: var(--xl);
+  font-size: var(--m);
+
+  &:not(:last-of-type) {
+    ${media.smallDown`
+      margin-right: var(--s);
+    `}
+
+    ${media.mediumUp`
+      margin-right: var(--xl);
+    `}
+  }
 `
 
-const ArrowRight = styled(ArrowLeft)`
+const StyledArrowRight = styled(ArrowLeft)`
   margin-left: var(--4xs);
   transform: rotate(180deg) scale(0.8);
 `
@@ -59,25 +72,30 @@ const StyledArrowLeft = styled(ArrowLeft)`
   transform: scale(0.8);
 `
 
+const Text = styled.span`
+  ${media.smallDown`
+    display: none;
+  `}
+`;
+
 export default function Nav({ prev, next, className }) {
   return (
-    <NavElement className={className} project={prev || next}>
-      <H4>
-        {prev || next ? (
-          <>
-            <NavLink to={prev} disabled={!prev}>
-              <StyledArrowLeft />
-              Previous project
-            </NavLink>
-            <NavLink to={next} disabled={!next}>
-              Next project
-              <ArrowRight />
-            </NavLink>
-          </>
-        ) : (
+    <NavElement className={className}>
+      <Container>
+        <h4 css="margin:0 !important;">
           <NavLink to="/">Daniel Péger</NavLink>
-        )}
-      </H4>
+        </h4>
+        <h4 css="margin:0 !important;">
+          <NavLink to={prev} disabled={!prev}>
+            <StyledArrowLeft />
+            <Text>Prev project</Text>
+          </NavLink>
+          <NavLink to={next} disabled={!next}>
+            <Text>Next project</Text>
+            <StyledArrowRight />
+          </NavLink>
+        </h4>
+      </Container>
     </NavElement>
   )
 }

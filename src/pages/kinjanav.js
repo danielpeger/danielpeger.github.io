@@ -14,7 +14,6 @@ import {
   AsideBox,
 } from "../utils/projectCommon"
 import useAsset from "../utils/useAsset"
-import LinkArrow from "../../static/icon/linkArrow.svg"
 import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
@@ -53,19 +52,19 @@ export default function KinjaNav() {
         image={"/ccbp/meta.jpg"}
       />
       <GlobalStyle />
-      <Nav />
+      <Nav next="/kds" />
       <ProjectSection project>
         <ProjectTitle>
           Making Kinja Navigation Coherent
         </ProjectTitle>
       </ProjectSection>
       <Hero mobile>
-        <Video src={useAsset("kinjanav/hero.mp4")} />
+        <Video src={useAsset("kinjanav/hero.mp4")} bgColor="#b4cefa"/>
       </Hero>
       <ProjectSection project>
         <ProjectMain>
           <Hero>
-            <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} />
+            <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} bgColor="#b4cefa"/>
           </Hero>
           <p>
             In 2018-19 I was part of the team rethinking navigation on the{" "}

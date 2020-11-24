@@ -19,9 +19,9 @@ export const Root = styled.main`
 	--palered: #FEF2F2;
 
 	/* Typography */
-	--extrabold: 750;
+	--extrabold: 770;
 	${media.smallDown`--bold: 680;`}
-	${media.mediumUp`--bold: 600;`}
+	${media.mediumUp`--bold: 620;`}
 	${media.smallDown`--regular: 450;`}
 	${media.mediumUp`--regular: 400;`}
 	--wide: 60;
@@ -88,7 +88,7 @@ const GlobalStyle = createGlobalStyle`
 
 		${media.xSmallOnly`
 			font-size: calc(var(--xxl) * 1.2);
-			line-height: var(--4xl);
+			line-height: calc(var(--4xl) / 1.1);
 			margin-bottom: var(--l);
 		`}
 	

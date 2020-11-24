@@ -12,7 +12,7 @@ export const IntroContainer = styled(Section)`
   place-content: center;
 
   ${media.xSmallOnly`
-    margin-top: 38vh;
+    margin-top: 40vh;
     margin-bottom: var(--5xl);
   `}
   ${media.smallUp`
@@ -72,7 +72,8 @@ const IntroText = styled.div`
 
 const IntoHeading = styled.h1`
   ${media.xSmallOnly`
-    margin: 0 0 var(--xxs) 0;
+    font-variation-settings: "wght" 900, "wdth" var(--wide);
+    margin: 0 0 var(--3xs) 0;
 
     span {
       display: inline-block;
