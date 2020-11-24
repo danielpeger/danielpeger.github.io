@@ -30,7 +30,7 @@ export default function Kinja() {
       <Hero mobile>
         <Video
           src={useAsset("kds/hero.mp4")}
-          bgColor="#d6a2e9"
+          bgColor="#eebaf6"
           loop
           mask={"4"}
         />      
@@ -40,7 +40,7 @@ export default function Kinja() {
           <Hero>
             <Video
               src={useAsset("kds/hero.mp4")}
-              bgColor="#d6a2e9"
+              bgColor="#eebaf6"
               loop
               mask={"4"}
             />
