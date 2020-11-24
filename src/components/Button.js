@@ -6,8 +6,8 @@ const ButtonElement = styled.a`
   align-items: center;
   justify-content: space-between;
   font-variation-settings: "wght" var(--bold), "wdth" var(--narrow);
-  line-height: var(--m);
-  font-size: var(--xs);
+  line-height: var(--l);
+  font-size: var(--s);
   text-transform: uppercase;
   letter-spacing: 0.5px;
   padding: calc(var(--3xs) * 1.15) var(--xs) var(--3xs) var(--xs);

@@ -68,7 +68,7 @@ const ReplayButton = styled(Button)`
   display: ${props => (props.show ? "block" : "none")};
   animation: ${fadeIn} 0.4s ease-out;
   ${media.xSmallOnly`
-    bottom: var(--3xs);
+    bottom: var(--xxs);
     right: var(--xxs);
   `}
   ${media.smallUp`
