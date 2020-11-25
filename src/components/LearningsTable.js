@@ -2,7 +2,6 @@ import React from "react"
 import styled, { css } from "styled-components"
 import Yep from "../../static/icon/yep.svg"
 import Nope from "../../static/icon/nope.svg"
-import Img from "gatsby-image"
 import { ProjectImage } from "../utils/projectCommon"
 import useAsset from "../utils/useAsset"
 

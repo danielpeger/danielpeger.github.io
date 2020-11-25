@@ -1,7 +1,7 @@
 import React from "react"
 import styled from "styled-components"
 import Img from "gatsby-image"
-import media, { breakpoints } from "../utils/media"
+import media from "../utils/media"
 import Section from "../components/Section"
 import Mark from "../components/Mark"
 import useAsset from "../utils/useAsset"
