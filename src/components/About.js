@@ -101,12 +101,7 @@ export default function About() {
           instead of slowing us down.
         </p>
         <p>
-          I live in Budapest, Hungary. I studied business here and in Dublin,
-          then learned to code at{" "}
-          <a href="https://battlejungle.com/">Battlejungle</a>, a software
-          startup. Since 2016 I've been in the media industry (first{" "}
-          <a href="https://index.hu/">Index.hu</a>, now{" "}
-          <a href="https://kinja.com/">G/O Media</a>) desigining, prototyping
+          I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
           and testing tools and experiences that enhance journalists'
           relationships with their readers.
         </p>
