@@ -1,17 +1,16 @@
 import React from "react"
 import styled from "styled-components"
 import media from "../utils/media"
-import Img from "gatsby-image"
 import { Link } from "gatsby"
 import Section from "./Section"
 import Kds from "../../static/kds/icon.svg"
 import Kinjanav from "../../static/kinjanav/icon.svg"
 import KinjanavMobile from "../../static/kinjanav/iconMobile.svg"
+import Indexhu from "../../static/indexhu/icon.svg"
 import IndexhuMobile from "../../static/indexhu/iconMobile.svg"
 import KdsMobile from "../../static/kds/iconMobile.svg"
 import CCBP from "../../static/ccbp/icon.svg"
 import CCBPMobile from "../../static/ccbp/iconMobile.svg"
-import useAsset from "../utils/useAsset"
 
 const ProjectsSection = styled(Section)`
   place-items: stretch;
@@ -23,8 +22,6 @@ const ProjectsSection = styled(Section)`
     margin-bottom: var(--7xl);
   `}
 `
-
-const IconImg = styled(Img)``
 
 const List = styled.div`
   ${media.smallDown`
@@ -107,8 +104,7 @@ const Card = styled(Link)`
     `}
   }
 
-  svg,
-  ${IconImg} {
+  svg {
     width: 100%;
     height: auto;
 
@@ -131,15 +127,13 @@ const Card = styled(Link)`
   }
 
   &:hover {
-    svg,
-    ${IconImg} {
+    svg {
       filter: brightness(103%);
     }
   }
 
   &:active {
-    svg,
-    ${IconImg} {
+    svg {
       filter: brightness(100%);
     }
   }
@@ -161,7 +155,7 @@ export default function Projects() {
           <h4>Shaping Kinja’s Product Language</h4>
         </Card>
         <Card to="/indexhu">
-          <IconImg fluid={useAsset("indexhu/icon.png")} />
+          <Indexhu />
           <IndexhuMobile className="mobile" />
           <h4>Refreshing Index for iOS</h4>
         </Card>

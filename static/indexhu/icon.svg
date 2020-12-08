@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="Group 3" viewBox="0 0 177 177">
+	<defs>
+		<radialGradient id="i-icon-b" cx="50%" cy="0%" r="100%" fx="50%" fy="0%">
+			<stop offset="0%" stop-color="#FFBC58"/>
+			<stop offset="100%" stop-color="#FF9256"/>
+		</radialGradient>
+		<path id="i-icon-a" d="M9.97 0h157.1a9.8 9.8 0 0 1 9.8 9.93L174.8 165a9.8 9.8 0 0 1-9.8 9.67H73.43a4 4 0 0 0-.13 0l-63.08 2a9.8 9.8 0 0 1-10.11-9.9l1.05-97.93v-.27l-1-58.6A9.8 9.8 0 0 1 9.97 0z"/>
+		<filter id="i-icon-d" width="142.5%" height="142.2%" x="-21.3%" y="-21.1%" filterUnits="objectBoundingBox">
+			<feOffset dy="2" in="SourceAlpha" result="shadowOffsetOuter1"/>
+			<feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="6"/>
+			<feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.124207823 0"/>
+			<feMerge>
+				<feMergeNode in="shadowMatrixOuter1"/>
+				<feMergeNode in="SourceGraphic"/>
+			</feMerge>
+		</filter>
+		<path id="i-icon-e" d="M26.42 0h87.37C121.1 0 127 4.67 127 11.63v104.74c0 6.96-5.91 11.63-13.2 11.63H13.2C5.92 128 0 123.33 0 116.37V11.63C0 4.67 5.91 0 13.2 0h13.22z"/>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="i-icon-c" fill="#fff">
+			<use xlink:href="#i-icon-a"/>
+		</mask>
+		<use fill="url(#i-icon-b)" xlink:href="#i-icon-a"/>
+		<g mask="url(#i-icon-c)">
+			<g filter="url(#i-icon-d)" transform="translate(25 23)">
+				<mask id="i-icon-f" fill="#fff">
+					<use xlink:href="#i-icon-e"/>
+				</mask>
+				<use fill="#FFF" xlink:href="#i-icon-e"/>
+				<path fill="#F2F2F2" d="M-3 41h132v61H-3z" mask="url(#i-icon-f)"/>
+				<g mask="url(#i-icon-f)">
+					<g transform="translate(0 32)">
+						<rect width="13" height="2" x="57" fill="#F90" rx=".9"/>
+						<rect width="13" height="2" x="84" fill="#E8E8E8" rx=".9"/>
+						<rect width="18" height="2" x="110" fill="#E8E8E8" rx=".9"/>
+						<path fill="#E8E8E8" d="M0 7h128v2H0z"/>
+						<rect width="19" height="2" x="54" y="7" fill="#F90" rx=".9"/>
+					</g>
+				</g>
+				<rect width="43" height="3" x="42" y="12" fill="#E8E8E8" mask="url(#i-icon-f)" rx="1.4"/>
+				<rect width="10" height="10" x="14" y="9" fill="#E8E8E8" mask="url(#i-icon-f)" rx="5"/>
+				<rect width="10" height="10" x="104" y="9" fill="#E8E8E8" mask="url(#i-icon-f)" rx="5"/>
+				<rect width="10" height="10" x="104" y="109" fill="#E8E8E8" mask="url(#i-icon-f)" rx="5"/>
+				<rect width="10" height="10" x="74" y="109" fill="#E8E8E8" mask="url(#i-icon-f)" rx="5"/>
+				<rect width="10" height="10" x="44" y="109" fill="#E8E8E8" mask="url(#i-icon-f)" rx="5"/>
+				<rect width="10" height="10" x="14" y="109" fill="#E8E8E8" mask="url(#i-icon-f)" rx="5"/>
+				<path stroke="#F2F2F2" stroke-linecap="square" stroke-width=".5" d="M1 25.5h128" mask="url(#i-icon-f)"/>
+			</g>
+		</g>
+	</g>
+</svg>
