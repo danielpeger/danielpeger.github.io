@@ -2,6 +2,10 @@ import React from "react"
 import styled from "styled-components"
 
 const UserGoalHeading = styled.tr`
+  th:nth-child(2) {
+    text-align: right;
+  }
+
   &:not(:first-child) th {
     padding-top: var(--m);
   }
@@ -12,6 +16,10 @@ const UserGoalRow = styled.tr`
 
   td {
     color: rgba(0, 0, 0, ${props => props.value / 21});
+  }
+
+  td:nth-child(2) {
+    text-align: right;
   }
 `
 
@@ -26,7 +34,7 @@ const Table = styled.table`
   }
 
   td {
-    padding: var(--3xs);
+    padding: var(--3xs) var(--xs) var(--3xs) var(--3xs);
   }
 
   h4 {
@@ -40,8 +48,11 @@ export default function UserGoalTable() {
   return (
     <Table>
       <UserGoalHeading>
-        <th colspan="2">
+        <th>
           <h4>As a user I want to ... using the kinja nav.</h4>
+        </th>
+        <th>
+          <h4>Votes</h4>
         </th>
       </UserGoalHeading>
       <UserGoalRow value="21">
@@ -87,6 +98,7 @@ export default function UserGoalTable() {
       <UserGoalHeading>
         <th colspan="2">
           <h4>As an author I want to ... using the kinja nav.</h4>
+          <h4>Votes</h4>
         </th>
       </UserGoalHeading>
       <UserGoalRow value="17">
@@ -108,6 +120,7 @@ export default function UserGoalTable() {
       <UserGoalHeading>
         <th colspan="2">
           <h4>As an advertiser I want to ... using the kinja nav.</h4>
+          <h4>Votes</h4>
         </th>
       </UserGoalHeading>
       <UserGoalRow value="14">

@@ -43,3 +43,16 @@ export default function OutcomeChart() {
     </Wrapper>
   )
 }
+
+export function OutcomeChartSuccessRate() {
+  return (
+    <Wrapper>
+      <div>
+        <Change>
+          <StyledUpArrow2 /> 57.3%
+        </Change>
+        <div css="color: var(--gray)">Task success rate</div>
+      </div>
+    </Wrapper>
+  )
+}

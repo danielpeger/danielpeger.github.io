@@ -18,7 +18,7 @@ import ClickData from "../components/ClickData"
 import UserGoalTable from "../components/UserGoalTable"
 import CompareImages from "../components/CompareImages"
 import LearningsTable from "../components/LearningsTable"
-import OutcomeChart from "../components/OutcomeChart"
+import OutcomeChart, { OutcomeChartSuccessRate } from "../components/OutcomeChart"
 import Video from "../components/Video"
 
 const TestList = styled.ol`
@@ -67,7 +67,7 @@ export default function KinjaNav() {
             <Video src={useAsset("kinjanav/hero.mp4")} mask={"3"} bgColor="#b4cefa"/>
           </Hero>
           <p>
-            In 2018-19 I was part of the team rethinking navigation on the{" "}
+            In 2019 I was part of the team rethinking navigation on the{" "}
             <a href="https://kinja.com/">Kinja platform</a>. This is the story
             of how we used an iterative human-centered design process to make
             our content structure clearer, improve users' confidence navigating,
@@ -75,7 +75,7 @@ export default function KinjaNav() {
           </p>
           <h3>How it started</h3>
           <p>
-            By 2018 Kinja had many page types, story formats and categorization
+            By 2019 Kinja had many page types, story formats and categorization
             pages, but navigation lagged behind. There was no consistent
             navigation component that'd follow you around and indicate where you
             are. <mark>The problem was people could easily get lost.</mark>{" "}
@@ -378,11 +378,11 @@ export default function KinjaNav() {
           <h2>Outcomes</h2>
           <p>
             The new navigation was an improvement in experience, especially for
-            newcomers, but we didn't yet know is how it affected business
-            metrics.
+            newcomers. Tasks performed by test participants were 94.4% successful, compared to the 60% success rate we measured on the previous navigation.
           </p>
+          <OutcomeChartSuccessRate />
           <p>
-            Our data team A/B tested the new nav for 2 weeks. Metrics showed it
+            Our data team A/B tested the new nav for 2 weeks to see how it affects business metrics. The result was, it
             performed better or the same as control. Moving the search and
             profile menu out of the black network bar increased their CTR by 10%
             and 14%. Section nav CTR improved slightly (by less than 1%) both on
@@ -393,7 +393,7 @@ export default function KinjaNav() {
             improvement too.
           </p>
           <OutcomeChart />
-          <p>We released the new nav for 100% of our users in May 2019.</p>
+          <p>We released the new nav for 100% of our users in April 2019.</p>
         </ProjectMain>
         <ProjectInfo>
           <section>
@@ -404,7 +404,7 @@ export default function KinjaNav() {
           </section>
           <section>
             <h4>Year</h4>
-            <p>2018-19</p>
+            <p>2019</p>
           </section>
           <section>
             <h4>Scope</h4>
