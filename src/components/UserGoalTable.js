@@ -96,8 +96,10 @@ export default function UserGoalTable() {
         <td>8</td>
       </UserGoalRow>
       <UserGoalHeading>
-        <th colspan="2">
+        <th>
           <h4>As an author I want to ... using the kinja nav.</h4>
+        </th>
+        <th>
           <h4>Votes</h4>
         </th>
       </UserGoalHeading>
@@ -118,8 +120,10 @@ export default function UserGoalTable() {
         <td>12</td>
       </UserGoalRow>
       <UserGoalHeading>
-        <th colspan="2">
+        <th>
           <h4>As an advertiser I want to ... using the kinja nav.</h4>
+        </th>
+        <th>
           <h4>Votes</h4>
         </th>
       </UserGoalHeading>
