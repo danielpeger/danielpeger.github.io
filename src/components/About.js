@@ -109,7 +109,6 @@ export default function About() {
           cinema or in a swimming pool.
         </p>
         <p>
-          I'm currently open to full-time remote positions.{" "}
           <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
           to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
           a problem I can help you solve.
