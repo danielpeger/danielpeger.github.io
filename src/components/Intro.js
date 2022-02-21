@@ -111,7 +111,7 @@ const Mobilebreak = styled.br`
 export default function Intro() {
   return (
     <IntroContainer>
-      <DesktopHeadshot fluid={useAsset("headshot/desktop.png")} />
+      <DesktopHeadshot fluid={useAsset("headshot/desktop.jpg")} />
       <IntroText>
         <IntoHeading>
           Hello friend,<Mobilebreak/> I'm Dani
