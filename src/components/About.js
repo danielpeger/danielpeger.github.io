@@ -87,7 +87,7 @@ export default function About() {
       <AboutMain>
         <h3>About Me</h3>
         <p>
-          I'm a generalist. I love building useful and fun things, explaining
+          I'm a generalist. I love building useful and fun things, exploring
           ideas, making sense of complexity.{" "}
           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
@@ -95,18 +95,19 @@ export default function About() {
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
           <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
-          the people who inspire me the most. I work to see human potential
+          my heroes. I work to see human potential
           actualized, envisioning a world where technology expands our minds
           instead of slowing us down.
         </p>
+        <p>I'm in the game to make good technology and enough money to sustain it. Not the other way around. I look for partners who share this sentiment to business.</p>
         <p>
           I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
           and testing tools and experiences that enhance journalists'
           relationships with their readers.
         </p>
         <p>
-          When not at my desk you'll most likely find me out in nature, in a
-          cinema or in a swimming pool.
+          When not at my desk you'll most likely find me out in nature or swimming or in a
+          cinema.
         </p>
         <p>
           <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
