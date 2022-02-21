@@ -100,7 +100,7 @@ export default function About() {
           I'm a generalist. I love building useful and fun things, exploring
           ideas, making sense of complexity. I like to keep a wide perspective and broad context when I design. Specialization is for machines.
         </p>
-        <p>My approach to business is: I'm in the game to make good software and enough money to sustain it. Not the other way around. I look for partners who share this sentiment, this is party why I gravitate towards small and midsized companies.</p>
+        <p>I'm in the game to make good software and enough money to sustain it. Not the other way around. I look for partners who share this sentiment, this is party why I gravitate towards small and midsized companies.</p>
         <p>
           I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
           and testing tools and experiences that enhance journalists'
