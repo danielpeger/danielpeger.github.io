@@ -113,7 +113,7 @@ export default function About() {
           <blockquote>
            “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
           </blockquote>
-          When not at my desk you'll most likely find me out in nature, with friends, in a swimming pool, in a cinema, or in a concert hall.
+          When not at my desk you'll most likely find me out in nature, with family and friends, in a swimming pool, in a cinema, or in a concert hall.
         </p>
       </AboutMain>
       <AboutAside>
