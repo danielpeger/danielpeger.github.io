@@ -87,7 +87,7 @@ export default function About() {
       <AboutMain>
         <h3>About Me</h3>
         <p>I work to see human potential
-          actualized, envisioning a world where technology expands our minds and elevates the best of our nature: love and curiosity.<a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
+          actualized, envisioning a world where technology expands our minds and elevates the best of our nature: love and curiosity. <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
