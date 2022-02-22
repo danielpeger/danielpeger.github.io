@@ -114,6 +114,10 @@ export default function About() {
           to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
           a problem I can help you solve.
         </p>
+
+        <blockquote>
+        “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
+        </blockquote>
       </AboutMain>
       <AboutAside>
         <MobileHeadshotContainer>
