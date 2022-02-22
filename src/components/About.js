@@ -87,7 +87,7 @@ export default function About() {
       <AboutMain>
         <h3>About Me</h3>
         <p>I work to see human potential
-          actualized, envisioning a world where technology expands our minds and elevates our nature.<a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
+          actualized, envisioning a world where technology expands our minds and elevates the best of our nature: love and curiosity.<a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
@@ -109,11 +109,11 @@ export default function About() {
           a problem I can help you solve.
         </p>
         <p>
-          I realize the limits of my work. Computers are a great aid to navigating our world of made-up symbols, but life is about so much more. 
+          I realize the limits of my work. Computers are a great aid in our world of language, numbers and other made-up symbols, but life is about so much more. 
           <blockquote>
            “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
           </blockquote>
-          When not at my desk you'll most likely find me out in nature, with family and friends, in a swimming pool, in a cinema, or in a concert hall.
+          When not at my desk you'll most likely find me out in nature, with family and friends, in the kitchen, in a swimming pool, or in a cinema.
         </p>
       </AboutMain>
       <AboutAside>
