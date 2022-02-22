@@ -96,10 +96,10 @@ export default function About() {
           my heroes.
         </p>
         <p>
-          I'm a generalist. I love building useful and fun things, exploring
-          ideas, making sense of complexity, keeping a wide perspective. Specialization is for machines.
+          I'm most experienced in human-computer interaction, but I'm a generalist. I love building useful and fun things, exploring
+          ideas, making sense of complexity while keeping a wide perspective. Specialization is for machines.
         </p>
-        <p>My job is to play. I'm doing it by free choice because it's something I truly enjoy. I'm in the game to make good software and enough money to sustain it. Not the other way around. I look for partners who share this sentiment.</p>
+        <p>My job is to play. I'm doing it by free choice because it's something I truly enjoy. I'm in the game to make good software and enough money to sustain it, not the other way around. I look for partners who share this sentiment.</p>
         <p>
           I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
           and testing experiences that enhance journalists'
