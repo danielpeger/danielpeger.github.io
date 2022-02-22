@@ -104,20 +104,20 @@ export default function About() {
           I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
           and testing experiences that enhance journalists'
           relationships with their readers.
-        </p>
-        <p>
-          When not at my desk you'll most likely find me out in nature or swimming or in a
-          cinema.
-        </p>
-        <p>
           <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
           to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
           a problem I can help you solve.
         </p>
 
-        <blockquote>
-        “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
-        </blockquote>
+        <p> 
+          <blockquote>
+           “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
+          </blockquote>
+          I realize the limits of what I do. When not at my desk you'll most likely find me out in nature, with friends, in a swimming pool, in a cinema, or in a concert hall.
+        </p>
+
+
+
       </AboutMain>
       <AboutAside>
         <MobileHeadshotContainer>
