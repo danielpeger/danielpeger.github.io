@@ -87,8 +87,7 @@ export default function About() {
       <AboutMain>
         <h3>About Me</h3>
         <p>I work to see human potential
-          actualized, envisioning a world where technology expands our minds
-          instead of slowing us down.           <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
+          actualized, envisioning a world where technology expands our minds.<a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
@@ -98,12 +97,12 @@ export default function About() {
         </p>
         <p>
           I'm a generalist. I love building useful and fun things, exploring
-          ideas, making sense of complexity. I like to keep a wide perspective and broad context when I design. Specialization is for machines.
+          ideas, making sense of complexity, keeping a wide perspective. Specialization is for machines.
         </p>
-        <p>I'm in the game to make good software and enough money to sustain it. Not the other way around. I look for partners who share this sentiment, this is party why I gravitate towards small and midsized companies.</p>
+        <p>My job is to play. I'm doing it by free choice because it's something I truly enjoy. I'm in the game to make good software and enough money to sustain it. Not the other way around. I look for partners who share this sentiment.</p>
         <p>
           I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
-          and testing tools and experiences that enhance journalists'
+          and testing experiences that enhance journalists'
           relationships with their readers.
         </p>
         <p>
