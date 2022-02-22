@@ -108,16 +108,13 @@ export default function About() {
           to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
           a problem I can help you solve.
         </p>
-
-        <p> 
+        <p>
+          I realize the limits of my work. Computers are a great aid to navigating our world of made-up symbols, but life is about so much more. 
           <blockquote>
            “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
           </blockquote>
-          I realize the limits of what I do. When not at my desk you'll most likely find me out in nature, with friends, in a swimming pool, in a cinema, or in a concert hall.
+          When not at my desk you'll most likely find me out in nature, with friends, in a swimming pool, in a cinema, or in a concert hall.
         </p>
-
-
-
       </AboutMain>
       <AboutAside>
         <MobileHeadshotContainer>
