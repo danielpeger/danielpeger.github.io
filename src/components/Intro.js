@@ -106,15 +106,16 @@ const Mobilebreak = styled.br`
   ${media.smallUp`
     display: none;
   `}
-`;
+`
 
 export default function Intro() {
   return (
     <IntroContainer>
-      <DesktopHeadshot fluid={useAsset("headshot/desktop.jpg")} />
+      <DesktopHeadshot fluid={useAsset("headshot/desktop.png")} />
       <IntroText>
         <IntoHeading>
-          Hello friend,<Mobilebreak/> I'm Dani
+          Hello friend,
+          <Mobilebreak /> I'm Dani
         </IntoHeading>
         <IntoParagraph>
           a
