@@ -97,23 +97,20 @@ export default function About() {
         </p>
         <p>
           I'm most experienced in human-computer interaction, but I'm a generalist. I love building useful and fun things, exploring
-          ideas, making sense of complexity while keeping a wide perspective. Specialization is for machines.
+          ideas, making sense of complexity.
         </p>
-        <p>My job is to play. I'm doing it by free choice because it's something I truly enjoy. I'm in the game to make good software and enough money to sustain it, not the other way around. I look for partners who share this sentiment.</p>
         <p>
-          I live in Budapest, Hungary. I studied business, then learned to code at my first job. Since 2016 I've been in the media industry desigining, prototyping
+          I live in Budapest, Hungary. I studied business, then learned to code at my first job. From 2016 to 2021 I've been in the media industry desigining, prototyping
           and testing experiences that enhance journalists'
-          relationships with their readers.
+          relationships with their readers. From 2021 I've been designing Paperpal, an AI-based assistant for academic writers.
+        </p>
+        <p>
+          When not at my desk you'll most likely find me out in nature, with family and friends, in the kitchen, in a swimming pool, or in a cinema.
+        </p>
+        <p>
           <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
           to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
           a problem I can help you solve.
-        </p>
-        <p>
-          I realize the limits of my work. Computers are a great aid in our world of language, numbers and other made-up symbols, but life is about so much more. 
-          <blockquote>
-           “The mystery of life is not a problem to be solved, but a reality to be experienced.” - J. J. van der Leeuw
-          </blockquote>
-          When not at my desk you'll most likely find me out in nature, with family and friends, in the kitchen, in a swimming pool, or in a cinema.
         </p>
       </AboutMain>
       <AboutAside>
