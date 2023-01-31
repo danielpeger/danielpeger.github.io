@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="kinja" viewBox="0 0 177 177">
+	<defs>
+		<radialGradient id="kicon-b" cx="5.6%" cy="1.5%" r="106.3%" fx="5.6%" fy="1.5%">
+			<stop offset="0%" stop-color="#F3BCF4"/>
+			<stop offset="100%" stop-color="#D99BF0"/>
+		</radialGradient>
+		<path id="kicon-a" d="M5.34 1.81C19.82.61 37.06 0 57.06 0 78.79 0 116.8.71 171.1 2.14a5.82 5.82 0 0 1 5.66 6.05c-1.4 34.91-2.09 61.68-2.09 80.31 0 18.65.7 46.13 2.1 82.45a5.82 5.82 0 0 1-5.82 6.05H5.82A5.82 5.82 0 0 1 0 171.18V7.62a5.82 5.82 0 0 1 5.34-5.8z"/>
+		<linearGradient id="kicon-c" x1="50%" x2="50%" y1="0%" y2="100%">
+			<stop offset="0%" stop-color="#CA53FF" stop-opacity=".5"/>
+			<stop offset="100%" stop-color="#FFF" stop-opacity=".5"/>
+		</linearGradient>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="kicon-d" fill="#fff">
+			<use xlink:href="#kicon-a"/>
+		</mask>
+		<use fill="url(#kicon-b)" xlink:href="#kicon-a"/>
+		<g fill="url(#kicon-c)" fill-rule="nonzero" mask="url(#kicon-d)" opacity=".9">
+			<path d="M-13.32 187.12l-.73-42 197.37-3.44.73 42z" opacity=".7"/>
+		</g>
+		<path fill="#83469B" fill-rule="nonzero" d="M135.82 112.76a15.11 15.11 0 0 1 0 30.22H79.85a15.11 15.11 0 0 1 0-30.22h55.97zm-24.24 7.84c-1.24 0-2.42.49-3.3 1.38l-.44.46-.46-.46a4.6 4.6 0 0 0-6.6 0 4.67 4.67 0 0 0 0 6.6l6.14 6.21a1.28 1.28 0 0 0 1.82 0l.87-.88 5.27-5.34a4.7 4.7 0 0 0 0-6.59 4.6 4.6 0 0 0-3.3-1.38z" mask="url(#kicon-d)" opacity=".9" transform="rotate(-1 107.8 127.9)"/>
+		<g fill-rule="nonzero" mask="url(#kicon-d)" opacity=".9">
+			<g transform="rotate(5 -348.2 286.4)">
+				<rect width="128.2" height="31.9" fill="#FBDDFF" rx="2.6"/>
+				<path fill="#82459A" d="M24.92 7.67a2.58 2.58 0 0 1 2.58 2.58v12.06a2.58 2.58 0 0 1-2.58 2.58H12.86a2.58 2.58 0 0 1-2.58-2.58V10.25a2.58 2.58 0 0 1 2.58-2.58h12.06zm88.23 5.39a.43.43 0 0 1 .63.58l-4.73 5.17a.43.43 0 0 1-.64 0l-4.73-5.17a.43.43 0 1 1 .63-.58l4.42 4.82z"/>
+			</g>
+		</g>
+		<path fill="#8D4FA4" fill-rule="nonzero" d="M118.8 69A12.1 12.1 0 0 1 131 81c0 6.63-5.46 12-12.2 12a12.1 12.1 0 0 1-12.2-12c0-6.63 5.46-12 12.2-12zm-25.57 2.18A9.9 9.9 0 0 1 103.2 81a9.9 9.9 0 0 1-9.98 9.82A9.9 9.9 0 0 1 83.24 81a9.9 9.9 0 0 1 9.99-9.82zm-23.25 0A9.9 9.9 0 0 1 79.97 81a9.9 9.9 0 0 1-9.99 9.82A9.9 9.9 0 0 1 60 81a9.9 9.9 0 0 1 9.98-9.82z" mask="url(#kicon-d)" opacity=".9" transform="rotate(-178 95.5 81)"/>
+		<path fill="#F9F9F9" fill-rule="nonzero" d="M108.62 92.45c1.19 0 2.15.96 2.15 2.15v17.37c0 1.2-.95 2.16-2.15 2.16H72.41l-4.62 4.32-4.63-4.32H24.93a2.15 2.15 0 0 1-2.16-2.16V94.6c0-1.19.96-2.15 2.16-2.15h83.69z" mask="url(#kicon-d)" opacity=".9" transform="rotate(-3 66.8 105.4)"/>
+	</g>
+</svg>

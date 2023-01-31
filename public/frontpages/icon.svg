@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="177" aria-label="Group 3" viewBox="0 0 177 177">
+	<defs>
+		<radialGradient id="onion-c" cx="50%" cy="50%" r="70.1%" fx="50%" fy="50%">
+			<stop offset="0%" stop-color="#6CACFF"/>
+			<stop offset="100%" stop-color="#D1E3FF"/>
+		</radialGradient>
+		<path id="onion-b" d="M7.47.06L115.95 1h2.1l51.72-.87a7 7 0 0 1 7.11 7.11l-1.86 115.28-.02.96v.4l.04.96 1.68 44.83a7 7 0 0 1-7.06 7.27L79.04 176h-2.08l-69.77.9a7 7 0 0 1-7.09-7.1L1.98 36.9 2 35.88l-.01-.44-.06-1-1.51-27A7 7 0 0 1 7.47.07z"/>
+		<rect id="onion-e" width="93.5" height="66.1" x="0" y="1.1" rx="3.4"/>
+		<filter id="onion-f" width="104.3%" height="106%" x="-2.1%" y="-3%" filterUnits="objectBoundingBox">
+			<feGaussianBlur in="SourceAlpha" result="shadowBlurInner1" stdDeviation="1.5"/>
+			<feOffset dy="1" in="shadowBlurInner1" result="shadowOffsetInner1"/>
+			<feComposite in="shadowOffsetInner1" in2="SourceAlpha" k2="-1" k3="1" operator="arithmetic" result="shadowInnerInner1"/>
+			<feColorMatrix in="shadowInnerInner1" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0"/>
+		</filter>
+		<path id="onion-a" d="M0 71.8h66.1v66.1H0z"/>
+		<mask id="onion-g" width="66.1" height="66.1" x="0" y="0" fill="#fff" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox">
+			<use xlink:href="#onion-a"/>
+		</mask>
+		<path id="onion-i" d="M2.3 2.3h66.1v66.1H2.3z"/>
+		<filter id="onion-h" width="148.4%" height="148.4%" x="-24.2%" y="-16.6%" filterUnits="objectBoundingBox">
+			<feOffset dy="5" in="SourceAlpha" result="shadowOffsetOuter1"/>
+			<feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="4.5"/>
+			<feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"/>
+			<feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5019941 0"/>
+		</filter>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<mask id="onion-d" fill="#fff">
+			<use xlink:href="#onion-b"/>
+		</mask>
+		<use fill="url(#onion-c)" xlink:href="#onion-b"/>
+		<g mask="url(#onion-d)">
+			<g transform="translate(20 19)">
+				<g opacity=".8">
+					<use fill="#CBF1FF" xlink:href="#onion-e"/>
+					<use fill="#000" filter="url(#onion-f)" xlink:href="#onion-e"/>
+					<rect width="92.5" height="65.1" x=".5" y="1.6" stroke="#000" stroke-linejoin="square" rx="3.4"/>
+				</g>
+				<path fill="#D7D0FF" stroke="#000" d="M97.93 1.93l37.8-.65 1.13 65.09-37.79.65z" opacity=".8"/>
+				<path fill="#FFB6DD" fill-opacity=".8" stroke="#000" d="M.5 143h65.1v65.1H.5z" opacity=".8"/>
+				<path fill="#FCEECA" stroke="#000" stroke-linejoin="bevel" d="M72.5 142h67.1v67.1H72.5z"/>
+				<use stroke="#000" stroke-dasharray="3.4" stroke-width="2.3" mask="url(#onion-g)" xlink:href="#onion-a"/>
+				<path fill="#DBFFDA" stroke="#000" d="M71.2 72.3h65.1v65.1H71.2z" opacity=".8"/>
+				<g transform="translate(13.4 57.7)">
+					<g transform="rotate(-3 35.3 35.3)">
+						<use fill="#000" filter="url(#onion-h)" xlink:href="#onion-i"/>
+						<path fill="#FFF" stroke="#000" stroke-linejoin="square" d="M2.8 2.8h65.1v65.1H2.8z"/>
+					</g>
+					<g stroke="#000" stroke-width=".9" transform="translate(27.8 28.4)">
+						<path stroke-linejoin="round" d="M3.1 1.28c.57-.23 1.6-.11 1.94.57.23.57.46 1.37.46 1.25 0-.45 0-1.36.11-1.82.12-.34.34-.68.8-.8.34-.11.68-.11 1.03-.11.34.11.68.34.9.57.46.68.46 2.16.46 2.05.12-.34.12-1.37.35-1.82.11-.23.57-.46.8-.57.34-.12.8-.12 1.13 0 .23 0 .69.34.8.57.23.34.34 1.48.46 1.93 0 .12.11-.45.34-.8.46-.68 2.05-.9 2.17.69v2.62c0 .46-.12 1.48-.23 1.94a6.92 6.92 0 0 1-.8 1.6s-1.25 1.36-1.37 2.05c-.11.68-.11.68-.11 1.14 0 .45.11 1.02.11 1.02s-.91.12-1.37 0c-.45-.11-1.02-.9-1.14-1.25-.22-.34-.57-.34-.8 0-.22.46-.8 1.25-1.13 1.25-.8.12-2.4 0-3.54 0 0 0 .23-1.14-.23-1.6L3 10.52 2.08 9.5C1.74 9.03.94 8.46.7 7.2.48 6.18.48 5.6.71 5.16c.23-.46.8-.69 1.03-.69.22 0 .8 0 1.02.12.23.11.34.22.57.45.23.34.34.57.23.12-.11-.35-.34-.69-.46-1.14-.11-.46-.45-1.03-.45-1.71-.57 0-.46-.69.45-1.03z"/>
+						<path stroke-linecap="round" d="M11.1 10.1V6.2m-2.3 3.9l-.1-3.9m-2.2 0v3.9"/>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

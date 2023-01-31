@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" aria-label="Group 3" viewBox="0 0 45 45">
+	<defs>
+		<radialGradient id="indexmobile-a" cx="50%" cy="0%" r="100%" fx="50%" fy="0%">
+			<stop offset="0%" stop-color="#FFBC58"/>
+			<stop offset="100%" stop-color="#FF9256"/>
+		</radialGradient>
+	</defs>
+	<g fill="none" fill-rule="evenodd">
+		<path fill="url(#indexmobile-a)" d="M6.59 0h31.85a6.47 6.47 0 0 1 6.47 6.56l-.42 31.46a6.47 6.47 0 0 1-6.47 6.39H18.73a5 5 0 0 0-.16 0l-11.82.38a6.47 6.47 0 0 1-6.68-6.55L.3 17.56v-.18L.1 6.58A6.47 6.47 0 0 1 6.6 0z"/>
+		<path fill="#FFF" fill-rule="nonzero" d="M18 10h9.9v4.9H18zm0 7.1h9.9v18.2H18z"/>
+	</g>
+</svg>
