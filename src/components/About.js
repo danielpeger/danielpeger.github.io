@@ -86,31 +86,39 @@ export default function About() {
     <AboutSection>
       <AboutMain>
         <h3>About Me</h3>
-        <p>I work to see human potential
-          actualized, envisioning a world where technology expands our minds and elevates the best of our nature: love and curiosity. <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
+        <p>
+          I work to see human potential actualized, envisioning a world where
+          technology expands our minds and elevates the best of our nature: love
+          and curiosity.{" "}
+          <a href="https://www.youtube.com/watch?v=yJDv-zdhzMY">
             Douglas Engelbart
           </a>
           , <a href="https://vimeo.com/36579366">Bret Victor</a>,{" "}
           <a href="https://www.relay.fm/presentable/19">Tristan Harris</a> and{" "}
-          <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of
-          my heroes.
+          <a href="https://youtu.be/szt7f5NmE9E">Yuval Harari</a> are some of my
+          heroes.
         </p>
         <p>
-          I'm most experienced in human-computer interaction, but I'm a generalist. I love building useful and fun things, exploring
-          ideas, making sense of complexity.
+          I'm most experienced in human-computer interaction, but I'm a
+          generalist. I love building useful and fun things, exploring ideas,
+          making sense of complexity.
         </p>
         <p>
-          I live in Budapest, Hungary. I studied business, then learned to code at my first job. From 2016 to 2021 I've been in the media industry desigining, prototyping
-          and testing experiences that enhance journalists'
-          relationships with their readers. From 2021 I've been designing Paperpal, an AI-based assistant for academic writers.
+          I live in Budapest, Hungary. I studied business, then learned to code
+          at my first job. From 2016 to 2021 I've been in the media industry
+          desigining, prototyping and testing experiences that enhance
+          journalists' relationships with their readers. From 2021 I've been
+          designing Paperpal, an AI-based assistant for academic writers.
         </p>
         <p>
-          When not at my desk you'll most likely find me out in nature, with family and friends, in the kitchen, in a swimming pool, or in a cinema.
+          When not at my desk you'll most likely find me out in nature, with
+          family and friends, in the kitchen, in a swimming pool, or in a
+          cinema.
         </p>
         <p>
-          <a href="/DanielPeger.pdf">See my resumé here</a>, and don't hesitate
-          to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if there's
-          a problem I can help you solve.
+          <a href="/DanielPeger-3.pdf">See my resumé here</a>, and don't
+          hesitate to <a href="mailto:pegerdaniel@gmail.com">get in touch</a> if
+          there's a problem I can help you solve.
         </p>
       </AboutMain>
       <AboutAside>
