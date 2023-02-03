@@ -23,9 +23,7 @@ export default function Kinja() {
       <GlobalStyle />
       <Nav prev="/kinjanav" next="/indexhu" />
       <ProjectSection project>
-       <ProjectTitle>
-          Shaping Kinja’s Product Language
-        </ProjectTitle>
+        <ProjectTitle>Shaping Kinja’s Product Language</ProjectTitle>
       </ProjectSection>
       <Hero mobile>
         <Video
@@ -33,7 +31,7 @@ export default function Kinja() {
           bgColor="#eebaf6"
           loop
           mask={"4"}
-        />      
+        />
       </Hero>
       <ProjectSection project>
         <ProjectMain>
@@ -56,8 +54,8 @@ export default function Kinja() {
             <em>100 million unique readers a month.</em>
           </p>
           <p>
-            I've been in the Kinja team since 2018. In my first year I was
-            responsible for improving our design system. It was an atomic,
+            I've been in the Kinja team from 2018 to 2021. In my first year I
+            was responsible for improving our design system. It was an atomic,
             bottom-up redesign project of both our UI and workflows. Here are
             the 3 goals I set to myself and the ways I worked towards them:
           </p>
@@ -114,7 +112,7 @@ export default function Kinja() {
           </section>
           <section>
             <h4>Year</h4>
-            <p>2018-</p>
+            <p>2018-2021</p>
           </section>
           <section>
             <h4>Scope</h4>
